@@ -1,0 +1,770 @@
+{
+  "category": "geography",
+  "questions": [
+    {
+      "id": "geo-country-that-shares-a-land-border-with-france",
+      "difficulty": "easy",
+      "prompt": "Name a country that shares a land border with France",
+      "explanation": "Mainland France has eight neighbours; its overseas territories add a few surprising ones.",
+      "tiers": {
+        "1": ["Spain", "Germany", "Italy"],
+        "2": ["Switzerland", "Belgium"],
+        "3": ["Luxembourg"],
+        "4": ["Andorra"],
+        "5": ["Monaco", "Brazil", "Netherlands|Holland|Sint Maarten"],
+        "6": ["Suriname"]
+      }
+    },
+    {
+      "id": "geo-country-that-shares-a-land-border-with-germany",
+      "difficulty": "easy",
+      "prompt": "Name a country that shares a land border with Germany",
+      "explanation": "Germany has nine neighbours, more than almost any other European country.",
+      "tiers": {
+        "1": ["France", "Poland"],
+        "2": ["Austria", "Switzerland"],
+        "3": ["Netherlands|Holland"],
+        "4": ["Belgium", "Denmark"],
+        "5": ["Czech Republic|Czechia"],
+        "6": ["Luxembourg"]
+      }
+    },
+    {
+      "id": "geo-country-that-shares-a-land-border-with-china",
+      "difficulty": "medium",
+      "prompt": "Name a country that shares a land border with China",
+      "explanation": "China has 14 land neighbours, tied with Russia for the most in the world.",
+      "tiers": {
+        "1": ["India", "Russia"],
+        "2": ["North Korea"],
+        "3": ["Mongolia", "Nepal", "Pakistan"],
+        "4": ["Vietnam", "Myanmar|Burma"],
+        "5": ["Bhutan", "Kazakhstan", "Laos", "Afghanistan", "Tajikistan"],
+        "6": ["Kyrgyzstan"]
+      }
+    },
+    {
+      "id": "geo-country-that-shares-a-land-border-with-brazil",
+      "difficulty": "medium",
+      "prompt": "Name a country that shares a land border with Brazil",
+      "explanation": "Brazil touches every South American country except Chile and Ecuador, plus French Guiana, which is part of France.",
+      "tiers": {
+        "1": ["Argentina"],
+        "2": ["Colombia", "Peru"],
+        "3": ["Venezuela", "Bolivia"],
+        "4": ["Uruguay", "Paraguay"],
+        "5": ["Guyana", "Suriname"],
+        "6": ["France|French Guiana"]
+      }
+    },
+    {
+      "id": "geo-country-that-shares-a-land-border-with-russia",
+      "difficulty": "medium",
+      "prompt": "Name a country that shares a land border with Russia",
+      "explanation": "Russia borders 14 countries, two of them only through the Kaliningrad exclave.",
+      "tiers": {
+        "1": ["China", "Ukraine"],
+        "2": ["Finland", "Norway"],
+        "3": ["Kazakhstan", "Belarus", "Mongolia"],
+        "4": ["Estonia", "Latvia", "Georgia", "North Korea"],
+        "5": ["Poland", "Lithuania"],
+        "6": ["Azerbaijan"]
+      }
+    },
+    {
+      "id": "geo-country-that-shares-a-land-border-with-zambia",
+      "difficulty": "hard",
+      "prompt": "Name a country that shares a land border with Zambia",
+      "explanation": "Zambia is landlocked, with eight neighbours.",
+      "tiers": {
+        "1": ["Zimbabwe"],
+        "2": ["Botswana"],
+        "3": ["Tanzania", "Mozambique"],
+        "4": ["Angola", "Malawi"],
+        "5": ["Democratic Republic of the Congo|DR Congo|DRC|Congo Kinshasa|Congo"],
+        "6": ["Namibia"]
+      }
+    },
+    {
+      "id": "geo-country-that-shares-a-land-border-with-austria",
+      "difficulty": "medium",
+      "prompt": "Name a country that shares a land border with Austria",
+      "explanation": "Austria has eight neighbours in the heart of Europe.",
+      "tiers": {
+        "1": ["Germany", "Italy"],
+        "2": ["Switzerland"],
+        "3": ["Hungary"],
+        "4": ["Czech Republic|Czechia", "Slovakia"],
+        "5": ["Slovenia"],
+        "6": ["Liechtenstein"]
+      }
+    },
+    {
+      "id": "geo-country-that-shares-a-land-border-with-saudi-arabia",
+      "difficulty": "medium",
+      "prompt": "Name a country that shares a land border with Saudi Arabia",
+      "explanation": "Saudi Arabia has seven land neighbours; Bahrain is linked only by a causeway.",
+      "tiers": {
+        "1": ["Yemen", "Iraq"],
+        "2": ["Jordan"],
+        "3": ["Oman"],
+        "4": ["United Arab Emirates|UAE"],
+        "5": ["Kuwait"],
+        "6": ["Qatar"]
+      }
+    },
+    {
+      "id": "geo-country-that-shares-a-land-border-with-turkey",
+      "difficulty": "medium",
+      "prompt": "Name a country that shares a land border with Turkey",
+      "explanation": "Turkey's eight neighbours span Europe, the Caucasus and the Middle East.",
+      "tiers": {
+        "1": ["Greece", "Syria"],
+        "2": ["Iran", "Iraq"],
+        "3": ["Bulgaria"],
+        "4": ["Armenia"],
+        "5": ["Georgia"],
+        "6": ["Azerbaijan"]
+      }
+    },
+    {
+      "id": "geo-country-that-shares-a-land-border-with-iran",
+      "difficulty": "medium",
+      "prompt": "Name a country that shares a land border with Iran",
+      "explanation": "Iran has seven land neighbours.",
+      "tiers": {
+        "1": ["Iraq"],
+        "2": ["Afghanistan", "Pakistan"],
+        "3": ["Turkey"],
+        "5": ["Armenia", "Azerbaijan"],
+        "6": ["Turkmenistan"]
+      }
+    },
+    {
+      "id": "geo-country-that-borders-the-democratic-republic-of-the-congo",
+      "difficulty": "hard",
+      "prompt": "Name a country that borders the Democratic Republic of the Congo",
+      "explanation": "The DR Congo has nine neighbours.",
+      "tiers": {
+        "1": ["Republic of the Congo|Congo Brazzaville|Congo"],
+        "2": ["Uganda", "Rwanda"],
+        "3": ["Angola", "Zambia"],
+        "4": ["Tanzania"],
+        "5": ["Burundi", "South Sudan"],
+        "6": ["Central African Republic|CAR"]
+      }
+    },
+    {
+      "id": "geo-country-that-shares-a-land-border-with-argentina",
+      "difficulty": "medium",
+      "prompt": "Name a country that shares a land border with Argentina",
+      "explanation": "Argentina's long borders touch five countries.",
+      "tiers": {
+        "1": ["Chile", "Brazil"],
+        "3": ["Uruguay"],
+        "4": ["Paraguay"],
+        "6": ["Bolivia"]
+      }
+    },
+    {
+      "id": "geo-country-in-south-america",
+      "difficulty": "easy",
+      "prompt": "Name a country in South America",
+      "explanation": "South America has 12 sovereign states.",
+      "tiers": {
+        "1": ["Brazil", "Argentina"],
+        "2": ["Chile", "Peru", "Colombia"],
+        "3": ["Venezuela", "Ecuador"],
+        "4": ["Bolivia", "Uruguay"],
+        "5": ["Paraguay", "Guyana"],
+        "6": ["Suriname"]
+      }
+    },
+    {
+      "id": "geo-country-in-africa",
+      "difficulty": "easy",
+      "prompt": "Name a country in Africa",
+      "explanation": "Africa has 54 sovereign states, more than any other continent.",
+      "tiers": {
+        "1": ["Egypt", "South Africa", "Nigeria", "Kenya"],
+        "2": ["Morocco", "Ghana", "Ethiopia", "Madagascar", "Algeria"],
+        "3": ["Tanzania", "Uganda", "Zimbabwe", "Sudan", "Somalia", "Libya", "Tunisia", "Senegal", "Cameroon", "Chad", "Mali", "Niger", "Angola"],
+        "4": ["Zambia", "Namibia", "Botswana", "Mozambique", "Rwanda", "Democratic Republic of the Congo|DR Congo|DRC", "Republic of the Congo|Congo", "Ivory Coast|Cote d'Ivoire", "Liberia", "Sierra Leone", "Malawi", "South Sudan"],
+        "5": ["Gabon", "Togo", "Benin", "Burkina Faso", "Guinea", "Eritrea", "Mauritania", "Mauritius", "Seychelles", "Gambia", "Central African Republic|CAR", "Burundi", "Lesotho", "Djibouti", "Comoros", "Cape Verde|Cabo Verde", "Sao Tome and Principe|Sao Tome", "Equatorial Guinea", "Guinea-Bissau"],
+        "6": ["Eswatini|Swaziland"]
+      }
+    },
+    {
+      "id": "geo-country-in-europe",
+      "difficulty": "easy",
+      "prompt": "Name a country in Europe",
+      "explanation": "Europe has more than 40 countries, from vast Russia to tiny Vatican City.",
+      "tiers": {
+        "1": ["France", "Germany", "Italy", "Spain", "United Kingdom|UK|Britain|Great Britain|England|Scotland|Wales|Northern Ireland"],
+        "2": ["Portugal", "Greece", "Poland", "Netherlands|Holland", "Sweden", "Norway", "Switzerland", "Ireland"],
+        "3": ["Belgium", "Austria", "Denmark", "Finland", "Russia", "Ukraine", "Romania", "Hungary", "Croatia", "Czech Republic|Czechia", "Iceland"],
+        "4": ["Serbia", "Bulgaria", "Slovakia", "Slovenia", "Estonia", "Latvia", "Lithuania", "Albania", "Belarus", "Luxembourg", "Monaco", "Turkey"],
+        "5": ["Malta", "Cyprus", "Montenegro", "Bosnia and Herzegovina|Bosnia", "North Macedonia|Macedonia", "Moldova", "Andorra", "Vatican City|Vatican|Holy See", "San Marino", "Kosovo", "Georgia", "Armenia", "Azerbaijan", "Kazakhstan"],
+        "6": ["Liechtenstein"]
+      }
+    },
+    {
+      "id": "geo-country-in-asia",
+      "difficulty": "easy",
+      "prompt": "Name a country in Asia",
+      "explanation": "Asia is the largest continent and home to more than half of humanity.",
+      "tiers": {
+        "1": ["China", "India", "Japan"],
+        "2": ["Thailand", "South Korea|Korea", "Vietnam", "Indonesia", "Pakistan"],
+        "3": ["Nepal", "Bangladesh", "Sri Lanka", "Malaysia", "Philippines", "Singapore", "Iran", "Iraq", "Saudi Arabia", "Russia", "Afghanistan", "North Korea"],
+        "4": ["Mongolia", "Myanmar|Burma", "Cambodia", "Laos", "Bhutan", "Israel", "Jordan", "Syria", "Lebanon", "United Arab Emirates|UAE", "Qatar", "Kazakhstan", "Turkey"],
+        "5": ["Uzbekistan", "Maldives", "Kuwait", "Oman", "Yemen", "Bahrain", "Brunei", "Armenia", "Azerbaijan", "Georgia", "Cyprus", "Taiwan", "Kyrgyzstan", "Tajikistan", "Turkmenistan", "Palestine", "Egypt"],
+        "6": ["East Timor|Timor-Leste"]
+      }
+    },
+    {
+      "id": "geo-country-that-lies-entirely-on-islands",
+      "difficulty": "medium",
+      "prompt": "Name a country that lies entirely on islands",
+      "explanation": "Island states range from Indonesia's thousands of islands to tiny Nauru.",
+      "tiers": {
+        "1": ["Japan", "United Kingdom|UK|Britain", "Australia"],
+        "2": ["New Zealand", "Indonesia", "Philippines", "Sri Lanka"],
+        "3": ["Madagascar", "Iceland", "Cuba", "Ireland", "Jamaica"],
+        "4": ["Maldives", "Singapore", "Cyprus", "Malta", "Mauritius", "Fiji"],
+        "5": ["Seychelles", "Bahamas", "Barbados", "Trinidad and Tobago", "Haiti", "Dominican Republic", "Papua New Guinea", "Taiwan", "Bahrain", "Samoa", "Tonga", "Cape Verde|Cabo Verde", "Sao Tome and Principe", "East Timor|Timor-Leste", "Brunei", "Vanuatu", "Solomon Islands", "Kiribati", "Tuvalu", "Nauru", "Palau", "Marshall Islands", "Micronesia", "Saint Lucia", "Grenada", "Saint Vincent and the Grenadines", "Antigua and Barbuda", "Saint Kitts and Nevis", "Dominica"],
+        "6": ["Comoros"]
+      }
+    },
+    {
+      "id": "geo-landlocked-country",
+      "difficulty": "medium",
+      "prompt": "Name a landlocked country",
+      "explanation": "More than 40 countries have no coastline on an ocean.",
+      "tiers": {
+        "1": ["Switzerland", "Nepal"],
+        "2": ["Mongolia", "Austria", "Afghanistan"],
+        "3": ["Bolivia", "Hungary", "Bhutan", "Paraguay", "Zimbabwe"],
+        "4": ["Czech Republic|Czechia", "Slovakia", "Uganda", "Zambia", "Chad", "Mali", "Niger", "Botswana", "Ethiopia", "Kazakhstan", "Laos", "Luxembourg", "Serbia"],
+        "5": ["Uzbekistan", "Liechtenstein", "San Marino", "Vatican City|Vatican", "Andorra", "Rwanda", "Burundi", "Malawi", "Burkina Faso", "Lesotho", "Belarus", "Moldova", "North Macedonia|Macedonia", "South Sudan", "Central African Republic|CAR", "Kyrgyzstan", "Tajikistan", "Turkmenistan", "Armenia", "Azerbaijan", "Kosovo"],
+        "6": ["Eswatini|Swaziland"]
+      }
+    },
+    {
+      "id": "geo-state-of-the-united-states",
+      "difficulty": "easy",
+      "prompt": "Name a state of the United States",
+      "explanation": "There are 50 states; Washington, D.C. is not one of them.",
+      "tiers": {
+        "1": ["California", "Texas", "New York", "Florida"],
+        "2": ["Alaska", "Hawaii", "Washington", "Nevada"],
+        "3": ["Ohio", "Illinois", "Arizona", "Colorado", "Georgia", "Alabama", "Michigan", "Virginia"],
+        "4": ["Oregon", "Utah", "Kansas", "Montana", "Tennessee", "Kentucky", "Louisiana", "Massachusetts", "Pennsylvania", "New Jersey", "North Carolina", "South Carolina", "Minnesota", "Missouri", "Indiana"],
+        "5": ["Maine", "Vermont", "Idaho", "Iowa", "Oklahoma", "Arkansas", "Mississippi", "Wisconsin", "Maryland", "Nebraska", "New Mexico", "Connecticut", "West Virginia", "Wyoming", "North Dakota", "South Dakota", "New Hampshire", "Rhode Island"],
+        "6": ["Delaware"]
+      }
+    },
+    {
+      "id": "geo-us-state-that-borders-canada-by-land-or-water",
+      "difficulty": "medium",
+      "prompt": "Name a US state that borders Canada by land or water",
+      "explanation": "Thirteen states share a land or water boundary with Canada.",
+      "tiers": {
+        "1": ["Alaska", "Washington"],
+        "2": ["New York", "Michigan", "Maine"],
+        "3": ["Montana", "Minnesota", "North Dakota"],
+        "4": ["Vermont"],
+        "5": ["Idaho", "New Hampshire", "Pennsylvania"],
+        "6": ["Ohio"]
+      }
+    },
+    {
+      "id": "geo-one-of-the-earths-oceans",
+      "difficulty": "easy",
+      "prompt": "Name one of the Earth's oceans",
+      "explanation": "Most geographers now count five oceans.",
+      "tiers": {
+        "1": ["Pacific|Pacific Ocean", "Atlantic|Atlantic Ocean"],
+        "2": ["Indian|Indian Ocean"],
+        "4": ["Arctic|Arctic Ocean"],
+        "6": ["Southern|Southern Ocean|Antarctic Ocean|Antarctic"]
+      }
+    },
+    {
+      "id": "geo-one-of-the-seven-continents",
+      "difficulty": "easy",
+      "prompt": "Name one of the seven continents",
+      "explanation": "The usual seven are Africa, Antarctica, Asia, Australia, Europe, North America and South America.",
+      "tiers": {
+        "1": ["Asia", "Africa"],
+        "2": ["Europe"],
+        "3": ["North America", "South America"],
+        "4": ["Australia|Oceania"],
+        "6": ["Antarctica"]
+      }
+    },
+    {
+      "id": "geo-desert",
+      "difficulty": "easy",
+      "prompt": "Name a desert",
+      "explanation": "Antarctica is technically the largest desert, because deserts are defined by how little rain or snow falls.",
+      "tiers": {
+        "1": ["Sahara"],
+        "2": ["Gobi"],
+        "3": ["Thar", "Kalahari", "Arabian"],
+        "4": ["Atacama", "Mojave", "Namib"],
+        "5": ["Sonoran", "Taklamakan", "Great Victoria", "Patagonian", "Negev", "Great Basin", "Rub al Khali|Empty Quarter", "Arctic", "Karakum", "Kyzylkum", "Simpson", "Great Sandy", "Gibson", "Chihuahuan", "Syrian", "Danakil", "Judaean", "Sinai", "Nubian", "Libyan", "Tanami", "Dasht-e Kavir", "Dasht-e Lut", "Sechura", "Ogaden", "Painted Desert"],
+        "6": ["Antarctic|Antarctica"]
+      }
+    },
+    {
+      "id": "geo-mountain-higher-than-8-000-metres",
+      "difficulty": "hard",
+      "prompt": "Name a mountain higher than 8,000 metres",
+      "explanation": "All 14 of the eight-thousanders are in the Himalaya and Karakoram.",
+      "tiers": {
+        "1": ["Everest|Mount Everest"],
+        "2": ["K2"],
+        "3": ["Kangchenjunga|Kanchenjunga", "Nanga Parbat"],
+        "4": ["Lhotse", "Annapurna", "Makalu"],
+        "5": ["Dhaulagiri", "Manaslu", "Cho Oyu", "Gasherbrum I|Gasherbrum 1|Hidden Peak", "Broad Peak", "Gasherbrum II|Gasherbrum 2"],
+        "6": ["Shishapangma"]
+      }
+    },
+    {
+      "id": "geo-mountain-range",
+      "difficulty": "easy",
+      "prompt": "Name a mountain range",
+      "explanation": "The Andes form the longest mountain range on land.",
+      "tiers": {
+        "1": ["Himalayas|Himalaya", "Alps", "Andes"],
+        "2": ["Rocky Mountains|Rockies"],
+        "3": ["Pyrenees", "Appalachians"],
+        "4": ["Urals", "Atlas", "Karakoram", "Hindu Kush", "Aravalli", "Western Ghats", "Sierra Nevada"],
+        "5": ["Caucasus", "Carpathians", "Apennines", "Great Dividing Range", "Drakensberg", "Cascades", "Altai", "Pamirs", "Tian Shan", "Vindhya", "Eastern Ghats", "Sierra Madre", "Zagros", "Balkans", "Satpura", "Elburz|Alborz", "Taurus", "Southern Alps", "Ahaggar", "Tibesti", "Brooks Range", "Alaska Range", "Jura", "Transantarctic", "Dinaric Alps", "Harz", "Pennines", "Scandinavian Mountains", "Ruwenzori"],
+        "6": ["Kunlun"]
+      }
+    },
+    {
+      "id": "geo-one-of-north-americas-great-lakes",
+      "difficulty": "medium",
+      "prompt": "Name one of North America's Great Lakes",
+      "explanation": "Superior, Michigan, Huron, Erie and Ontario.",
+      "tiers": {
+        "1": ["Superior|Lake Superior"],
+        "2": ["Michigan|Lake Michigan"],
+        "3": ["Huron|Lake Huron"],
+        "4": ["Erie|Lake Erie"],
+        "6": ["Ontario|Lake Ontario"]
+      }
+    },
+    {
+      "id": "geo-country-whose-capital-city-starts-with-the-same-letter-as-the-country",
+      "difficulty": "hard",
+      "prompt": "Name a country whose capital city starts with the same letter as the country",
+      "explanation": "Examples range from Algiers in Algeria to Seoul in South Korea.",
+      "tiers": {
+        "1": ["Mexico", "Brazil"],
+        "2": ["Algeria", "Singapore"],
+        "3": ["Sweden", "Kuwait", "Vatican City|Vatican"],
+        "4": ["Tunisia", "Luxembourg", "Monaco", "Guatemala", "Panama", "Belgium"],
+        "5": ["South Korea", "San Marino", "Andorra", "Djibouti", "Barbados", "Niger", "Guyana", "Brunei", "Maldives", "Marshall Islands", "Mozambique", "Papua New Guinea", "Sao Tome and Principe", "Sri Lanka", "Taiwan"],
+        "6": ["Belize"]
+      }
+    },
+    {
+      "id": "geo-country-that-the-equator-passes-through",
+      "difficulty": "medium",
+      "prompt": "Name a country that the Equator passes through",
+      "explanation": "The line crosses the land or waters of 13 countries.",
+      "tiers": {
+        "1": ["Ecuador", "Brazil"],
+        "2": ["Kenya"],
+        "3": ["Indonesia", "Uganda", "Colombia"],
+        "4": ["Democratic Republic of the Congo|DR Congo|DRC|Congo", "Somalia", "Gabon"],
+        "5": ["Republic of the Congo|Congo Brazzaville", "Maldives", "Kiribati"],
+        "6": ["Sao Tome and Principe|Sao Tome"]
+      }
+    },
+    {
+      "id": "geo-country-that-the-tropic-of-capricorn-passes-through",
+      "difficulty": "hard",
+      "prompt": "Name a country that the Tropic of Capricorn passes through",
+      "explanation": "The southern tropic crosses ten countries on three continents.",
+      "tiers": {
+        "1": ["Australia", "Brazil"],
+        "2": ["South Africa"],
+        "3": ["Argentina", "Chile"],
+        "4": ["Madagascar", "Namibia"],
+        "5": ["Botswana", "Mozambique"],
+        "6": ["Paraguay"]
+      }
+    },
+    {
+      "id": "geo-country-that-the-tropic-of-cancer-passes-through",
+      "difficulty": "hard",
+      "prompt": "Name a country that the Tropic of Cancer passes through",
+      "explanation": "The northern tropic runs from Mexico across North Africa, Arabia and India to Taiwan.",
+      "tiers": {
+        "1": ["India", "Mexico"],
+        "2": ["Egypt"],
+        "3": ["China", "Saudi Arabia"],
+        "4": ["Algeria", "Libya", "Bangladesh"],
+        "5": ["Oman", "United Arab Emirates|UAE", "Myanmar|Burma", "Taiwan", "Niger", "Mali", "Mauritania", "Western Sahara"],
+        "6": ["Bahamas"]
+      }
+    },
+    {
+      "id": "geo-sea-that-washes-the-shores-of-europe",
+      "difficulty": "easy",
+      "prompt": "Name a sea that washes the shores of Europe",
+      "explanation": "Europe's coastline is edged by many seas, large and small.",
+      "tiers": {
+        "1": ["Mediterranean|Mediterranean Sea"],
+        "2": ["North Sea", "Baltic|Baltic Sea"],
+        "3": ["Black Sea"],
+        "4": ["Adriatic|Adriatic Sea", "Aegean|Aegean Sea", "Caspian|Caspian Sea"],
+        "5": ["Irish Sea", "Ionian|Ionian Sea", "Norwegian Sea", "Barents|Barents Sea", "Celtic Sea", "Tyrrhenian|Tyrrhenian Sea", "Ligurian|Ligurian Sea", "Azov|Sea of Azov", "White Sea", "Kara Sea", "Greenland Sea", "Balearic|Balearic Sea", "Wadden Sea"],
+        "6": ["Marmara|Sea of Marmara"]
+      }
+    },
+    {
+      "id": "geo-country-with-a-mediterranean-coastline",
+      "difficulty": "medium",
+      "prompt": "Name a country with a Mediterranean coastline",
+      "explanation": "More than 20 countries and territories border the Mediterranean.",
+      "tiers": {
+        "1": ["Italy", "Spain", "Greece", "France"],
+        "2": ["Egypt", "Turkey"],
+        "3": ["Morocco", "Croatia"],
+        "4": ["Israel", "Algeria", "Tunisia", "Libya", "Cyprus", "Malta"],
+        "5": ["Lebanon", "Albania", "Monaco", "Syria", "Montenegro", "Slovenia", "Palestine", "United Kingdom|UK|Britain|Gibraltar"],
+        "6": ["Bosnia and Herzegovina|Bosnia"]
+      }
+    },
+    {
+      "id": "geo-country-with-a-coast-on-the-red-sea-or-its-gulfs",
+      "difficulty": "medium",
+      "prompt": "Name a country with a coast on the Red Sea or its gulfs",
+      "explanation": "The Red Sea separates north-east Africa from the Arabian Peninsula.",
+      "tiers": {
+        "1": ["Egypt", "Saudi Arabia"],
+        "3": ["Yemen", "Sudan"],
+        "4": ["Jordan", "Israel"],
+        "5": ["Eritrea"],
+        "6": ["Djibouti"]
+      }
+    },
+    {
+      "id": "geo-country-with-a-coast-on-the-caspian-sea",
+      "difficulty": "hard",
+      "prompt": "Name a country with a coast on the Caspian Sea",
+      "explanation": "Five countries share the world's largest inland body of water.",
+      "tiers": {
+        "1": ["Russia"],
+        "2": ["Iran"],
+        "3": ["Kazakhstan"],
+        "4": ["Azerbaijan"],
+        "6": ["Turkmenistan"]
+      }
+    },
+    {
+      "id": "geo-country-with-a-coast-on-the-black-sea",
+      "difficulty": "medium",
+      "prompt": "Name a country with a coast on the Black Sea",
+      "explanation": "Six countries surround the Black Sea.",
+      "tiers": {
+        "1": ["Turkey", "Russia"],
+        "2": ["Ukraine"],
+        "3": ["Romania", "Bulgaria"],
+        "6": ["Georgia"]
+      }
+    },
+    {
+      "id": "geo-city-in-japan",
+      "difficulty": "easy",
+      "prompt": "Name a city in Japan",
+      "explanation": "Tokyo's metropolitan area is among the most populous urban regions on Earth.",
+      "tiers": {
+        "1": ["Tokyo", "Osaka", "Kyoto"],
+        "2": ["Hiroshima", "Nagasaki"],
+        "3": ["Yokohama", "Sapporo", "Nara"],
+        "4": ["Nagoya", "Kobe", "Fukuoka"],
+        "5": ["Sendai", "Kawasaki", "Saitama", "Chiba", "Kanazawa", "Nagano", "Nikko", "Kamakura", "Himeji", "Okinawa|Naha", "Niigata", "Hamamatsu", "Shizuoka", "Okayama", "Kumamoto", "Kagoshima", "Matsuyama", "Hakodate", "Takayama", "Otaru", "Asahikawa", "Aomori", "Akita", "Morioka", "Toyama", "Gifu", "Wakayama", "Matsue", "Tottori", "Takamatsu", "Kochi", "Tokushima", "Oita", "Miyazaki", "Saga", "Yamagata", "Fukushima", "Utsunomiya", "Maebashi", "Mito", "Kofu", "Fukui", "Otsu", "Tsu", "Yamaguchi", "Sakai"],
+        "6": ["Kitakyushu"]
+      }
+    },
+    {
+      "id": "geo-city-in-australia",
+      "difficulty": "medium",
+      "prompt": "Name a city in Australia",
+      "explanation": "Canberra was purpose-built as a compromise between Sydney and Melbourne.",
+      "tiers": {
+        "1": ["Sydney", "Melbourne"],
+        "2": ["Brisbane", "Perth"],
+        "3": ["Adelaide", "Canberra"],
+        "4": ["Darwin", "Hobart", "Gold Coast", "Cairns"],
+        "5": ["Newcastle", "Wollongong", "Geelong", "Townsville", "Alice Springs", "Sunshine Coast", "Ballarat", "Bendigo", "Launceston", "Mackay", "Rockhampton", "Bunbury", "Broome", "Kalgoorlie", "Mildura", "Wagga Wagga", "Albury", "Bundaberg", "Port Macquarie", "Coffs Harbour"],
+        "6": ["Toowoomba"]
+      }
+    },
+    {
+      "id": "geo-canadian-province-or-territory",
+      "difficulty": "medium",
+      "prompt": "Name a Canadian province or territory",
+      "explanation": "Canada has ten provinces and three territories.",
+      "tiers": {
+        "1": ["Ontario", "Quebec"],
+        "2": ["British Columbia|BC", "Alberta"],
+        "3": ["Manitoba", "Nova Scotia", "Yukon"],
+        "4": ["Saskatchewan", "New Brunswick"],
+        "5": ["Newfoundland and Labrador|Newfoundland", "Nunavut", "Northwest Territories|NWT"],
+        "6": ["Prince Edward Island|PEI"]
+      }
+    },
+    {
+      "id": "geo-capital-city-in-africa",
+      "difficulty": "medium",
+      "prompt": "Name a capital city in Africa",
+      "explanation": "Some African states split the duties of a capital; South Africa has three.",
+      "tiers": {
+        "1": ["Cairo", "Nairobi"],
+        "2": ["Abuja", "Pretoria", "Addis Ababa", "Accra", "Rabat"],
+        "3": ["Algiers", "Tunis", "Tripoli", "Khartoum", "Kampala", "Dakar", "Harare", "Mogadishu", "Cape Town"],
+        "4": ["Luanda", "Lusaka", "Kinshasa", "Windhoek", "Dodoma", "Antananarivo", "Bamako", "Monrovia", "Freetown", "Kigali", "Maputo", "Niamey", "Juba"],
+        "5": ["Gaborone", "Lilongwe", "Yaounde", "Ouagadougou", "Libreville", "Lome", "Conakry", "Asmara", "Port Louis", "N'Djamena|Ndjamena", "Bangui", "Brazzaville", "Nouakchott", "Bloemfontein", "Yamoussoukro", "Djibouti", "Mbabane", "Banjul", "Bissau", "Porto-Novo", "Malabo", "Moroni", "Praia", "Sao Tome", "Victoria", "Gitega", "Ciudad de la Paz|Oyala"],
+        "6": ["Maseru"]
+      }
+    },
+    {
+      "id": "geo-capital-city-in-south-america",
+      "difficulty": "medium",
+      "prompt": "Name a capital city in South America",
+      "explanation": "Bolivia has two capitals: Sucre and La Paz.",
+      "tiers": {
+        "1": ["Buenos Aires", "Lima"],
+        "2": ["Brasilia", "Santiago", "Bogota"],
+        "3": ["Caracas", "Quito"],
+        "4": ["La Paz", "Montevideo"],
+        "5": ["Asuncion", "Sucre", "Georgetown"],
+        "6": ["Paramaribo"]
+      }
+    },
+    {
+      "id": "geo-independent-island-country-in-the-caribbean",
+      "difficulty": "medium",
+      "prompt": "Name an independent island country in the Caribbean",
+      "explanation": "Thirteen sovereign states lie on Caribbean and Atlantic islands of the region.",
+      "tiers": {
+        "1": ["Cuba", "Jamaica"],
+        "2": ["Bahamas", "Haiti", "Dominican Republic"],
+        "3": ["Barbados", "Trinidad and Tobago|Trinidad"],
+        "4": ["Saint Lucia", "Grenada"],
+        "5": ["Antigua and Barbuda|Antigua", "Dominica", "Saint Vincent and the Grenadines|Saint Vincent"],
+        "6": ["Saint Kitts and Nevis|Saint Kitts"]
+      }
+    },
+    {
+      "id": "geo-country-in-central-america",
+      "difficulty": "medium",
+      "prompt": "Name a country in Central America",
+      "explanation": "Seven countries make up the isthmus between Mexico and Colombia.",
+      "tiers": {
+        "1": ["Panama", "Costa Rica"],
+        "2": ["Guatemala"],
+        "3": ["Honduras", "Nicaragua"],
+        "4": ["El Salvador"],
+        "6": ["Belize"]
+      }
+    },
+    {
+      "id": "geo-country-whose-national-flag-is-only-red-and-white",
+      "difficulty": "medium",
+      "prompt": "Name a country whose national flag is only red and white",
+      "explanation": "Red and white is one of the most common flag pairings.",
+      "tiers": {
+        "1": ["Japan", "Canada", "Switzerland"],
+        "2": ["Denmark", "Poland"],
+        "3": ["Indonesia", "Austria"],
+        "4": ["Turkey", "Peru"],
+        "5": ["Singapore", "Monaco", "Latvia", "Tunisia", "Tonga", "Bahrain"],
+        "6": ["Georgia"]
+      }
+    },
+    {
+      "id": "geo-country-with-a-crescent-on-its-national-flag",
+      "difficulty": "medium",
+      "prompt": "Name a country with a crescent on its national flag",
+      "explanation": "The crescent appears on flags from North Africa to South-East Asia.",
+      "tiers": {
+        "1": ["Turkey", "Pakistan"],
+        "3": ["Algeria", "Malaysia", "Singapore"],
+        "4": ["Tunisia", "Maldives", "Azerbaijan", "Nepal"],
+        "5": ["Uzbekistan", "Libya", "Mauritania", "Comoros", "Western Sahara", "Northern Cyprus", "Croatia", "Moldova"],
+        "6": ["Turkmenistan"]
+      }
+    },
+    {
+      "id": "geo-line-on-the-london-underground",
+      "difficulty": "medium",
+      "prompt": "Name a line on the London Underground",
+      "explanation": "The Underground has eleven named lines.",
+      "tiers": {
+        "1": ["Central", "Northern"],
+        "2": ["Circle", "Piccadilly"],
+        "3": ["Victoria", "District", "Jubilee"],
+        "4": ["Bakerloo", "Metropolitan"],
+        "5": ["Hammersmith and City"],
+        "6": ["Waterloo and City"]
+      }
+    },
+    {
+      "id": "geo-one-of-the-official-languages-of-south-africa",
+      "difficulty": "hard",
+      "prompt": "Name one of the official languages of South Africa",
+      "explanation": "South Africa has twelve official languages; sign language was added in 2023.",
+      "tiers": {
+        "1": ["English", "Afrikaans"],
+        "2": ["Zulu|isiZulu", "Xhosa|isiXhosa"],
+        "4": ["Sotho|Sesotho|Southern Sotho", "Tswana|Setswana"],
+        "5": ["Swazi|Swati|siSwati", "Ndebele|isiNdebele", "Sign Language|South African Sign Language", "Tsonga|Xitsonga", "Northern Sotho|Sepedi|Pedi"],
+        "6": ["Venda|Tshivenda"]
+      }
+    },
+    {
+      "id": "geo-official-language-of-switzerland",
+      "difficulty": "medium",
+      "prompt": "Name an official language of Switzerland",
+      "explanation": "Switzerland has four national languages.",
+      "tiers": {
+        "1": ["German|Swiss German"],
+        "2": ["French"],
+        "4": ["Italian"],
+        "6": ["Romansh|Romansch"]
+      }
+    },
+    {
+      "id": "geo-famous-river-in-europe",
+      "difficulty": "easy",
+      "prompt": "Name a famous river in Europe",
+      "explanation": "The Volga is Europe's longest river, running entirely within Russia.",
+      "tiers": {
+        "1": ["Thames", "Danube", "Seine", "Rhine"],
+        "3": ["Volga", "Tiber", "Loire", "Po"],
+        "4": ["Rhone|Rhône", "Elbe", "Tagus", "Shannon", "Severn", "Mersey"],
+        "5": ["Vistula", "Dnieper", "Don", "Ebro", "Douro", "Oder", "Meuse", "Arno", "Clyde", "Avon", "Moselle", "Main", "Neckar", "Adige", "Guadalquivir", "Guadiana", "Dniester", "Ural", "Pechora", "Northern Dvina", "Daugava", "Neman|Nemunas", "Sava", "Drava", "Tisza", "Inn", "Isar", "Spree", "Weser", "Ems", "Marne", "Saone", "Dordogne", "Tyne", "Trent", "Humber", "Glomma", "Liffey", "Wye"],
+        "6": ["Garonne"]
+      }
+    },
+    {
+      "id": "geo-country-in-oceania",
+      "difficulty": "medium",
+      "prompt": "Name a country in Oceania",
+      "explanation": "Oceania's fourteen sovereign states stretch from Australia across the Pacific.",
+      "tiers": {
+        "1": ["Australia", "New Zealand"],
+        "2": ["Fiji"],
+        "3": ["Papua New Guinea", "Samoa", "Tonga"],
+        "4": ["Vanuatu", "Solomon Islands"],
+        "5": ["Kiribati", "Tuvalu", "Nauru", "Marshall Islands", "Micronesia"],
+        "6": ["Palau"]
+      }
+    },
+    {
+      "id": "geo-country-whose-english-name-ends-in-stan",
+      "difficulty": "medium",
+      "prompt": "Name a country whose English name ends in \"stan\"",
+      "explanation": "The Persian suffix \"stan\" means \"land of\" or \"place of\".",
+      "tiers": {
+        "1": ["Pakistan", "Afghanistan"],
+        "2": ["Kazakhstan"],
+        "3": ["Uzbekistan"],
+        "4": ["Turkmenistan"],
+        "5": ["Tajikistan"],
+        "6": ["Kyrgyzstan"]
+      }
+    },
+    {
+      "id": "geo-famous-waterfall",
+      "difficulty": "medium",
+      "prompt": "Name a famous waterfall",
+      "explanation": "Venezuela's Angel Falls is the world's highest uninterrupted waterfall.",
+      "tiers": {
+        "1": ["Niagara Falls|Niagara", "Victoria Falls"],
+        "2": ["Angel Falls|Angel|Kerepakupai Meru|Kerepakupai"],
+        "3": ["Iguazu Falls|Iguacu Falls|Iguazu|Iguassu"],
+        "4": ["Jog Falls|Jog", "Yosemite Falls|Yosemite", "Athirappilly|Athirapally Falls", "Rhine Falls"],
+        "5": ["Gullfoss", "Dettifoss", "Kaieteur Falls|Kaieteur", "Tugela Falls|Tugela", "Dudhsagar", "Sutherland Falls", "Nohkalikai Falls|Nohkalikai", "Shoshone Falls", "Ban Gioc", "Plitvice", "Seljalandsfoss", "Skogafoss", "Huangguoshu"],
+        "6": ["Multnomah Falls|Multnomah"]
+      }
+    },
+    {
+      "id": "geo-capital-city-of-any-us-state",
+      "difficulty": "hard",
+      "prompt": "Name the capital city of any US state",
+      "explanation": "Most US state capitals are not the state's largest city.",
+      "tiers": {
+        "1": ["Sacramento", "Austin", "Albany"],
+        "2": ["Boston", "Atlanta", "Denver"],
+        "3": ["Phoenix", "Honolulu", "Juneau", "Nashville"],
+        "4": ["Tallahassee", "Springfield", "Columbus", "Olympia", "Salem", "Richmond", "Santa Fe", "Salt Lake City", "Indianapolis"],
+        "5": ["Harrisburg", "Lansing", "Madison", "Saint Paul", "Baton Rouge", "Montgomery", "Little Rock", "Oklahoma City", "Raleigh", "Columbia", "Des Moines", "Annapolis", "Trenton", "Hartford", "Providence", "Concord", "Augusta", "Dover", "Charleston", "Frankfort", "Jackson", "Jefferson City", "Lincoln", "Topeka", "Pierre", "Bismarck", "Helena", "Boise", "Cheyenne", "Carson City"],
+        "6": ["Montpelier"]
+      }
+    },
+    {
+      "id": "geo-one-of-the-countries-that-make-up-the-united-kingdom",
+      "difficulty": "easy",
+      "prompt": "Name one of the countries that make up the United Kingdom",
+      "explanation": "The UK is made up of England, Scotland, Wales and Northern Ireland.",
+      "tiers": {
+        "1": ["England"],
+        "2": ["Scotland"],
+        "4": ["Wales"],
+        "6": ["Northern Ireland"]
+      }
+    },
+    {
+      "id": "geo-capital-city-in-europe",
+      "difficulty": "easy",
+      "prompt": "Name a capital city in Europe",
+      "explanation": "From Reykjavik to Nicosia, Europe has more than forty capitals.",
+      "tiers": {
+        "1": ["London", "Paris", "Rome"],
+        "2": ["Berlin", "Madrid"],
+        "3": ["Athens", "Lisbon", "Vienna", "Amsterdam", "Moscow", "Dublin", "Brussels", "Prague", "Oslo", "Stockholm"],
+        "4": ["Copenhagen", "Budapest", "Warsaw", "Helsinki", "Reykjavik", "Bern|Berne", "Kyiv|Kiev"],
+        "5": ["Belgrade", "Sofia", "Bucharest", "Zagreb", "Tallinn", "Riga", "Vilnius", "Ljubljana", "Bratislava", "Valletta", "Sarajevo", "Tirana", "Minsk", "Skopje", "Podgorica", "Chisinau", "Andorra la Vella|Andorra", "San Marino", "Monaco", "Luxembourg|Luxembourg City", "Nicosia", "Pristina", "Vatican City", "Edinburgh", "Cardiff", "Belfast", "Tbilisi", "Yerevan", "Baku"],
+        "6": ["Vaduz"]
+      }
+    },
+    {
+      "id": "geo-island-larger-than-great-britain",
+      "difficulty": "hard",
+      "prompt": "Name an island larger than Great Britain",
+      "explanation": "Only eight islands are bigger than Great Britain.",
+      "tiers": {
+        "1": ["Greenland"],
+        "2": ["Madagascar"],
+        "3": ["Borneo", "New Guinea"],
+        "4": ["Sumatra"],
+        "5": ["Baffin Island|Baffin", "Honshu"],
+        "6": ["Victoria Island"]
+      }
+    },
+    {
+      "id": "geo-strait",
+      "difficulty": "medium",
+      "prompt": "Name a strait",
+      "explanation": "A strait is a narrow channel joining two larger bodies of water.",
+      "tiers": {
+        "1": ["Strait of Gibraltar|Gibraltar", "Bering Strait|Bering"],
+        "2": ["Strait of Hormuz|Hormuz", "Strait of Malacca|Malacca"],
+        "3": ["Bosphorus|Bosporus", "Strait of Dover|Dover"],
+        "4": ["Palk Strait|Palk", "Strait of Magellan|Magellan", "Dardanelles"],
+        "5": ["Sunda Strait|Sunda", "Cook Strait|Cook", "Taiwan Strait|Taiwan", "Strait of Messina|Messina", "Bass Strait|Bass", "Bab-el-Mandeb|Bab al-Mandab", "Davis Strait|Davis", "Denmark Strait", "Florida Strait|Straits of Florida", "Korea Strait", "Tsugaru Strait|Tsugaru", "Strait of Otranto|Otranto", "Kerch Strait|Kerch", "Hudson Strait", "Lombok Strait", "Johor Strait"],
+        "6": ["Torres Strait|Torres"]
+      }
+    }
+  ]
+}

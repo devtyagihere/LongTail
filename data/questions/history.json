@@ -1,0 +1,720 @@
+{
+  "category": "history",
+  "questions": [
+    {
+      "id": "his-one-of-the-seven-wonders-of-the-ancient-world",
+      "difficulty": "easy",
+      "prompt": "Name one of the Seven Wonders of the Ancient World",
+      "explanation": "Only the Great Pyramid of Giza still largely stands.",
+      "tiers": {
+        "1": ["Great Pyramid of Giza|Great Pyramid|Pyramids of Giza|Pyramids"],
+        "2": ["Hanging Gardens of Babylon|Hanging Gardens"],
+        "3": ["Colossus of Rhodes|Colossus"],
+        "4": ["Lighthouse of Alexandria|Pharos of Alexandria|Pharos"],
+        "5": ["Statue of Zeus at Olympia|Statue of Zeus", "Temple of Artemis|Temple of Artemis at Ephesus"],
+        "6": ["Mausoleum at Halicarnassus|Mausoleum"]
+      }
+    },
+    {
+      "id": "his-one-of-the-new-seven-wonders-of-the-world-chosen-in-2007",
+      "difficulty": "easy",
+      "prompt": "Name one of the New Seven Wonders of the World chosen in 2007",
+      "explanation": "A global vote picked seven surviving landmarks.",
+      "tiers": {
+        "1": ["Great Wall of China|Great Wall", "Taj Mahal"],
+        "2": ["Colosseum", "Machu Picchu"],
+        "3": ["Petra"],
+        "4": ["Christ the Redeemer"],
+        "6": ["Chichen Itza"]
+      }
+    },
+    {
+      "id": "his-president-of-the-united-states",
+      "difficulty": "easy",
+      "prompt": "Name a president of the United States",
+      "explanation": "Lincoln, Washington and Jefferson are among more than forty presidents.",
+      "tiers": {
+        "1": ["George Washington|Washington", "Abraham Lincoln|Lincoln", "Barack Obama|Obama", "Donald Trump|Trump"],
+        "2": ["John F Kennedy|JFK|Kennedy", "Thomas Jefferson|Jefferson", "Joe Biden|Biden"],
+        "3": ["George W Bush|George Bush|Bush", "Bill Clinton|Clinton", "Ronald Reagan|Reagan", "Franklin D Roosevelt|Franklin Roosevelt|FDR|Roosevelt", "Richard Nixon|Nixon"],
+        "4": ["Theodore Roosevelt|Teddy Roosevelt", "John Adams|Adams", "Jimmy Carter|Carter", "Dwight Eisenhower|Eisenhower", "Harry Truman|Truman", "George H W Bush"],
+        "5": ["James Madison|Madison", "Woodrow Wilson|Wilson", "Ulysses Grant|Grant", "Andrew Jackson|Jackson", "Lyndon Johnson|Lyndon B Johnson|LBJ|Johnson", "James Monroe|Monroe", "Gerald Ford|Ford", "John Quincy Adams", "Martin Van Buren|Van Buren", "William Henry Harrison", "John Tyler|Tyler", "James Polk|Polk", "Zachary Taylor|Taylor", "Franklin Pierce|Pierce", "James Buchanan|Buchanan", "Andrew Johnson", "Rutherford Hayes|Hayes", "James Garfield|Garfield", "Chester Arthur|Arthur", "Grover Cleveland|Cleveland", "Benjamin Harrison|Harrison", "William McKinley|McKinley", "William Howard Taft|Taft", "Warren Harding|Harding", "Calvin Coolidge|Coolidge", "Herbert Hoover|Hoover"],
+        "6": ["Millard Fillmore|Fillmore"]
+      }
+    },
+    {
+      "id": "his-british-prime-minister-who-took-office-before-2025",
+      "difficulty": "medium",
+      "prompt": "Name a British prime minister who took office before 2025",
+      "explanation": "Robert Walpole is generally regarded as the first, from 1721.",
+      "tiers": {
+        "1": ["Winston Churchill|Churchill", "Margaret Thatcher|Thatcher", "Boris Johnson|Johnson"],
+        "2": ["Tony Blair|Blair", "David Cameron|Cameron", "Keir Starmer|Starmer"],
+        "3": ["Theresa May|May", "Rishi Sunak|Sunak", "Liz Truss|Truss", "Gordon Brown|Brown"],
+        "4": ["John Major|Major", "Neville Chamberlain|Chamberlain", "Clement Attlee|Attlee", "Benjamin Disraeli|Disraeli", "William Gladstone|Gladstone"],
+        "5": ["Robert Walpole|Walpole", "William Pitt the Younger|Pitt the Younger|Pitt", "David Lloyd George|Lloyd George", "Harold Wilson|Wilson", "Harold Macmillan|Macmillan", "Anthony Eden|Eden", "Robert Peel|Peel", "Edward Heath|Heath", "James Callaghan|Callaghan", "Duke of Wellington|Wellington", "Spencer Compton|Earl of Wilmington", "Henry Pelham|Pelham", "Duke of Newcastle", "Duke of Devonshire", "Earl of Bute|Bute", "George Grenville", "Marquess of Rockingham|Rockingham", "William Pitt the Elder|Pitt the Elder|Earl of Chatham", "Duke of Grafton|Grafton", "Lord North|North", "Earl of Shelburne|Shelburne", "Duke of Portland|Portland", "Henry Addington|Addington", "William Grenville", "Lord Liverpool|Liverpool", "George Canning|Canning", "Viscount Goderich|Goderich", "Earl Grey|Grey", "Lord Melbourne|Melbourne", "John Russell|Russell", "Earl of Derby|Derby", "Earl of Aberdeen|Aberdeen", "Lord Palmerston|Palmerston", "Lord Salisbury|Salisbury", "Earl of Rosebery|Rosebery", "Arthur Balfour|Balfour", "Henry Campbell-Bannerman|Campbell-Bannerman", "Herbert Asquith|Asquith", "Andrew Bonar Law|Bonar Law", "Stanley Baldwin|Baldwin", "Ramsay MacDonald|MacDonald", "Alec Douglas-Home|Douglas-Home"],
+        "6": ["Spencer Perceval|Perceval"]
+      }
+    },
+    {
+      "id": "his-roman-emperor",
+      "difficulty": "medium",
+      "prompt": "Name a Roman emperor",
+      "explanation": "Julius Caesar was dictator, never emperor; Augustus was the first emperor.",
+      "tiers": {
+        "1": ["Augustus|Octavian", "Nero"],
+        "2": ["Caligula", "Constantine|Constantine the Great"],
+        "3": ["Marcus Aurelius", "Hadrian", "Claudius"],
+        "4": ["Tiberius", "Trajan", "Commodus", "Vespasian"],
+        "5": ["Titus", "Domitian", "Diocletian", "Caracalla", "Septimius Severus", "Antoninus Pius", "Justinian", "Galba", "Otho", "Vitellius", "Nerva", "Lucius Verus", "Pertinax", "Didius Julianus", "Geta", "Macrinus", "Severus Alexander|Alexander Severus", "Maximinus Thrax", "Gordian", "Philip the Arab", "Decius", "Valerian", "Gallienus", "Claudius Gothicus", "Aurelian", "Probus", "Maximian", "Constantius", "Galerius", "Licinius", "Julian|Julian the Apostate", "Jovian", "Valentinian", "Valens", "Gratian", "Theodosius", "Arcadius", "Honorius", "Romulus Augustulus"],
+        "6": ["Elagabalus"]
+      }
+    },
+    {
+      "id": "his-monarch-of-england-or-britain-since-1066-including-any-regnal-number",
+      "difficulty": "medium",
+      "prompt": "Name a monarch of England or Britain since 1066, including any regnal number",
+      "explanation": "The line runs from William the Conqueror to Charles III.",
+      "tiers": {
+        "1": ["Henry VIII|Henry 8|Henry the Eighth", "Elizabeth II|Elizabeth 2|Elizabeth the Second", "Victoria|Queen Victoria", "Charles III|Charles 3|King Charles"],
+        "2": ["Elizabeth I|Elizabeth 1|Elizabeth the First", "William the Conqueror|William I|William 1"],
+        "3": ["George VI|George 6", "Richard III|Richard 3", "Richard the Lionheart|Richard I|Richard 1", "Henry VII|Henry 7", "Charles I|Charles 1", "George III|George 3", "King John|John"],
+        "4": ["Charles II|Charles 2", "James I|James 1", "Mary I|Mary 1|Bloody Mary", "Henry V|Henry 5", "Edward VIII|Edward 8", "George V|George 5", "Anne|Queen Anne"],
+        "5": ["Edward VI|Edward 6", "George I|George 1", "George II|George 2", "George IV|George 4", "William IV|William 4", "Edward VII|Edward 7", "Edward I|Edward 1|Edward Longshanks", "James II|James 2", "Henry II|Henry 2", "Henry VI|Henry 6", "Edward IV|Edward 4", "William II|William 2|William Rufus", "Henry I|Henry 1", "Henry III|Henry 3", "Edward II|Edward 2", "Edward III|Edward 3", "Richard II|Richard 2", "Henry IV|Henry 4", "Edward V|Edward 5", "William III|William 3|William of Orange", "Mary II|Mary 2", "Lady Jane Grey|Jane"],
+        "6": ["Stephen"]
+      }
+    },
+    {
+      "id": "his-one-of-the-fifteen-republics-of-the-former-soviet-union",
+      "difficulty": "medium",
+      "prompt": "Name one of the fifteen republics of the former Soviet Union",
+      "explanation": "The USSR dissolved into fifteen states in 1991.",
+      "tiers": {
+        "1": ["Russia", "Ukraine"],
+        "2": ["Belarus", "Kazakhstan", "Georgia"],
+        "3": ["Lithuania", "Latvia", "Estonia", "Uzbekistan"],
+        "4": ["Armenia", "Azerbaijan"],
+        "5": ["Moldova", "Turkmenistan", "Tajikistan"],
+        "6": ["Kyrgyzstan"]
+      }
+    },
+    {
+      "id": "his-country-that-emerged-from-the-former-yugoslavia",
+      "difficulty": "medium",
+      "prompt": "Name a country that emerged from the former Yugoslavia",
+      "explanation": "Yugoslavia broke apart from 1991; Kosovo declared independence in 2008.",
+      "tiers": {
+        "1": ["Serbia", "Croatia"],
+        "2": ["Bosnia and Herzegovina|Bosnia"],
+        "3": ["Slovenia"],
+        "4": ["Montenegro"],
+        "5": ["North Macedonia|Macedonia"],
+        "6": ["Kosovo"]
+      }
+    },
+    {
+      "id": "his-ancient-civilisation",
+      "difficulty": "easy",
+      "prompt": "Name an ancient civilisation",
+      "explanation": "From Sumer to the Maya, many early societies built cities, writing and monuments.",
+      "tiers": {
+        "1": ["Egypt|Egyptian|Egyptians", "Rome|Roman|Romans", "Greece|Greek|Greeks"],
+        "2": ["Maya|Mayan|Mayans", "Mesopotamia"],
+        "3": ["Indus Valley|Harappan|Harappa|Indus", "Inca|Incas", "Aztec|Aztecs", "China|Chinese"],
+        "4": ["Sumer|Sumerian|Sumerians", "Babylon|Babylonian|Babylonians", "Persia|Persian"],
+        "5": ["Assyria|Assyrian", "Phoenicia|Phoenician", "Minoan|Minoans", "Olmec|Olmecs", "Carthage|Carthaginian", "Mycenaean", "Hittite|Hittites", "Akkad|Akkadian", "Elam|Elamite", "Nubia|Kush|Kushite", "Etruscan|Etruscans", "Aksum|Axum", "Moche", "Nazca", "Chavin", "Teotihuacan", "Toltec", "Zapotec", "Lydia|Lydian", "Phrygia|Phrygian", "Scythian", "Norte Chico|Caral", "Celts|Celtic"],
+        "6": ["Nabataean"]
+      }
+    },
+    {
+      "id": "his-european-explorer-who-sailed-before-1600",
+      "difficulty": "medium",
+      "prompt": "Name a European explorer who sailed before 1600",
+      "explanation": "The Age of Exploration joined the continents by sea.",
+      "tiers": {
+        "1": ["Christopher Columbus|Columbus"],
+        "2": ["Ferdinand Magellan|Magellan", "Vasco da Gama|da Gama", "Marco Polo|Polo"],
+        "4": ["Francis Drake|Drake", "Amerigo Vespucci|Vespucci", "John Cabot|Cabot", "Hernan Cortes|Cortes", "Leif Erikson|Leif Ericsson|Leif"],
+        "5": ["Bartolomeu Dias|Dias", "Jacques Cartier|Cartier", "Francisco Pizarro|Pizarro", "Vasco Nunez de Balboa|Balboa", "Juan Ponce de Leon|Ponce de Leon", "Giovanni da Verrazzano|Verrazzano", "Martin Frobisher|Frobisher", "Walter Raleigh|Raleigh", "Juan Sebastian Elcano|Elcano", "Hernando de Soto|de Soto", "Coronado", "Cabeza de Vaca", "Sebastian Cabot", "John Davis", "Richard Chancellor", "Willem Barentsz|Barents", "Francisco de Orellana|Orellana", "Diogo Cao"],
+        "6": ["Pedro Alvares Cabral|Cabral"]
+      }
+    },
+    {
+      "id": "his-war-that-took-place-in-the-twentieth-century",
+      "difficulty": "easy",
+      "prompt": "Name a war that took place in the twentieth century",
+      "explanation": "The century saw two world wars and many regional conflicts.",
+      "tiers": {
+        "1": ["World War II|World War 2|WW2|WWII|Second World War", "World War I|World War 1|WW1|WWI|First World War"],
+        "2": ["Vietnam War|Vietnam", "Cold War", "Korean War|Korea"],
+        "3": ["Gulf War", "Spanish Civil War", "Falklands War|Falklands"],
+        "4": ["Russian Civil War", "Iran-Iraq War", "Boer War", "Six-Day War", "Bosnian War", "Soviet-Afghan War", "Russo-Japanese War"],
+        "5": ["Algerian War", "Chinese Civil War", "Yom Kippur War", "Kargil War", "Kosovo War", "Mexican Revolution", "Winter War", "Balkan Wars|First Balkan War", "Lebanese Civil War", "Nigerian Civil War|Biafran War", "Sino-Indian War", "Indo-Pakistani War", "Bangladesh Liberation War", "Sino-Japanese War", "Rwandan Civil War", "Angolan Civil War", "Irish War of Independence", "Greco-Turkish War", "Polish-Soviet War", "First Congo War", "Second Congo War", "Chechen War", "Yugoslav Wars", "Suez Crisis", "Ogaden War", "Eritrean War of Independence"],
+        "6": ["Soccer War|Football War"]
+      }
+    },
+    {
+      "id": "his-famous-ship-from-history",
+      "difficulty": "easy",
+      "prompt": "Name a famous ship from history",
+      "explanation": "Some ships are remembered for voyages, others for disasters or battles.",
+      "tiers": {
+        "1": ["Titanic"],
+        "2": ["Mayflower", "Santa Maria"],
+        "3": ["HMS Victory|Victory", "Bismarck", "Lusitania"],
+        "4": ["HMS Beagle|Beagle", "Endeavour", "Mary Rose"],
+        "5": ["Golden Hind", "Nina", "Pinta", "HMS Bounty|Bounty", "Cutty Sark", "Endurance", "Vasa", "Yamato", "USS Arizona|Arizona", "Britannic", "Olympic", "Carpathia", "Andrea Doria", "Amistad", "Kon-Tiki", "Terra Nova", "HMS Hood|Hood", "Graf Spee", "Potemkin", "USS Constitution|Constitution", "USS Missouri|Missouri", "HMS Discovery|Discovery", "Great Eastern"],
+        "6": ["Mary Celeste"]
+      }
+    },
+    {
+      "id": "his-one-of-the-twelve-olympian-gods-of-greek-mythology",
+      "difficulty": "medium",
+      "prompt": "Name one of the twelve Olympian gods of Greek mythology",
+      "explanation": "Hades rules the underworld and is not usually counted among the Olympians.",
+      "tiers": {
+        "1": ["Zeus", "Poseidon"],
+        "2": ["Apollo", "Athena"],
+        "3": ["Ares", "Hera", "Aphrodite", "Hermes"],
+        "4": ["Artemis", "Demeter"],
+        "5": ["Hephaestus", "Dionysus"],
+        "6": ["Hestia"]
+      }
+    },
+    {
+      "id": "his-god-or-goddess-from-norse-mythology",
+      "difficulty": "medium",
+      "prompt": "Name a god or goddess from Norse mythology",
+      "explanation": "Our weekdays still echo Tyr, Odin (Woden), Thor and Frigg.",
+      "tiers": {
+        "1": ["Thor", "Odin"],
+        "2": ["Loki"],
+        "3": ["Freya|Freyja", "Hel"],
+        "4": ["Frigg|Frigga", "Baldr|Balder", "Heimdall", "Tyr"],
+        "5": ["Freyr|Frey", "Njord", "Bragi", "Idunn|Idun", "Sif", "Skadi", "Vali", "Forseti", "Ullr", "Hod|Hodr", "Sigyn", "Nanna", "Eir", "Sol", "Mani", "Jord", "Ran", "Aegir"],
+        "6": ["Vidar"]
+      }
+    },
+    {
+      "id": "his-god-or-goddess-of-ancient-egypt",
+      "difficulty": "hard",
+      "prompt": "Name a god or goddess of ancient Egypt",
+      "explanation": "Egyptians worshipped hundreds of deities over three thousand years.",
+      "tiers": {
+        "1": ["Ra|Re", "Anubis"],
+        "2": ["Osiris", "Isis", "Horus"],
+        "3": ["Set|Seth", "Thoth", "Bastet|Bast"],
+        "4": ["Hathor", "Amun|Amun-Ra|Amon", "Sobek", "Sekhmet"],
+        "5": ["Ptah", "Nut", "Geb", "Ma'at|Maat", "Nephthys", "Shu", "Tefnut", "Khonsu", "Atum", "Aten", "Neith", "Taweret", "Bes", "Wadjet", "Nekhbet", "Min", "Montu", "Apep|Apophis", "Anuket", "Satet", "Khnum", "Heqet", "Seshat", "Serqet|Selket", "Mut"],
+        "6": ["Khepri"]
+      }
+    },
+    {
+      "id": "his-god-or-goddess-from-roman-mythology",
+      "difficulty": "medium",
+      "prompt": "Name a god or goddess from Roman mythology",
+      "explanation": "Most planets are named after Roman gods.",
+      "tiers": {
+        "1": ["Jupiter|Jove", "Mars", "Venus"],
+        "2": ["Neptune", "Mercury"],
+        "3": ["Juno", "Minerva", "Pluto", "Apollo"],
+        "4": ["Saturn", "Diana", "Vulcan", "Cupid"],
+        "5": ["Vesta", "Ceres", "Bacchus", "Janus", "Faunus", "Flora", "Fortuna", "Victoria", "Luna", "Sol", "Proserpina", "Bellona", "Quirinus", "Somnus", "Aurora", "Pomona", "Vertumnus", "Silvanus", "Caelus"],
+        "6": ["Terminus"]
+      }
+    },
+    {
+      "id": "his-chinese-imperial-dynasty",
+      "difficulty": "hard",
+      "prompt": "Name a Chinese dynasty",
+      "explanation": "China's dynasties span more than three thousand years.",
+      "tiers": {
+        "1": ["Ming", "Qing|Manchu"],
+        "2": ["Han"],
+        "3": ["Tang", "Qin"],
+        "4": ["Song", "Yuan"],
+        "5": ["Zhou", "Shang", "Sui", "Xia", "Jin", "Liao", "Northern Wei|Wei", "Southern Song", "Northern Song", "Chen", "Liang", "Qi"],
+        "6": ["Western Xia"]
+      }
+    },
+    {
+      "id": "his-signer-of-the-us-declaration-of-independence",
+      "difficulty": "hard",
+      "prompt": "Name a signer of the US Declaration of Independence",
+      "explanation": "Fifty-six delegates signed; George Washington was not one of them.",
+      "tiers": {
+        "1": ["John Hancock|Hancock", "Thomas Jefferson|Jefferson", "Benjamin Franklin|Franklin"],
+        "3": ["John Adams"],
+        "4": ["Samuel Adams"],
+        "5": ["Benjamin Rush|Rush", "Roger Sherman|Sherman", "John Witherspoon|Witherspoon", "Button Gwinnett|Gwinnett", "William Whipple", "Matthew Thornton", "Robert Treat Paine", "Elbridge Gerry", "Stephen Hopkins", "William Ellery", "Samuel Huntington", "William Williams", "Oliver Wolcott", "William Floyd", "Philip Livingston", "Francis Lewis", "Lewis Morris", "Richard Stockton", "Francis Hopkinson", "John Hart", "Abraham Clark", "Robert Morris", "John Morton", "George Clymer", "James Smith", "George Taylor", "James Wilson", "George Ross", "Caesar Rodney", "George Read", "Thomas McKean", "Samuel Chase", "William Paca", "Thomas Stone", "Charles Carroll", "George Wythe", "Richard Henry Lee", "Benjamin Harrison", "Thomas Nelson", "Francis Lightfoot Lee", "Carter Braxton", "William Hooper", "Joseph Hewes", "John Penn", "Edward Rutledge", "Thomas Heyward", "Thomas Lynch", "Arthur Middleton", "Lyman Hall", "George Walton"],
+        "6": ["Josiah Bartlett"]
+      }
+    },
+    {
+      "id": "his-one-of-the-six-wives-of-henry-viii",
+      "difficulty": "medium",
+      "prompt": "Name one of the six wives of Henry VIII",
+      "explanation": "Divorced, beheaded, died, divorced, beheaded, survived.",
+      "tiers": {
+        "1": ["Anne Boleyn"],
+        "2": ["Catherine of Aragon|Katherine of Aragon"],
+        "3": ["Jane Seymour"],
+        "4": ["Anne of Cleves"],
+        "5": ["Catherine Parr|Katherine Parr"],
+        "6": ["Catherine Howard|Katherine Howard"]
+      }
+    },
+    {
+      "id": "his-historical-empire",
+      "difficulty": "easy",
+      "prompt": "Name a historical empire",
+      "explanation": "From Persia to the Inca, empires have ruled vast stretches of the world.",
+      "tiers": {
+        "1": ["Roman Empire|Roman|Rome", "British Empire|British"],
+        "2": ["Ottoman Empire|Ottoman", "Mongol Empire|Mongol", "Mughal Empire|Mughal"],
+        "3": ["Persian Empire|Persian", "Byzantine Empire|Byzantine", "Spanish Empire|Spanish", "French Empire|French"],
+        "4": ["Russian Empire|Russian", "Aztec Empire|Aztec", "Inca Empire|Inca", "Maurya Empire|Mauryan", "Gupta Empire|Gupta", "Holy Roman Empire", "Macedonian Empire|Macedonian"],
+        "5": ["Austro-Hungarian Empire|Austrian", "Japanese Empire|Japanese", "Portuguese Empire|Portuguese", "Dutch Empire|Dutch", "German Empire|German", "Assyrian Empire|Assyrian", "Babylonian Empire|Babylonian", "Khmer Empire|Khmer", "Chola Empire|Chola", "Maratha Empire|Maratha", "Umayyad Caliphate|Umayyad", "Achaemenid", "Sasanian|Sassanid", "Mali Empire|Mali", "Songhai", "Ghana Empire|Ghana", "Akkadian", "Hittite", "Parthian", "Kushan", "Vijayanagara", "Seleucid", "Timurid", "Safavid", "Swedish Empire|Swedish", "Brazilian Empire", "Ethiopian Empire", "Kanem-Bornu", "Aksumite", "Carthaginian", "Qing Empire|Qing"],
+        "6": ["Abbasid Caliphate|Abbasid"]
+      }
+    },
+    {
+      "id": "his-one-of-the-original-thirteen-american-colonies",
+      "difficulty": "medium",
+      "prompt": "Name one of the original thirteen American colonies",
+      "explanation": "Vermont and Maine joined the Union later and were not among the thirteen.",
+      "tiers": {
+        "1": ["Virginia", "Massachusetts", "New York"],
+        "2": ["Pennsylvania", "Georgia"],
+        "3": ["New Jersey", "Connecticut", "South Carolina", "North Carolina"],
+        "4": ["Maryland", "New Hampshire"],
+        "5": ["Delaware"],
+        "6": ["Rhode Island"]
+      }
+    },
+    {
+      "id": "his-founding-member-of-nato",
+      "difficulty": "hard",
+      "prompt": "Name a founding member of NATO",
+      "explanation": "Twelve countries signed the North Atlantic Treaty in 1949; West Germany joined in 1955.",
+      "tiers": {
+        "1": ["United States|USA|US|America", "United Kingdom|UK|Britain"],
+        "2": ["France", "Canada"],
+        "3": ["Italy", "Belgium", "Netherlands|Holland"],
+        "4": ["Norway", "Denmark"],
+        "5": ["Portugal", "Luxembourg"],
+        "6": ["Iceland"]
+      }
+    },
+    {
+      "id": "his-one-of-the-six-founding-members-of-the-european-economic-community",
+      "difficulty": "hard",
+      "prompt": "Name one of the six founding members of the European Economic Community",
+      "explanation": "The Treaty of Rome was signed in 1957.",
+      "tiers": {
+        "1": ["France"],
+        "2": ["West Germany|Germany"],
+        "3": ["Italy"],
+        "4": ["Belgium"],
+        "5": ["Netherlands|Holland"],
+        "6": ["Luxembourg"]
+      }
+    },
+    {
+      "id": "his-famous-queen-or-female-monarch-from-history",
+      "difficulty": "easy",
+      "prompt": "Name a famous queen or female monarch from history",
+      "explanation": "Women have ruled as monarchs, regents and consorts across the world.",
+      "tiers": {
+        "1": ["Cleopatra", "Queen Victoria|Victoria", "Elizabeth I|Elizabeth 1"],
+        "2": ["Elizabeth II|Elizabeth 2", "Marie Antoinette"],
+        "3": ["Mary Queen of Scots", "Catherine the Great", "Nefertiti"],
+        "4": ["Boudica|Boudicca", "Anne Boleyn", "Isabella of Castile|Isabella"],
+        "5": ["Hatshepsut", "Rani Lakshmibai|Lakshmi Bai|Rani of Jhansi", "Catherine de Medici", "Queen Anne", "Christina of Sweden|Queen Christina", "Rani Durgavati", "Amina", "Nzinga", "Liliuokalani", "Wilhelmina", "Margaret I of Denmark", "Tamar of Georgia", "Didda", "Theodora", "Wu Zetian", "Mary I", "Eleanor of Aquitaine", "Queen of Sheba|Sheba|Makeda", "Razia Sultana", "Ranavalona", "Seondeok", "Tomyris", "Artemisia"],
+        "6": ["Zenobia"]
+      }
+    },
+    {
+      "id": "his-astronaut-who-walked-on-the-moon",
+      "difficulty": "medium",
+      "prompt": "Name an astronaut who walked on the Moon",
+      "explanation": "Twelve people walked on the Moon between 1969 and 1972; Michael Collins stayed in orbit.",
+      "tiers": {
+        "1": ["Neil Armstrong|Armstrong"],
+        "2": ["Buzz Aldrin|Aldrin"],
+        "4": ["Alan Shepard|Shepard"],
+        "5": ["Pete Conrad|Conrad", "Alan Bean|Bean", "Eugene Cernan|Cernan", "Edgar Mitchell|Mitchell", "David Scott|Scott", "James Irwin|Irwin", "John Young|Young", "Charles Duke|Duke"],
+        "6": ["Harrison Schmitt|Schmitt"]
+      }
+    },
+    {
+      "id": "his-russian-tsar-or-empress",
+      "difficulty": "hard",
+      "prompt": "Name a Russian tsar or empress",
+      "explanation": "The Romanov dynasty ruled from 1613 to 1917.",
+      "tiers": {
+        "1": ["Ivan the Terrible|Ivan IV|Ivan", "Peter the Great|Peter I|Peter"],
+        "2": ["Nicholas II|Nicholas 2", "Catherine the Great|Catherine II|Catherine"],
+        "4": ["Alexander I|Alexander 1", "Alexander II|Alexander 2"],
+        "5": ["Alexander III|Alexander 3", "Nicholas I|Nicholas 1", "Michael Romanov|Michael I", "Boris Godunov", "Paul I|Paul", "Anna of Russia|Anna", "Feodor I|Fyodor", "Alexis|Aleksey I", "Peter II", "Peter III", "Catherine I", "Ivan III", "Ivan V", "Ivan VI", "Feodor II", "Feodor III", "Vasili IV"],
+        "6": ["Elizabeth of Russia|Elizabeth"]
+      }
+    },
+    {
+      "id": "his-town-destroyed-when-vesuvius-erupted-in-ad-79",
+      "difficulty": "medium",
+      "prompt": "Name a town destroyed when Vesuvius erupted in AD 79",
+      "explanation": "Ash and pumice buried whole towns around the Bay of Naples.",
+      "tiers": {
+        "1": ["Pompeii"],
+        "3": ["Herculaneum"],
+        "5": ["Stabiae", "Boscoreale"],
+        "6": ["Oplontis"]
+      }
+    },
+    {
+      "id": "his-famous-historic-document-or-treaty",
+      "difficulty": "medium",
+      "prompt": "Name a famous historic document or treaty",
+      "explanation": "Some documents shaped laws and borders for centuries.",
+      "tiers": {
+        "1": ["Magna Carta", "Declaration of Independence|US Declaration of Independence"],
+        "2": ["US Constitution|Constitution", "Treaty of Versailles"],
+        "3": ["Bill of Rights", "Universal Declaration of Human Rights"],
+        "4": ["Domesday Book", "Dead Sea Scrolls", "Emancipation Proclamation", "Communist Manifesto"],
+        "5": ["Ninety-five Theses|95 Theses", "Code of Hammurabi", "Treaty of Westphalia", "Gettysburg Address", "Balfour Declaration", "Declaration of the Rights of Man", "Treaty of Waitangi", "Geneva Conventions", "Treaty of Rome", "Treaty of Paris", "Edict of Milan", "Edict of Nantes", "Atlantic Charter", "Mayflower Compact", "Petition of Right"],
+        "6": ["Treaty of Tordesillas"]
+      }
+    },
+    {
+      "id": "his-woman-who-has-won-a-nobel-prize",
+      "difficulty": "medium",
+      "prompt": "Name a woman who has won a Nobel Prize",
+      "explanation": "Marie Curie was the first, and remains the only person to win in two different sciences.",
+      "tiers": {
+        "1": ["Marie Curie|Curie"],
+        "2": ["Mother Teresa|Teresa", "Malala Yousafzai|Malala"],
+        "4": ["Toni Morrison|Morrison", "Aung San Suu Kyi|Suu Kyi", "Pearl Buck"],
+        "5": ["Jane Addams", "Dorothy Hodgkin", "Irene Joliot-Curie", "Wangari Maathai", "Jennifer Doudna|Doudna", "Donna Strickland", "Selma Lagerlof", "Han Kang", "Katalin Kariko|Kariko", "Ellen Johnson Sirleaf", "Nadia Murad", "Bertha von Suttner", "Rigoberta Menchu", "Alice Munro", "Maria Goeppert Mayer", "Shirin Ebadi", "Andrea Ghez", "Emmanuelle Charpentier", "Annie Ernaux", "Claudia Goldin", "Olga Tokarczuk", "Doris Lessing", "Nadine Gordimer", "Wislawa Szymborska", "Louise Gluck", "Narges Mohammadi", "Maria Ressa", "Elinor Ostrom", "Esther Duflo", "Tu Youyou|Youyou Tu", "Elizabeth Blackburn", "Ada Yonath", "Rita Levi-Montalcini", "May-Britt Moser", "Frances Arnold", "Carolyn Bertozzi", "Anne L'Huillier", "Elfriede Jelinek", "Gabriela Mistral", "Sigrid Undset", "Grazia Deledda", "Nelly Sachs", "Emily Greene Balch", "Betty Williams", "Mairead Corrigan", "Alva Myrdal", "Jody Williams", "Leymah Gbowee", "Tawakkol Karman", "Svetlana Alexievich", "Herta Muller", "Gerty Cori", "Rosalyn Yalow", "Gertrude Elion", "Christiane Nusslein-Volhard", "Linda Buck", "Francoise Barre-Sinoussi", "Carol Greider", "Maria Corina Machado|Machado", "Mary Brunkow|Brunkow", "Anne Carson|Carson", "Navi Pillay|Pillay"],
+        "6": ["Barbara McClintock"]
+      }
+    },
+    {
+      "id": "his-famous-battle-from-history",
+      "difficulty": "easy",
+      "prompt": "Name a famous battle from history",
+      "explanation": "Battles have decided the fate of kingdoms and empires.",
+      "tiers": {
+        "1": ["Waterloo", "D-Day|Normandy"],
+        "2": ["Hastings", "Gettysburg", "Stalingrad"],
+        "3": ["Trafalgar", "Somme", "Battle of Britain"],
+        "4": ["Panipat", "Thermopylae", "Marathon", "Midway", "Verdun", "Agincourt", "Plassey", "Pearl Harbor", "Little Bighorn"],
+        "5": ["Kursk", "Bannockburn", "Saratoga", "Yorktown", "Lepanto", "Cannae", "Actium", "Salamis", "Austerlitz", "Bosworth", "Bunker Hill", "Haldighati", "Buxar", "El Alamein", "Iwo Jima", "Bulge", "Gallipoli", "Antietam", "Dien Bien Phu", "Marne", "Ypres", "Passchendaele", "Borodino", "Leipzig", "Vienna", "Manzikert", "Hattin", "Kalinga", "Alesia", "Zama", "Gaugamela", "Sekigahara", "Adwa", "Isandlwana", "Omdurman", "Tsushima", "Jutland", "Okinawa", "Issus", "Culloden", "Crecy", "Poitiers"],
+        "6": ["Tours"]
+      }
+    },
+    {
+      "id": "his-ottoman-sultan",
+      "difficulty": "hard",
+      "prompt": "Name an Ottoman sultan",
+      "explanation": "The Ottoman dynasty ruled for more than six centuries.",
+      "tiers": {
+        "1": ["Suleiman the Magnificent|Suleiman|Suleyman"],
+        "2": ["Mehmed II|Mehmet II|Mehmed the Conqueror"],
+        "3": ["Osman I|Osman"],
+        "4": ["Selim I", "Abdul Hamid II|Abdulhamid II"],
+        "5": ["Bayezid I", "Murad I", "Selim II", "Ahmed I", "Murad IV", "Orhan", "Mehmed VI", "Abdulmejid I", "Bayezid II", "Murad II", "Ibrahim", "Mustafa I", "Ahmed III", "Selim III", "Mehmed V", "Abdulaziz", "Murad III", "Mehmed III", "Osman II", "Mehmed IV", "Suleiman II", "Ahmed II", "Mustafa II", "Mahmud I", "Osman III", "Mustafa III", "Abdul Hamid I", "Mustafa IV", "Murad V", "Mehmed I"],
+        "6": ["Mahmud II"]
+      }
+    },
+    {
+      "id": "his-period-of-japanese-history",
+      "difficulty": "hard",
+      "prompt": "Name a period of Japanese history",
+      "explanation": "Japan names eras both after capitals and, in modern times, after imperial reigns.",
+      "tiers": {
+        "1": ["Edo|Tokugawa"],
+        "2": ["Meiji", "Heian"],
+        "3": ["Kamakura"],
+        "4": ["Muromachi|Ashikaga", "Sengoku", "Showa"],
+        "5": ["Nara", "Jomon", "Heisei", "Reiwa", "Taisho", "Kofun", "Asuka", "Azuchi-Momoyama|Momoyama", "Nanboku-cho", "Bakumatsu"],
+        "6": ["Yayoi"]
+      }
+    },
+    {
+      "id": "his-pharaoh-of-ancient-egypt",
+      "difficulty": "medium",
+      "prompt": "Name a pharaoh of ancient Egypt",
+      "explanation": "Some 170 pharaohs ruled across about thirty dynasties.",
+      "tiers": {
+        "1": ["Tutankhamun|Tut|King Tut", "Cleopatra"],
+        "2": ["Ramesses II|Ramses II|Ramses|Rameses"],
+        "3": ["Khufu|Cheops"],
+        "4": ["Akhenaten", "Hatshepsut", "Thutmose III|Tuthmosis III"],
+        "5": ["Khafre", "Menkaure", "Djoser", "Seti I", "Amenhotep III", "Narmer|Menes", "Ramesses III", "Ptolemy", "Amenhotep II", "Thutmose I", "Merneptah", "Horemheb", "Ahmose", "Psamtik", "Shoshenq", "Pepi II", "Unas", "Teti", "Nectanebo", "Taharqa", "Necho", "Mentuhotep", "Senusret", "Amenemhat"],
+        "6": ["Sneferu|Snefru"]
+      }
+    },
+    {
+      "id": "his-famous-pirate-or-privateer",
+      "difficulty": "medium",
+      "prompt": "Name a famous pirate or privateer",
+      "explanation": "The golden age of piracy peaked in the early 1700s.",
+      "tiers": {
+        "1": ["Blackbeard|Edward Teach"],
+        "2": ["Captain Kidd|William Kidd|Kidd"],
+        "3": ["Anne Bonny", "Henry Morgan|Captain Morgan", "Francis Drake|Drake"],
+        "4": ["Calico Jack|Jack Rackham", "Mary Read", "Bartholomew Roberts|Black Bart"],
+        "5": ["Barbarossa", "Ching Shih|Zheng Yi Sao", "Grace O'Malley", "Black Sam Bellamy|Samuel Bellamy", "Edward Low", "Charles Vane", "Henry Every|Henry Avery|Long Ben", "Jean Lafitte", "Benjamin Hornigold", "Howell Davis", "William Dampier"],
+        "6": ["Stede Bonnet"]
+      }
+    },
+    {
+      "id": "his-historical-figure-known-as-the-great",
+      "difficulty": "medium",
+      "prompt": "Name a historical figure known as \"the Great\"",
+      "explanation": "History hands out the title to conquerors, reformers and builders.",
+      "tiers": {
+        "1": ["Alexander the Great|Alexander", "Catherine the Great|Catherine"],
+        "2": ["Peter the Great|Peter", "Akbar|Akbar the Great"],
+        "3": ["Ashoka", "Alfred the Great|Alfred", "Frederick the Great|Frederick"],
+        "4": ["Cyrus the Great|Cyrus", "Charlemagne|Charles the Great", "Constantine", "Herod"],
+        "5": ["Ramesses", "Darius", "Pompey", "Sejong", "Cnut|Canute", "Otto I|Otto", "Louis XIV|Louis", "Kamehameha", "Abbas", "Antiochus", "Theodosius", "Justinian", "Leo", "Gregory", "Casimir", "Ivan III", "Gwanggaeto", "Tigranes", "Rhodri", "Llywelyn", "Stephen the Great|Stephen", "Mithridates", "Basil", "Sancho", "Vytautas", "Tamerlane", "Hanno"],
+        "6": ["Xerxes"]
+      }
+    },
+    {
+      "id": "his-person-who-served-as-un-secretary-general-before-2027",
+      "difficulty": "hard",
+      "prompt": "Name a person who served as UN Secretary-General before 2027",
+      "explanation": "Nine people had held the post up to the end of 2026.",
+      "tiers": {
+        "1": ["Kofi Annan|Annan", "Antonio Guterres|Guterres"],
+        "2": ["Ban Ki-moon"],
+        "4": ["Dag Hammarskjold|Hammarskjold", "Boutros Boutros-Ghali|Boutros-Ghali"],
+        "5": ["U Thant|Thant", "Kurt Waldheim|Waldheim", "Javier Perez de Cuellar|Perez de Cuellar"],
+        "6": ["Trygve Lie|Lie"]
+      }
+    },
+    {
+      "id": "his-renaissance-artist",
+      "difficulty": "medium",
+      "prompt": "Name a Renaissance artist",
+      "explanation": "The Renaissance began in Italy and spread across Europe.",
+      "tiers": {
+        "1": ["Leonardo da Vinci|Leonardo|da Vinci", "Michelangelo"],
+        "2": ["Raphael"],
+        "3": ["Donatello"],
+        "4": ["Botticelli", "Titian", "Durer", "Bruegel"],
+        "5": ["Jan van Eyck|van Eyck", "Giotto", "Tintoretto", "Brunelleschi", "Masaccio", "Bellini", "Holbein", "Bosch", "Fra Angelico", "El Greco", "Veronese", "Ghiberti", "Piero della Francesca", "Correggio", "Giorgione", "Verrocchio", "Uccello", "Perugino", "Pontormo", "Bronzino", "Cellini", "Vasari", "Ghirlandaio", "Filippo Lippi", "Cranach"],
+        "6": ["Mantegna"]
+      }
+    },
+    {
+      "id": "his-famous-philosopher-from-ancient-greece",
+      "difficulty": "easy",
+      "prompt": "Name a famous philosopher from ancient Greece",
+      "explanation": "Western philosophy grew from a remarkable run of Greek thinkers.",
+      "tiers": {
+        "1": ["Socrates", "Plato", "Aristotle"],
+        "3": ["Pythagoras"],
+        "4": ["Epicurus", "Diogenes", "Thales", "Zeno"],
+        "5": ["Heraclitus", "Democritus", "Protagoras", "Epictetus", "Hypatia", "Anaximander", "Anaxagoras", "Empedocles", "Xenophon", "Theophrastus", "Antisthenes", "Pyrrho", "Gorgias", "Anaximenes", "Leucippus", "Chrysippus", "Plotinus"],
+        "6": ["Parmenides"]
+      }
+    },
+    {
+      "id": "his-country-that-still-has-a-monarch",
+      "difficulty": "medium",
+      "prompt": "Name a country that still has a monarch",
+      "explanation": "Monarchies range from ceremonial crowns to absolute rulers.",
+      "tiers": {
+        "1": ["United Kingdom|UK|Britain|England", "Japan"],
+        "2": ["Spain", "Saudi Arabia", "Netherlands|Holland", "Sweden"],
+        "3": ["Denmark", "Norway", "Thailand", "Belgium", "Jordan", "Canada", "Australia"],
+        "4": ["Morocco", "Monaco", "New Zealand", "Qatar", "Kuwait", "Oman", "Bahrain", "Vatican City|Vatican"],
+        "5": ["Luxembourg", "Liechtenstein", "Bhutan", "Cambodia", "Malaysia", "Brunei", "United Arab Emirates|UAE", "Lesotho", "Eswatini|Swaziland", "Tonga", "Jamaica", "Bahamas", "Belize", "Papua New Guinea", "Solomon Islands", "Tuvalu", "Saint Lucia", "Grenada", "Antigua and Barbuda|Antigua", "Saint Kitts and Nevis|Saint Kitts", "Saint Vincent and the Grenadines|Saint Vincent"],
+        "6": ["Andorra"]
+      }
+    },
+    {
+      "id": "his-famous-inventor-or-pioneer-of-technology",
+      "difficulty": "easy",
+      "prompt": "Name a famous inventor or pioneer of technology",
+      "explanation": "Inventions rarely have a single parent, but some names stand out.",
+      "tiers": {
+        "1": ["Thomas Edison|Edison", "Alexander Graham Bell|Bell", "Nikola Tesla|Tesla"],
+        "2": ["Wright brothers|Orville Wright|Wilbur Wright|Wright", "Leonardo da Vinci|Leonardo"],
+        "3": ["Johannes Gutenberg|Gutenberg", "Guglielmo Marconi|Marconi", "James Watt|Watt", "Benjamin Franklin|Franklin"],
+        "4": ["Alfred Nobel|Nobel", "Charles Babbage|Babbage", "Tim Berners-Lee|Berners-Lee", "George Stephenson|Stephenson", "Henry Ford|Ford", "Louis Braille|Braille", "Archimedes"],
+        "5": ["Samuel Morse|Morse", "John Logie Baird|Baird", "Karl Benz|Benz", "Rudolf Diesel|Diesel", "Ada Lovelace|Lovelace", "Hedy Lamarr|Lamarr", "Grace Hopper|Hopper", "Steve Jobs|Jobs", "Eli Whitney|Whitney", "Louis Daguerre|Daguerre", "John Dunlop|Dunlop", "Charles Goodyear|Goodyear", "Isaac Singer|Singer", "Samuel Colt|Colt", "Gottlieb Daimler|Daimler", "Alessandro Volta|Volta", "Laszlo Biro|Biro", "Elisha Otis|Otis", "Percy Spencer", "Garrett Morgan", "Mary Anderson"],
+        "6": ["Josephine Cochrane"]
+      }
+    },
+    {
+      "id": "his-age-of-prehistory",
+      "difficulty": "medium",
+      "prompt": "Name an age of prehistory",
+      "explanation": "Archaeologists divide early prehistory by the materials people worked.",
+      "tiers": {
+        "1": ["Stone Age", "Iron Age"],
+        "2": ["Bronze Age"],
+        "3": ["Ice Age"],
+        "5": ["Copper Age|Chalcolithic", "Neolithic|New Stone Age", "Paleolithic|Old Stone Age"],
+        "6": ["Mesolithic|Middle Stone Age"]
+      }
+    },
+    {
+      "id": "his-famous-wall-built-or-fallen",
+      "difficulty": "medium",
+      "prompt": "Name a famous wall, built or fallen",
+      "explanation": "Walls have been built to defend, to divide and to remember.",
+      "tiers": {
+        "1": ["Great Wall of China|Great Wall", "Berlin Wall"],
+        "2": ["Hadrian's Wall"],
+        "3": ["Western Wall|Wailing Wall"],
+        "4": ["Antonine Wall"],
+        "5": ["Walls of Jericho|Jericho", "Walls of Constantinople|Theodosian Walls", "Walls of Troy|Troy", "Walls of Dubrovnik", "Walls of Babylon", "Kumbhalgarh", "Great Wall of Gorgan", "Aurelian Walls", "Walls of Lugo", "Walls of Avila", "Atlantic Wall"],
+        "6": ["Offa's Dyke"]
+      }
+    },
+    {
+      "id": "his-ancient-or-prehistoric-site-you-can-still-visit",
+      "difficulty": "easy",
+      "prompt": "Name an ancient or prehistoric site you can still visit",
+      "explanation": "Ruins and monuments let visitors walk through places thousands of years old.",
+      "tiers": {
+        "1": ["Pyramids of Giza|Pyramids|Giza", "Stonehenge", "Colosseum"],
+        "2": ["Machu Picchu", "Pompeii", "Acropolis|Parthenon"],
+        "3": ["Petra", "Chichen Itza", "Easter Island|Moai"],
+        "4": ["Delphi", "Ephesus", "Teotihuacan", "Luxor|Karnak", "Mohenjo-daro", "Great Zimbabwe"],
+        "5": ["Gobekli Tepe", "Knossos", "Persepolis", "Abu Simbel", "Tikal", "Olympia", "Mycenae", "Newgrange", "Carnac", "Mesa Verde", "Baalbek", "Palmyra", "Leptis Magna", "Sigiriya", "Anuradhapura", "Cahokia", "Caral", "Jericho", "Babylon", "Herculaneum", "Hattusa", "Nineveh", "Ur", "Dholavira", "Lothal"],
+        "6": ["Skara Brae"]
+      }
+    },
+    {
+      "id": "his-famous-viking",
+      "difficulty": "hard",
+      "prompt": "Name a famous Viking",
+      "explanation": "Norse raiders, traders and explorers ranged from America to Constantinople.",
+      "tiers": {
+        "1": ["Ragnar Lodbrok|Ragnar", "Leif Erikson|Leif Ericsson|Leif"],
+        "2": ["Erik the Red|Eric the Red"],
+        "3": ["Harald Hardrada", "Bjorn Ironside|Bjorn", "Ivar the Boneless|Ivar"],
+        "4": ["Cnut|Canute", "Rollo", "Harald Bluetooth", "Lagertha"],
+        "5": ["Sweyn Forkbeard", "Olaf Tryggvason", "Harald Fairhair", "Guthrum", "Egil Skallagrimsson|Egil", "Ubba", "Halfdan", "Aud the Deep-Minded", "Gudrid", "Olaf Haraldsson"],
+        "6": ["Freydis Eiriksdottir|Freydis"]
+      }
+    },
+    {
+      "id": "his-leader-or-activist-of-the-us-civil-rights-movement",
+      "difficulty": "medium",
+      "prompt": "Name a leader or activist of the US civil rights movement",
+      "explanation": "The movement of the 1950s and 1960s ended legal segregation.",
+      "tiers": {
+        "1": ["Martin Luther King Jr|Martin Luther King|MLK", "Rosa Parks|Parks"],
+        "2": ["Malcolm X"],
+        "4": ["John Lewis", "Thurgood Marshall", "Medgar Evers", "Jesse Jackson"],
+        "5": ["Ralph Abernathy", "Stokely Carmichael", "Bayard Rustin", "Coretta Scott King", "Fannie Lou Hamer", "Claudette Colvin", "A Philip Randolph", "Daisy Bates", "Diane Nash", "James Farmer", "Whitney Young", "Roy Wilkins", "Septima Clark", "Julian Bond", "Andrew Young", "James Meredith", "Ruby Bridges", "Fred Shuttlesworth"],
+        "6": ["Ella Baker"]
+      }
+    },
+    {
+      "id": "his-famous-revolution-in-history",
+      "difficulty": "easy",
+      "prompt": "Name a famous revolution in history",
+      "explanation": "Revolutions have toppled governments and transformed economies.",
+      "tiers": {
+        "1": ["French Revolution|French", "American Revolution|American", "Industrial Revolution|Industrial"],
+        "2": ["Russian Revolution|Russian|October Revolution"],
+        "3": ["Chinese Revolution|Xinhai", "Cuban Revolution|Cuban", "Iranian Revolution|Iranian"],
+        "4": ["Glorious Revolution|Glorious", "Haitian Revolution|Haitian", "Green Revolution", "Scientific Revolution"],
+        "5": ["Velvet Revolution|Velvet", "Mexican Revolution|Mexican", "Orange Revolution", "Digital Revolution", "Cultural Revolution", "Agricultural Revolution|Neolithic Revolution", "Rose Revolution", "Jasmine Revolution", "People Power Revolution|People Power", "Young Turk Revolution", "February Revolution", "July Revolution", "Hungarian Revolution"],
+        "6": ["Carnation Revolution|Carnation"]
+      }
+    },
+    {
+      "id": "his-hero-from-greek-mythology",
+      "difficulty": "medium",
+      "prompt": "Name a hero from Greek mythology",
+      "explanation": "Greek heroes were often mortals with a divine parent.",
+      "tiers": {
+        "1": ["Hercules|Heracles", "Achilles"],
+        "2": ["Perseus", "Odysseus", "Theseus"],
+        "3": ["Jason"],
+        "4": ["Hector", "Orpheus", "Atalanta", "Ajax"],
+        "5": ["Bellerophon", "Patroclus", "Agamemnon", "Menelaus", "Aeneas", "Meleager", "Diomedes", "Peleus", "Nestor", "Castor", "Pollux", "Daedalus"],
+        "6": ["Cadmus"]
+      }
+    },
+    {
+      "id": "his-major-disease-outbreak-from-history",
+      "difficulty": "medium",
+      "prompt": "Name a major disease outbreak from history",
+      "explanation": "Pandemics have reshaped societies many times.",
+      "tiers": {
+        "1": ["Black Death|Bubonic plague|Plague", "COVID-19|Covid|Coronavirus"],
+        "2": ["Spanish Flu|1918 flu"],
+        "3": ["HIV/AIDS|AIDS|HIV", "Ebola", "Smallpox"],
+        "4": ["Cholera", "SARS", "Swine Flu|H1N1"],
+        "5": ["Great Plague of London|Great Plague", "Plague of Justinian|Justinian Plague", "Plague of Athens", "Asian Flu", "Hong Kong Flu", "Third plague pandemic", "Cocoliztli", "Russian Flu"],
+        "6": ["Antonine Plague"]
+      }
+    },
+    {
+      "id": "his-famous-archaeological-discovery",
+      "difficulty": "medium",
+      "prompt": "Name a famous archaeological discovery",
+      "explanation": "Some finds rewrote history overnight.",
+      "tiers": {
+        "1": ["Tutankhamun's tomb|Tomb of Tutankhamun|Tutankhamun", "Rosetta Stone"],
+        "2": ["Terracotta Army|Terracotta Warriors", "Dead Sea Scrolls", "Pompeii"],
+        "3": ["Lucy"],
+        "4": ["Sutton Hoo", "Otzi|Otzi the Iceman|Iceman", "Troy", "Gobekli Tepe"],
+        "5": ["Antikythera mechanism", "Lascaux|Lascaux cave paintings", "Machu Picchu", "Nag Hammadi library", "Vindolanda tablets", "Altamira", "Richard III's remains|Richard III", "Mary Rose", "Homo naledi", "Homo floresiensis|Flores Man|Hobbit", "Mohenjo-daro", "Behistun Inscription"],
+        "6": ["Staffordshire Hoard"]
+      }
+    },
+    {
+      "id": "his-historic-trade-route-or-trading-network",
+      "difficulty": "medium",
+      "prompt": "Name a historic trade route or trading network",
+      "explanation": "Trade routes carried ideas and diseases as well as goods.",
+      "tiers": {
+        "1": ["Silk Road|Silk Route"],
+        "2": ["Spice Route|Spice Road"],
+        "3": ["Trans-Saharan trade route|Trans-Saharan"],
+        "4": ["Amber Road", "Hanseatic League", "Grand Trunk Road"],
+        "5": ["Incense Route", "Tea Horse Road", "Salt Road", "Royal Road", "Triangular trade", "Via Maris", "King's Highway", "Varangian route|Route from the Varangians to the Greeks", "Manila galleons", "Uttarapatha"],
+        "6": ["Tin Route"]
+      }
+    },
+    {
+      "id": "his-era-named-after-a-british-monarch-or-royal-house",
+      "difficulty": "medium",
+      "prompt": "Name an era named after a British monarch or royal house",
+      "explanation": "Architecture and fashion are often labelled by the reign.",
+      "tiers": {
+        "1": ["Victorian|Victorian era"],
+        "2": ["Elizabethan", "Tudor"],
+        "3": ["Georgian"],
+        "4": ["Edwardian"],
+        "5": ["Jacobean", "Stuart", "Williamite"],
+        "6": ["Caroline|Carolean"]
+      }
+    },
+    {
+      "id": "his-ancient-writing-system",
+      "difficulty": "hard",
+      "prompt": "Name an ancient writing system",
+      "explanation": "Writing was invented independently more than once.",
+      "tiers": {
+        "1": ["Hieroglyphs|Egyptian hieroglyphs|Hieroglyphics", "Cuneiform"],
+        "3": ["Latin alphabet|Latin", "Greek alphabet|Greek", "Chinese characters|Oracle bone script|Chinese"],
+        "4": ["Runes|Runic", "Maya script|Mayan glyphs|Maya", "Phoenician alphabet|Phoenician"],
+        "5": ["Linear B", "Brahmi", "Indus script", "Aramaic", "Hebrew", "Linear A", "Kharosthi", "Ogham", "Demotic", "Hieratic", "Proto-Elamite", "Ugaritic", "Olmec script", "Etruscan", "Cherokee"],
+        "6": ["Rongorongo"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "longtail",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Longtail: a multiplayer trivia game where the answer nobody else thinks of scores the most.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,web -c yellow,cyan \"npm run dev -w @longtail/server\" \"npm run dev -w @longtail/web\"",
+    "build": "npm run build -w @longtail/server && npm run build -w @longtail/web",
+    "start": "concurrently -k -n server,web -c yellow,cyan \"npm run start -w @longtail/server\" \"npm run start -w @longtail/web\"",
+    "seed": "npm run seed -w @longtail/server",
+    "db:migrate": "npm run migrate -w @longtail/server",
+    "validate:questions": "npm run validate:questions -w @longtail/server",
+    "test": "npm run test -w @longtail/server",
+    "test:e2e": "playwright test -c e2e/playwright.config.ts --trace off",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "concurrently": "^10.1.0",
+    "typescript": "^5.9.3"
+  }
+}

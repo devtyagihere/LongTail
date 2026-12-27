@@ -1,0 +1,723 @@
+{
+  "category": "science",
+  "questions": [
+    {
+      "id": "sci-planet-in-our-solar-system",
+      "difficulty": "easy",
+      "prompt": "Name a planet in our Solar System",
+      "explanation": "There are eight planets; Pluto was reclassified as a dwarf planet in 2006.",
+      "tiers": {
+        "1": ["Earth", "Mars"],
+        "2": ["Jupiter", "Saturn"],
+        "3": ["Venus", "Neptune"],
+        "4": ["Mercury"],
+        "6": ["Uranus"]
+      }
+    },
+    {
+      "id": "sci-noble-gas",
+      "difficulty": "medium",
+      "prompt": "Name a noble gas",
+      "explanation": "The noble gases fill group 18 of the periodic table and rarely react.",
+      "tiers": {
+        "1": ["Helium|He", "Neon|Ne"],
+        "2": ["Argon|Ar"],
+        "3": ["Krypton|Kr"],
+        "4": ["Xenon|Xe"],
+        "5": ["Radon|Rn"],
+        "6": ["Oganesson|Og"]
+      }
+    },
+    {
+      "id": "sci-chemical-element-whose-symbol-is-a-single-letter",
+      "difficulty": "medium",
+      "prompt": "Name a chemical element whose symbol is a single letter",
+      "explanation": "Fourteen elements have one-letter symbols: H, B, C, N, O, F, P, S, K, V, Y, I, W and U.",
+      "tiers": {
+        "1": ["Oxygen|O", "Hydrogen|H", "Carbon|C"],
+        "2": ["Nitrogen|N"],
+        "3": ["Sulfur|Sulphur|S", "Uranium|U"],
+        "4": ["Potassium|K", "Phosphorus|P", "Iodine|I", "Fluorine|F"],
+        "5": ["Boron|B", "Tungsten|Wolfram|W", "Vanadium|V"],
+        "6": ["Yttrium|Y"]
+      }
+    },
+    {
+      "id": "sci-chemical-element-named-after-a-person",
+      "difficulty": "hard",
+      "prompt": "Name a chemical element named after a person",
+      "explanation": "Curium honours the Curies, einsteinium Einstein, and oganesson the physicist Yuri Oganessian.",
+      "tiers": {
+        "1": ["Einsteinium"],
+        "3": ["Curium", "Nobelium"],
+        "4": ["Fermium", "Mendelevium", "Lawrencium"],
+        "5": ["Rutherfordium", "Seaborgium", "Bohrium", "Copernicium", "Roentgenium", "Flerovium", "Oganesson", "Gadolinium", "Samarium"],
+        "6": ["Meitnerium"]
+      }
+    },
+    {
+      "id": "sci-chemical-element-named-after-a-place",
+      "difficulty": "hard",
+      "prompt": "Name a chemical element named after a place",
+      "explanation": "The Swedish village of Ytterby alone gave its name to four elements.",
+      "tiers": {
+        "1": ["Americium", "Californium"],
+        "2": ["Francium", "Germanium"],
+        "3": ["Polonium", "Europium"],
+        "4": ["Berkelium", "Scandium"],
+        "5": ["Strontium", "Gallium", "Ytterbium", "Yttrium", "Terbium", "Erbium", "Darmstadtium", "Moscovium", "Nihonium", "Tennessine", "Livermorium", "Lutetium", "Hafnium", "Holmium", "Thulium", "Rhenium", "Magnesium", "Hassium", "Dubnium", "Copper", "Manganese"],
+        "6": ["Ruthenium"]
+      }
+    },
+    {
+      "id": "sci-one-of-the-seven-si-base-units",
+      "difficulty": "medium",
+      "prompt": "Name one of the seven SI base units",
+      "explanation": "The seven are the second, metre, kilogram, ampere, kelvin, mole and candela.",
+      "tiers": {
+        "1": ["Metre|Meter", "Kilogram|kg"],
+        "2": ["Second"],
+        "3": ["Kelvin", "Ampere|Amp"],
+        "4": ["Mole|mol"],
+        "6": ["Candela"]
+      }
+    },
+    {
+      "id": "sci-organ-of-the-human-body",
+      "difficulty": "easy",
+      "prompt": "Name an organ of the human body",
+      "explanation": "The skin is usually counted as the largest organ.",
+      "tiers": {
+        "1": ["Heart", "Brain"],
+        "2": ["Liver", "Lungs"],
+        "3": ["Kidney", "Stomach"],
+        "4": ["Skin", "Pancreas", "Intestine|Small intestine|Large intestine|Bowel|Colon", "Bladder", "Eyes"],
+        "5": ["Spleen", "Gallbladder|Gall bladder", "Thyroid", "Appendix", "Uterus|Womb", "Adrenal gland", "Ovary", "Testes|Testicle", "Prostate", "Oesophagus|Esophagus", "Trachea|Windpipe", "Pituitary gland|Pituitary", "Tongue", "Hypothalamus", "Parathyroid", "Larynx"],
+        "6": ["Thymus"]
+      }
+    },
+    {
+      "id": "sci-bone-in-the-human-body",
+      "difficulty": "easy",
+      "prompt": "Name a bone in the human body",
+      "explanation": "An adult skeleton usually has 206 bones.",
+      "tiers": {
+        "1": ["Skull|Cranium", "Femur|Thigh bone|Thighbone"],
+        "2": ["Rib"],
+        "3": ["Humerus", "Tibia|Shin bone|Shinbone", "Clavicle|Collarbone|Collar bone", "Spine|Vertebra|Backbone"],
+        "4": ["Fibula", "Radius", "Ulna", "Patella|Kneecap", "Pelvis", "Sternum|Breastbone", "Mandible|Jawbone|Jaw", "Scapula|Shoulder blade"],
+        "5": ["Sacrum", "Coccyx|Tailbone", "Stapes|Stirrup", "Phalanges|Phalanx", "Carpals", "Metatarsals", "Metacarpals", "Tarsals", "Maxilla", "Hyoid", "Malleus|Hammer", "Incus|Anvil", "Talus", "Calcaneus|Heel bone", "Zygomatic|Cheekbone", "Sphenoid", "Ethmoid", "Ilium", "Ischium", "Pubis", "Frontal bone", "Parietal bone", "Occipital bone", "Temporal bone", "Atlas", "Axis", "Scaphoid", "Navicular", "Cuboid", "Lunate"],
+        "6": ["Vomer"]
+      }
+    },
+    {
+      "id": "sci-blood-group-in-the-abo-and-rh-system",
+      "difficulty": "easy",
+      "prompt": "Name a blood group in the ABO and Rh system",
+      "explanation": "A, B, AB and O, each either Rh positive or negative, give eight common groups.",
+      "tiers": {
+        "1": ["O positive|O+|O plus"],
+        "2": ["A positive|A+|A plus", "O negative|O-|O minus"],
+        "3": ["B positive|B+|B plus"],
+        "4": ["AB positive|AB+|AB plus", "A negative|A-|A minus"],
+        "5": ["B negative|B-|B minus"],
+        "6": ["AB negative|AB-|AB minus"]
+      }
+    },
+    {
+      "id": "sci-type-of-cloud",
+      "difficulty": "medium",
+      "prompt": "Name a type of cloud",
+      "explanation": "Meteorologists recognise ten main genera, plus many special forms.",
+      "tiers": {
+        "1": ["Cumulus", "Cirrus"],
+        "2": ["Stratus"],
+        "3": ["Cumulonimbus", "Nimbus"],
+        "4": ["Nimbostratus", "Stratocumulus", "Altocumulus", "Altostratus"],
+        "5": ["Cirrostratus", "Cirrocumulus", "Contrail", "Fog", "Lenticular", "Mammatus", "Noctilucent", "Nacreous", "Pileus", "Shelf cloud|Arcus", "Wall cloud", "Funnel cloud", "Fractus", "Virga"],
+        "6": ["Asperitas"]
+      }
+    },
+    {
+      "id": "sci-layer-of-the-earths-atmosphere",
+      "difficulty": "medium",
+      "prompt": "Name a layer of the Earth's atmosphere",
+      "explanation": "From the ground up: troposphere, stratosphere, mesosphere, thermosphere and exosphere.",
+      "tiers": {
+        "1": ["Troposphere", "Stratosphere"],
+        "2": ["Ozone layer|Ozone"],
+        "3": ["Mesosphere"],
+        "4": ["Thermosphere"],
+        "5": ["Exosphere"],
+        "6": ["Ionosphere"]
+      }
+    },
+    {
+      "id": "sci-layer-of-the-earth",
+      "difficulty": "easy",
+      "prompt": "Name a layer of the Earth",
+      "explanation": "The Earth has a crust, a mantle and a core, each with finer divisions.",
+      "tiers": {
+        "1": ["Crust", "Core"],
+        "2": ["Mantle"],
+        "3": ["Inner core"],
+        "4": ["Outer core"],
+        "5": ["Lithosphere", "Upper mantle", "Lower mantle", "Transition zone", "Mesosphere"],
+        "6": ["Asthenosphere"]
+      }
+    },
+    {
+      "id": "sci-programming-language",
+      "difficulty": "easy",
+      "prompt": "Name a programming language",
+      "explanation": "Thousands of programming languages have been created; only a few dozen are widely used.",
+      "tiers": {
+        "1": ["Python", "Java"],
+        "2": ["C++|CPP", "JavaScript|JS"],
+        "3": ["C", "C#|C Sharp"],
+        "4": ["PHP", "Ruby", "Swift", "Rust", "Go|Golang", "Kotlin", "TypeScript", "SQL"],
+        "5": ["R", "MATLAB", "Perl", "Scala", "Haskell", "Lua", "Dart", "Fortran", "COBOL", "Pascal", "Assembly", "Lisp", "Objective-C", "Scratch", "BASIC", "Visual Basic|VB", "Julia", "Erlang", "Elixir", "Clojure", "Prolog", "F#|F Sharp", "Zig", "OCaml", "Smalltalk", "Scheme", "Groovy", "Nim", "Crystal", "Solidity", "APL", "ALGOL", "Forth", "Tcl", "Racket", "D", "Logo"],
+        "6": ["Ada"]
+      }
+    },
+    {
+      "id": "sci-computer-or-phone-operating-system",
+      "difficulty": "easy",
+      "prompt": "Name a computer or phone operating system",
+      "explanation": "An operating system manages hardware and runs applications.",
+      "tiers": {
+        "1": ["Windows", "macOS|Mac OS|OSX|Mac"],
+        "2": ["Linux", "Android"],
+        "3": ["iOS"],
+        "4": ["ChromeOS|Chrome OS", "Ubuntu", "Unix"],
+        "5": ["DOS|MS DOS", "FreeBSD", "Debian", "Fedora", "watchOS", "Symbian", "Arch Linux|Arch", "Linux Mint|Mint", "HarmonyOS", "OS/2", "Solaris", "BlackBerry OS", "Tizen", "webOS", "AmigaOS", "Haiku", "Red Hat", "CentOS", "iPadOS", "tvOS", "KaiOS", "BeOS"],
+        "6": ["Plan 9"]
+      }
+    },
+    {
+      "id": "sci-web-browser",
+      "difficulty": "easy",
+      "prompt": "Name a web browser",
+      "explanation": "A browser fetches and displays pages from the web.",
+      "tiers": {
+        "1": ["Chrome|Google Chrome", "Safari"],
+        "2": ["Firefox|Mozilla Firefox|Mozilla"],
+        "3": ["Edge|Microsoft Edge", "Internet Explorer|IE"],
+        "4": ["Opera", "Brave"],
+        "5": ["Tor|Tor Browser", "Samsung Internet", "UC Browser", "Arc", "DuckDuckGo", "Chromium", "Vivaldi", "Netscape|Netscape Navigator", "Mosaic", "Konqueror", "Maxthon", "Waterfox", "Pale Moon", "SeaMonkey", "Yandex Browser|Yandex"],
+        "6": ["Lynx"]
+      }
+    },
+    {
+      "id": "sci-moon-of-jupiter",
+      "difficulty": "medium",
+      "prompt": "Name a moon of Jupiter",
+      "explanation": "Galileo discovered the four largest moons in 1610; Jupiter has dozens more.",
+      "tiers": {
+        "1": ["Europa", "Io"],
+        "2": ["Ganymede"],
+        "3": ["Callisto"],
+        "5": ["Amalthea", "Metis", "Adrastea", "Himalia", "Elara", "Pasiphae", "Sinope", "Lysithea", "Carme", "Ananke", "Leda", "Themisto", "Callirrhoe"],
+        "6": ["Thebe"]
+      }
+    },
+    {
+      "id": "sci-moon-of-saturn",
+      "difficulty": "hard",
+      "prompt": "Name a moon of Saturn",
+      "explanation": "Titan, Saturn's largest moon, has a thick atmosphere and lakes of liquid methane.",
+      "tiers": {
+        "1": ["Titan"],
+        "3": ["Enceladus"],
+        "4": ["Rhea", "Iapetus", "Mimas"],
+        "5": ["Dione", "Tethys", "Hyperion", "Phoebe", "Janus", "Epimetheus", "Atlas", "Prometheus", "Pandora", "Daphnis", "Calypso", "Telesto", "Helene", "Polydeuces", "Methone", "Pallene", "Anthe", "Aegaeon"],
+        "6": ["Pan"]
+      }
+    },
+    {
+      "id": "sci-dwarf-planet-or-strong-dwarf-planet-candidate",
+      "difficulty": "medium",
+      "prompt": "Name a dwarf planet or strong dwarf planet candidate",
+      "explanation": "The IAU officially recognises five: Ceres, Pluto, Haumea, Makemake and Eris.",
+      "tiers": {
+        "1": ["Pluto"],
+        "3": ["Ceres", "Eris"],
+        "4": ["Makemake", "Haumea"],
+        "5": ["Sedna", "Orcus", "Gonggong", "Salacia", "Varuna", "Ixion"],
+        "6": ["Quaoar"]
+      }
+    },
+    {
+      "id": "sci-one-of-the-88-official-constellations",
+      "difficulty": "hard",
+      "prompt": "Name one of the 88 official constellations",
+      "explanation": "The International Astronomical Union divides the whole sky into 88 constellations.",
+      "tiers": {
+        "1": ["Orion", "Ursa Major|Great Bear"],
+        "2": ["Ursa Minor|Little Bear", "Leo"],
+        "3": ["Cassiopeia", "Scorpius|Scorpio", "Gemini", "Taurus", "Crux|Southern Cross", "Andromeda"],
+        "4": ["Cancer", "Virgo", "Libra", "Aries", "Pisces", "Aquarius", "Capricornus|Capricorn", "Sagittarius", "Draco", "Pegasus", "Cygnus", "Lyra", "Centaurus", "Canis Major"],
+        "5": ["Perseus", "Cepheus", "Hercules", "Aquila", "Hydra", "Canis Minor", "Auriga", "Bootes", "Phoenix", "Ophiuchus", "Cetus", "Carina", "Vela", "Puppis", "Eridanus", "Lepus", "Delphinus", "Corona Borealis", "Lupus", "Columba", "Antlia", "Apus", "Ara", "Caelum", "Canes Venatici", "Chamaeleon", "Circinus", "Coma Berenices", "Corona Australis", "Corvus", "Crater", "Dorado", "Equuleus", "Fornax", "Grus", "Horologium", "Hydrus", "Indus", "Lacerta", "Leo Minor", "Lynx", "Mensa", "Microscopium", "Monoceros", "Musca", "Norma", "Octans", "Pavo", "Pictor", "Piscis Austrinus", "Pyxis", "Reticulum", "Sagitta", "Sculptor", "Scutum", "Serpens", "Sextans", "Telescopium", "Triangulum", "Triangulum Australe", "Tucana", "Volans", "Vulpecula"],
+        "6": ["Camelopardalis"]
+      }
+    },
+    {
+      "id": "sci-one-of-the-four-fundamental-forces-of-nature",
+      "difficulty": "medium",
+      "prompt": "Name one of the four fundamental forces of nature",
+      "explanation": "Gravity, electromagnetism and the strong and weak nuclear forces.",
+      "tiers": {
+        "1": ["Gravity|Gravitation|Gravitational force"],
+        "3": ["Electromagnetism|Electromagnetic force|Electromagnetic"],
+        "4": ["Strong nuclear force|Strong force|Strong nuclear|Strong interaction"],
+        "6": ["Weak nuclear force|Weak force|Weak nuclear|Weak interaction"]
+      }
+    },
+    {
+      "id": "sci-state-of-matter",
+      "difficulty": "easy",
+      "prompt": "Name a state of matter",
+      "explanation": "Solids, liquids and gases are everyday states; plasma fills the stars.",
+      "tiers": {
+        "1": ["Solid", "Liquid"],
+        "2": ["Gas"],
+        "4": ["Plasma"],
+        "5": ["Fermionic condensate", "Supercritical fluid", "Superfluid", "Supersolid"],
+        "6": ["Bose-Einstein condensate|BEC"]
+      }
+    },
+    {
+      "id": "sci-planet-in-our-solar-system-that-has-rings",
+      "difficulty": "medium",
+      "prompt": "Name a planet in our Solar System that has rings",
+      "explanation": "All four giant planets have rings, though only Saturn's are easy to see.",
+      "tiers": {
+        "1": ["Saturn"],
+        "3": ["Uranus"],
+        "4": ["Jupiter"],
+        "6": ["Neptune"]
+      }
+    },
+    {
+      "id": "sci-vitamin",
+      "difficulty": "easy",
+      "prompt": "Name a vitamin",
+      "explanation": "Humans need 13 vitamins: A, C, D, E, K and eight B vitamins.",
+      "tiers": {
+        "1": ["Vitamin C|C|Ascorbic acid", "Vitamin D|D"],
+        "2": ["Vitamin A|A|Retinol", "Vitamin B|B"],
+        "3": ["Vitamin B12|B12|Cobalamin", "Vitamin E|E"],
+        "4": ["Vitamin K|K", "Vitamin B6|B6|Pyridoxine"],
+        "5": ["Vitamin B1|B1|Thiamine|Thiamin", "Vitamin B2|B2|Riboflavin", "Vitamin B3|B3|Niacin", "Folate|Folic acid|B9|Vitamin B9", "Biotin|B7|Vitamin B7|Vitamin H", "Choline"],
+        "6": ["Pantothenic acid|B5|Vitamin B5"]
+      }
+    },
+    {
+      "id": "sci-one-of-the-classic-simple-machines",
+      "difficulty": "medium",
+      "prompt": "Name one of the classic simple machines",
+      "explanation": "The six are the lever, wheel and axle, pulley, inclined plane, wedge and screw.",
+      "tiers": {
+        "1": ["Lever"],
+        "2": ["Pulley"],
+        "3": ["Wheel and axle|Wheel|Axle"],
+        "4": ["Inclined plane|Ramp"],
+        "5": ["Wedge"],
+        "6": ["Screw"]
+      }
+    },
+    {
+      "id": "sci-greenhouse-gas",
+      "difficulty": "medium",
+      "prompt": "Name a greenhouse gas",
+      "explanation": "These gases trap heat that the Earth would otherwise radiate to space.",
+      "tiers": {
+        "1": ["Carbon dioxide|CO2", "Methane|CH4"],
+        "3": ["Water vapour|Water vapor|Water", "Nitrous oxide|N2O"],
+        "4": ["Ozone|O3", "CFCs|Chlorofluorocarbons|CFC"],
+        "5": ["HFCs|Hydrofluorocarbons|HFC", "Sulfur hexafluoride|Sulphur hexafluoride|SF6", "PFCs|Perfluorocarbons", "HCFCs|Hydrochlorofluorocarbons"],
+        "6": ["Nitrogen trifluoride|NF3"]
+      }
+    },
+    {
+      "id": "sci-metal-that-melts-below-40-degrees-celsius",
+      "difficulty": "hard",
+      "prompt": "Name a metal that melts below 40 degrees Celsius",
+      "explanation": "Mercury is liquid at room temperature; caesium and gallium melt in a warm hand.",
+      "tiers": {
+        "1": ["Mercury"],
+        "3": ["Gallium"],
+        "4": ["Caesium|Cesium"],
+        "5": ["Francium"],
+        "6": ["Rubidium"]
+      }
+    },
+    {
+      "id": "sci-gas-found-in-the-earths-atmosphere",
+      "difficulty": "easy",
+      "prompt": "Name a gas found in the Earth's atmosphere",
+      "explanation": "Dry air is about 78 percent nitrogen, 21 percent oxygen and just under 1 percent argon.",
+      "tiers": {
+        "1": ["Oxygen", "Nitrogen"],
+        "2": ["Carbon dioxide|CO2"],
+        "3": ["Argon", "Water vapour|Water vapor"],
+        "4": ["Hydrogen", "Helium", "Methane", "Neon", "Ozone"],
+        "5": ["Krypton", "Carbon monoxide", "Nitrous oxide", "Xenon", "Sulfur dioxide|Sulphur dioxide", "Nitrogen dioxide", "Ammonia"],
+        "6": ["Radon"]
+      }
+    },
+    {
+      "id": "sci-type-of-galaxy",
+      "difficulty": "medium",
+      "prompt": "Name a type of galaxy",
+      "explanation": "Most galaxies are classed as spiral, elliptical or irregular.",
+      "tiers": {
+        "1": ["Spiral"],
+        "2": ["Elliptical"],
+        "3": ["Irregular"],
+        "4": ["Barred spiral", "Dwarf"],
+        "5": ["Lenticular", "Ring", "Starburst", "Peculiar", "Active", "Ultra-diffuse", "Radio galaxy"],
+        "6": ["Seyfert"]
+      }
+    },
+    {
+      "id": "sci-scientist-with-a-unit-of-measurement-named-after-them",
+      "difficulty": "hard",
+      "prompt": "Name a scientist with a unit of measurement named after them",
+      "explanation": "Newtons, volts, watts and pascals all honour people.",
+      "tiers": {
+        "1": ["Newton", "Volta|Volt"],
+        "2": ["Watt", "Joule", "Celsius", "Fahrenheit"],
+        "3": ["Ampere|Amp", "Hertz", "Pascal", "Ohm", "Kelvin", "Tesla"],
+        "4": ["Coulomb", "Faraday|Farad"],
+        "5": ["Henry", "Weber", "Siemens", "Becquerel", "Sievert", "Angstrom", "Curie", "Bell|Decibel|Bel", "Gauss", "Rontgen|Roentgen", "Dalton", "Torricelli|Torr", "Maxwell", "Oersted", "Stokes", "Poiseuille|Poise", "Debye", "Rankine", "Langmuir", "Erlang", "Napier|Neper", "Sabine|Sabin", "Svedberg", "Galileo|Gal", "Brewster", "Jansky", "Dobson"],
+        "6": ["Gray"]
+      }
+    },
+    {
+      "id": "sci-component-found-inside-or-attached-to-a-desktop-computer",
+      "difficulty": "easy",
+      "prompt": "Name a component found inside or attached to a desktop computer",
+      "explanation": "A PC is assembled from a processor, memory, storage, power and peripherals.",
+      "tiers": {
+        "1": ["CPU|Processor", "Keyboard", "Monitor|Screen"],
+        "2": ["Mouse", "RAM|Memory"],
+        "3": ["Motherboard|Mainboard", "Hard drive|Hard disk|HDD", "GPU|Graphics card|Video card"],
+        "4": ["Power supply|PSU", "SSD|Solid state drive", "Speaker", "Fan"],
+        "5": ["Sound card", "Network card", "Heat sink|Heatsink", "Case|Cabinet", "Webcam", "Microphone", "Printer", "BIOS chip|BIOS", "Optical drive|DVD drive|CD drive", "Chipset", "Thermal paste", "USB port|Port", "SATA cable|Cable", "Capacitor", "Transistor", "ROM"],
+        "6": ["CMOS battery"]
+      }
+    },
+    {
+      "id": "sci-computer-file-extension",
+      "difficulty": "medium",
+      "prompt": "Name a computer file extension",
+      "explanation": "The extension tells software what kind of data a file holds.",
+      "tiers": {
+        "1": ["PDF", "JPG|JPEG"],
+        "2": ["PNG", "MP3", "MP4"],
+        "3": ["DOCX|DOC", "TXT", "ZIP", "GIF", "EXE"],
+        "4": ["HTML", "CSV", "XLSX|XLS", "PPTX|PPT", "WAV", "APK"],
+        "5": ["JSON", "SVG", "MOV", "AVI", "MKV", "FLAC", "WEBP", "ISO", "RAR", "XML", "DMG", "PSD", "BMP", "TIFF", "PY", "JS", "CSS", "MD", "YAML|YML", "TAR", "AI", "EPUB", "OGG", "WEBM", "SH", "CPP", "JAVA", "SQL", "LOG", "INI", "DLL", "BAT", "7Z", "GZ", "TORRENT", "RTF", "ODT"],
+        "6": ["HEIC"]
+      }
+    },
+    {
+      "id": "sci-network-or-internet-protocol",
+      "difficulty": "medium",
+      "prompt": "Name a network or internet protocol",
+      "explanation": "Protocols are the agreed rules that let computers exchange data.",
+      "tiers": {
+        "1": ["HTTP", "HTTPS"],
+        "2": ["TCP", "IP"],
+        "3": ["FTP", "SMTP"],
+        "4": ["UDP", "DNS", "SSH", "Bluetooth", "Wi-Fi|WiFi"],
+        "5": ["POP3|POP", "IMAP", "DHCP", "TLS", "SSL", "SFTP", "Telnet", "ICMP", "ARP", "SNMP", "NTP", "QUIC", "WebSocket", "BGP", "LDAP", "SIP", "RTP", "Ethernet", "RDP", "NFS", "SMB", "OSPF", "NAT"],
+        "6": ["MQTT"]
+      }
+    },
+    {
+      "id": "sci-cryptocurrency",
+      "difficulty": "easy",
+      "prompt": "Name a cryptocurrency",
+      "explanation": "A cryptocurrency records ownership on a shared digital ledger.",
+      "tiers": {
+        "1": ["Bitcoin|BTC"],
+        "2": ["Ethereum|Ether|ETH", "Dogecoin|Doge"],
+        "3": ["Litecoin", "Solana"],
+        "4": ["XRP|Ripple", "Cardano", "Tether"],
+        "5": ["BNB|Binance Coin", "Shiba Inu", "Polkadot", "Monero", "USDC", "Avalanche", "Polygon", "Tron", "Toncoin", "Stellar", "Chainlink", "Bitcoin Cash", "Pepe", "Uniswap", "Cosmos", "Dash"],
+        "6": ["Zcash"]
+      }
+    },
+    {
+      "id": "sci-unit-of-digital-storage",
+      "difficulty": "medium",
+      "prompt": "Name a unit of digital storage",
+      "explanation": "Each step up the ladder is roughly a thousand times bigger.",
+      "tiers": {
+        "1": ["Gigabyte|GB", "Byte"],
+        "2": ["Megabyte|MB", "Terabyte|TB"],
+        "3": ["Kilobyte|KB", "Bit"],
+        "4": ["Petabyte|PB"],
+        "5": ["Exabyte", "Zettabyte", "Yottabyte", "Ronnabyte", "Quettabyte", "Kibibyte", "Mebibyte", "Gibibyte", "Tebibyte"],
+        "6": ["Nibble|Nybble"]
+      }
+    },
+    {
+      "id": "sci-renewable-source-of-energy",
+      "difficulty": "easy",
+      "prompt": "Name a renewable source of energy",
+      "explanation": "Renewables are replenished naturally as fast as we use them.",
+      "tiers": {
+        "1": ["Solar|Sun|Solar power", "Wind"],
+        "2": ["Hydroelectric|Hydro|Water|Hydropower"],
+        "3": ["Geothermal"],
+        "4": ["Tidal", "Biomass"],
+        "5": ["Wave", "Biofuel", "Biogas", "Ocean thermal", "Wood", "Green hydrogen"],
+        "6": ["Osmotic"]
+      }
+    },
+    {
+      "id": "sci-part-of-a-plant-cell",
+      "difficulty": "medium",
+      "prompt": "Name a part of a plant cell",
+      "explanation": "Unlike animal cells, plant cells have a rigid wall and chloroplasts.",
+      "tiers": {
+        "1": ["Nucleus", "Cell wall"],
+        "2": ["Chloroplast", "Mitochondria|Mitochondrion"],
+        "3": ["Vacuole", "Cytoplasm", "Cell membrane|Plasma membrane"],
+        "4": ["Ribosome"],
+        "5": ["Golgi apparatus|Golgi body|Golgi", "Endoplasmic reticulum", "Nucleolus", "Peroxisome", "Amyloplast", "Leucoplast", "Chromoplast", "Cytoskeleton", "Vesicle"],
+        "6": ["Plasmodesmata"]
+      }
+    },
+    {
+      "id": "sci-mineral-on-the-mohs-hardness-scale",
+      "difficulty": "hard",
+      "prompt": "Name a mineral on the Mohs hardness scale",
+      "explanation": "The scale runs from talc at 1 to diamond at 10.",
+      "tiers": {
+        "1": ["Diamond"],
+        "2": ["Talc", "Quartz"],
+        "3": ["Topaz"],
+        "4": ["Gypsum", "Calcite", "Corundum"],
+        "5": ["Fluorite", "Apatite"],
+        "6": ["Orthoclase|Feldspar"]
+      }
+    },
+    {
+      "id": "sci-phase-of-the-moon",
+      "difficulty": "medium",
+      "prompt": "Name a phase of the Moon",
+      "explanation": "The cycle of phases repeats about every 29.5 days.",
+      "tiers": {
+        "1": ["Full moon|Full", "New moon|New"],
+        "2": ["Crescent|Crescent moon"],
+        "3": ["First quarter|Half moon|Half", "Gibbous"],
+        "4": ["Waxing crescent", "Waning crescent"],
+        "5": ["Waxing gibbous", "Waning gibbous"],
+        "6": ["Last quarter|Third quarter"]
+      }
+    },
+    {
+      "id": "sci-main-component-of-human-blood",
+      "difficulty": "easy",
+      "prompt": "Name a main component of human blood",
+      "explanation": "Blood is plasma carrying red cells, white cells and platelets.",
+      "tiers": {
+        "1": ["Red blood cells|Red cells|Erythrocytes|RBC"],
+        "2": ["White blood cells|White cells|Leukocytes|WBC"],
+        "4": ["Plasma"],
+        "5": ["Platelets|Thrombocytes"],
+        "6": ["Haemoglobin|Hemoglobin"]
+      }
+    },
+    {
+      "id": "sci-type-of-electromagnetic-radiation",
+      "difficulty": "easy",
+      "prompt": "Name a type of electromagnetic radiation",
+      "explanation": "The spectrum runs from radio waves to gamma rays.",
+      "tiers": {
+        "1": ["X-rays|X ray", "Ultraviolet|UV"],
+        "2": ["Infrared|IR", "Radio waves|Radio", "Visible light|Light"],
+        "3": ["Microwaves", "Gamma rays|Gamma"],
+        "6": ["Terahertz|Terahertz waves|T-rays"]
+      }
+    },
+    {
+      "id": "sci-smartphone-brand",
+      "difficulty": "easy",
+      "prompt": "Name a smartphone brand",
+      "explanation": "Dozens of companies make Android phones; Apple makes the iPhone.",
+      "tiers": {
+        "1": ["Apple|iPhone", "Samsung"],
+        "3": ["OnePlus", "Xiaomi|Mi", "Google|Pixel|Google Pixel", "Nokia", "Huawei"],
+        "4": ["Oppo", "Vivo", "Motorola|Moto", "Realme", "Sony"],
+        "5": ["Honor", "Asus", "Nothing", "Tecno", "Infinix", "Poco", "Redmi", "LG", "HTC", "BlackBerry", "ZTE", "Lenovo", "iQOO", "Micromax", "Lava", "Itel", "Alcatel", "TCL", "Sharp", "Panasonic", "Meizu", "Kyocera", "CAT", "Doogee", "Ulefone"],
+        "6": ["Fairphone"]
+      }
+    },
+    {
+      "id": "sci-rock-that-forms-from-cooled-magma-or-lava",
+      "difficulty": "medium",
+      "prompt": "Name a rock that forms from cooled magma or lava",
+      "explanation": "These are igneous rocks: granite cools slowly underground, basalt quickly at the surface.",
+      "tiers": {
+        "1": ["Granite", "Basalt"],
+        "3": ["Obsidian", "Pumice"],
+        "5": ["Gabbro", "Rhyolite", "Andesite", "Diorite", "Scoria", "Peridotite", "Dacite", "Tuff", "Pegmatite", "Dunite", "Trachyte", "Dolerite|Diabase", "Porphyry", "Kimberlite"],
+        "6": ["Komatiite"]
+      }
+    },
+    {
+      "id": "sci-metamorphic-rock",
+      "difficulty": "hard",
+      "prompt": "Name a metamorphic rock",
+      "explanation": "Heat and pressure transform existing rock, turning limestone into marble.",
+      "tiers": {
+        "1": ["Marble"],
+        "2": ["Slate"],
+        "4": ["Quartzite", "Schist", "Gneiss"],
+        "5": ["Soapstone", "Phyllite", "Hornfels", "Amphibolite", "Migmatite", "Anthracite", "Serpentinite", "Mylonite", "Granulite"],
+        "6": ["Eclogite"]
+      }
+    },
+    {
+      "id": "sci-sedimentary-rock",
+      "difficulty": "medium",
+      "prompt": "Name a sedimentary rock",
+      "explanation": "Sedimentary rocks form from layers of particles, shells or minerals pressed together.",
+      "tiers": {
+        "1": ["Sandstone", "Limestone"],
+        "3": ["Shale", "Chalk"],
+        "4": ["Coal", "Conglomerate", "Mudstone"],
+        "5": ["Siltstone", "Breccia", "Dolomite", "Chert", "Flint", "Rock salt|Halite", "Travertine", "Gypsum", "Arkose", "Greywacke", "Claystone", "Tillite", "Oil shale"],
+        "6": ["Coquina"]
+      }
+    },
+    {
+      "id": "sci-digestive-enzyme",
+      "difficulty": "hard",
+      "prompt": "Name a digestive enzyme",
+      "explanation": "Enzymes break large food molecules into ones small enough to absorb.",
+      "tiers": {
+        "1": ["Amylase"],
+        "2": ["Pepsin"],
+        "3": ["Lipase", "Protease|Peptidase|Proteinase"],
+        "4": ["Trypsin", "Lactase"],
+        "5": ["Maltase", "Sucrase", "Chymotrypsin", "Nuclease", "Isomaltase", "Carboxypeptidase", "Aminopeptidase", "Elastase", "Enterokinase"],
+        "6": ["Ptyalin"]
+      }
+    },
+    {
+      "id": "sci-element-that-is-a-gas-at-room-temperature",
+      "difficulty": "medium",
+      "prompt": "Name an element that is a gas at room temperature",
+      "explanation": "Eleven elements are gases at room temperature, and six of them are noble gases.",
+      "tiers": {
+        "1": ["Oxygen", "Hydrogen"],
+        "2": ["Nitrogen", "Helium"],
+        "3": ["Neon", "Chlorine"],
+        "4": ["Argon", "Fluorine"],
+        "5": ["Krypton", "Xenon"],
+        "6": ["Radon"]
+      }
+    },
+    {
+      "id": "sci-world-beyond-earth-where-a-spacecraft-has-landed-intact",
+      "difficulty": "hard",
+      "prompt": "Name a world beyond Earth where a spacecraft has landed intact",
+      "explanation": "Probes have soft-landed on the Moon, Venus, Mars and Saturn's moon Titan.",
+      "tiers": {
+        "1": ["Moon|The Moon", "Mars"],
+        "4": ["Venus"],
+        "5": ["Titan", "Eros|433 Eros", "Ryugu", "Itokawa"],
+        "6": ["Comet 67P|67P|Churyumov-Gerasimenko"]
+      }
+    },
+    {
+      "id": "sci-nasa-space-shuttle-orbiter",
+      "difficulty": "medium",
+      "prompt": "Name a NASA Space Shuttle orbiter",
+      "explanation": "Five orbiters flew in space; Enterprise was built for atmospheric tests.",
+      "tiers": {
+        "1": ["Challenger"],
+        "2": ["Columbia", "Discovery"],
+        "3": ["Atlantis"],
+        "4": ["Endeavour"],
+        "6": ["Enterprise"]
+      }
+    },
+    {
+      "id": "sci-human-hormone",
+      "difficulty": "medium",
+      "prompt": "Name a human hormone",
+      "explanation": "Hormones are chemical messengers carried in the blood.",
+      "tiers": {
+        "1": ["Insulin"],
+        "2": ["Adrenaline|Epinephrine", "Testosterone", "Oestrogen|Estrogen"],
+        "3": ["Dopamine", "Serotonin", "Cortisol", "Melatonin", "Oxytocin"],
+        "4": ["Progesterone", "Thyroxine|T4", "Growth hormone", "Glucagon"],
+        "5": ["Vasopressin|ADH|Antidiuretic hormone", "Prolactin", "Ghrelin", "Leptin", "Endorphin", "Parathyroid hormone", "Calcitonin", "Aldosterone", "Thyroid stimulating hormone|TSH", "Luteinising hormone|Luteinizing hormone|LH", "Follicle stimulating hormone|FSH", "ACTH", "Secretin", "Gastrin", "Erythropoietin|EPO", "Somatostatin", "Noradrenaline|Norepinephrine"],
+        "6": ["Relaxin"]
+      }
+    },
+    {
+      "id": "sci-key-on-a-computer-keyboard-that-is-not-a-letter-or-a-number",
+      "difficulty": "easy",
+      "prompt": "Name a key on a computer keyboard that is not a letter or a number",
+      "explanation": "Besides letters and digits, keyboards have modifiers, function keys and navigation keys.",
+      "tiers": {
+        "1": ["Enter|Return", "Space|Spacebar|Space bar", "Shift"],
+        "2": ["Backspace", "Control|Ctrl", "Tab", "Escape|Esc"],
+        "3": ["Alt", "Caps Lock", "Delete|Del"],
+        "4": ["Windows key|Windows|Win", "Command|Cmd", "Arrow keys|Arrow", "Function|Fn|F1|F5"],
+        "5": ["Home", "End", "Page Up|PgUp", "Page Down|PgDn", "Option", "Insert", "Print Screen|PrtSc", "Pause|Break", "Num Lock", "Menu", "Meta"],
+        "6": ["Scroll Lock"]
+      }
+    },
+    {
+      "id": "sci-geological-period",
+      "difficulty": "hard",
+      "prompt": "Name a geological period",
+      "explanation": "The periods from the Cambrian onward make up the last 540 million years or so.",
+      "tiers": {
+        "1": ["Jurassic"],
+        "2": ["Cretaceous", "Triassic"],
+        "3": ["Cambrian"],
+        "4": ["Permian", "Carboniferous", "Devonian"],
+        "5": ["Silurian", "Ordovician", "Quaternary", "Paleogene|Palaeogene", "Neogene", "Cryogenian", "Tonian"],
+        "6": ["Ediacaran"]
+      }
+    },
+    {
+      "id": "sci-prefix-used-with-metric-units",
+      "difficulty": "medium",
+      "prompt": "Name a prefix used with metric units",
+      "explanation": "SI prefixes run from quecto, a factor of ten to the minus thirty, to quetta.",
+      "tiers": {
+        "1": ["Kilo", "Milli"],
+        "2": ["Mega", "Centi", "Giga"],
+        "3": ["Micro", "Nano", "Tera"],
+        "4": ["Deci", "Peta", "Pico"],
+        "5": ["Hecto", "Deka|Deca", "Femto", "Exa", "Atto", "Zetta", "Yotta", "Zepto", "Yocto", "Ronna", "Quetta", "Ronto"],
+        "6": ["Quecto"]
+      }
+    },
+    {
+      "id": "sci-ai-chatbot-or-voice-assistant",
+      "difficulty": "easy",
+      "prompt": "Name an AI chatbot or voice assistant",
+      "explanation": "Assistants answer questions and carry out requests in natural language.",
+      "tiers": {
+        "1": ["ChatGPT", "Siri", "Alexa"],
+        "2": ["Gemini|Bard", "Google Assistant"],
+        "3": ["Claude", "Copilot", "Cortana"],
+        "4": ["Grok", "Meta AI", "DeepSeek", "Perplexity", "Bixby"],
+        "5": ["Le Chat|Mistral", "Character AI", "Replika", "ELIZA", "Pi", "Poe", "Cleverbot", "Kimi", "Qwen", "ERNIE Bot|Ernie", "Doubao", "Jasper"],
+        "6": ["SmarterChild"]
+      }
+    }
+  ]
+}

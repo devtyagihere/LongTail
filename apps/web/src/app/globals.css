@@ -1,0 +1,131 @@
+@import 'tailwindcss';
+
+/*
+ * Longtail's look: an instrument panel for a distribution curve.
+ * Near-black ground, warm paper text, hairline rules, square corners, one signal colour.
+ */
+/* "static" emits every colour, including those only referenced from code (var(--color-herd)). */
+@theme static {
+  --color-ink: #0e0e10;
+  --color-panel: #151519;
+  --color-raise: #1d1d23;
+  --color-line: #2c2c34;
+  --color-edge: #45454f;
+  --color-bone: #eeeadf;
+  --color-mute: #9d988e;
+  --color-signal: #ff5a36;
+  --color-signal-deep: #a9321a;
+  --color-bad: #ff5d7a;
+  /* Single-series charts: deliberately not one of the tier colours. */
+  --color-data: #58b4c8;
+
+  --color-herd: #8c877f;
+  --color-decoy: #f08cc8;
+  --color-solid: #4d94ff;
+  --color-scarce: #3ddc97;
+  --color-cult: #ffd23f;
+  --color-longtail: #ff5a36;
+
+  --font-sans: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Martian Mono Variable', ui-monospace, 'SFMono-Regular', monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  html {
+    background: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    min-height: 100dvh;
+    color: var(--color-bone);
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: var(--color-signal);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-signal);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  select option {
+    background: var(--color-panel);
+  }
+}
+
+@layer components {
+  /* Condensed heavy type for headlines and prompts. */
+  .display {
+    font-weight: 780;
+    font-stretch: 78%;
+    letter-spacing: -0.018em;
+    line-height: 0.96;
+    text-wrap: balance;
+  }
+  /* Small uppercase instrument labels. */
+  .label {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    font-stretch: 80%;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-mute);
+  }
+  .num {
+    font-family: var(--font-mono);
+    font-stretch: 80%;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+  /* Faint graph-paper backdrop. */
+  .graph {
+    background-image:
+      linear-gradient(to right, color-mix(in srgb, var(--color-line) 45%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in srgb, var(--color-line) 45%, transparent) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-9px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(3px); }
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+@keyframes flicker {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  25% { transform: scale(1.35) rotate(12deg); }
+  50% { transform: scale(0.85) rotate(-8deg); }
+  75% { transform: scale(1.2) rotate(4deg); }
+}
+
+.shake { animation: shake 0.38s ease-in-out; }
+.blink { animation: blink 1s steps(2, jump-none) infinite; }
+.flicker { animation: flicker 0.32s linear infinite; transform-origin: center; transform-box: fill-box; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

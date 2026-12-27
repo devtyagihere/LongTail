@@ -1,0 +1,703 @@
+{
+  "category": "general",
+  "questions": [
+    {
+      "id": "gen-colour-of-the-rainbow",
+      "difficulty": "easy",
+      "prompt": "Name a colour of the rainbow",
+      "explanation": "The seven traditional colours are red, orange, yellow, green, blue, indigo and violet.",
+      "tiers": {
+        "1": ["Red", "Blue"],
+        "2": ["Green", "Yellow"],
+        "3": ["Orange"],
+        "4": ["Violet|Purple"],
+        "6": ["Indigo"]
+      }
+    },
+    {
+      "id": "gen-chess-piece",
+      "difficulty": "easy",
+      "prompt": "Name a chess piece",
+      "explanation": "Each side starts with one king, one queen, two rooks, two bishops, two knights and eight pawns.",
+      "tiers": {
+        "1": ["King", "Queen"],
+        "2": ["Pawn"],
+        "3": ["Knight|Horse"],
+        "5": ["Bishop"],
+        "6": ["Rook|Castle"]
+      }
+    },
+    {
+      "id": "gen-month-that-has-31-days",
+      "difficulty": "easy",
+      "prompt": "Name a month that has 31 days",
+      "explanation": "January, March, May, July, August, October and December each have 31 days.",
+      "tiers": {
+        "1": ["January|Jan", "December|Dec"],
+        "2": ["July|Jul"],
+        "3": ["March|Mar", "August|Aug"],
+        "4": ["May"],
+        "6": ["October|Oct"]
+      }
+    },
+    {
+      "id": "gen-rank-found-in-a-standard-deck-of-playing-cards",
+      "difficulty": "easy",
+      "prompt": "Name a rank found in a standard deck of playing cards",
+      "explanation": "A standard 52-card deck has thirteen ranks in each of its four suits.",
+      "tiers": {
+        "1": ["Ace", "King"],
+        "2": ["Queen", "Jack"],
+        "3": ["Ten|10"],
+        "4": ["Two|2", "Seven|7"],
+        "5": ["Three|3", "Five|5", "Nine|9", "Eight|8", "Six|6"],
+        "6": ["Four|4"]
+      }
+    },
+    {
+      "id": "gen-one-of-the-seven-deadly-sins",
+      "difficulty": "medium",
+      "prompt": "Name one of the seven deadly sins",
+      "explanation": "The traditional list is pride, greed, lust, envy, gluttony, wrath and sloth.",
+      "tiers": {
+        "1": ["Greed|Avarice", "Lust"],
+        "2": ["Envy|Jealousy"],
+        "3": ["Pride|Vanity", "Wrath|Anger|Rage"],
+        "4": ["Gluttony"],
+        "6": ["Sloth|Laziness"]
+      }
+    },
+    {
+      "id": "gen-sign-of-the-western-zodiac",
+      "difficulty": "easy",
+      "prompt": "Name a sign of the Western zodiac",
+      "explanation": "There are twelve signs, running from Aries to Pisces.",
+      "tiers": {
+        "1": ["Leo", "Scorpio|Scorpius"],
+        "2": ["Virgo", "Gemini"],
+        "3": ["Cancer", "Libra", "Aries"],
+        "4": ["Taurus", "Pisces"],
+        "5": ["Aquarius", "Capricorn|Capricornus"],
+        "6": ["Sagittarius"]
+      }
+    },
+    {
+      "id": "gen-animal-of-the-chinese-zodiac",
+      "difficulty": "medium",
+      "prompt": "Name an animal of the Chinese zodiac",
+      "explanation": "The twelve-year cycle runs rat, ox, tiger, rabbit, dragon, snake, horse, goat, monkey, rooster, dog and pig.",
+      "tiers": {
+        "1": ["Dragon", "Tiger"],
+        "2": ["Rat|Mouse"],
+        "3": ["Snake", "Dog", "Monkey"],
+        "4": ["Horse", "Pig|Boar", "Rabbit|Hare"],
+        "5": ["Rooster|Chicken", "Goat|Sheep|Ram"],
+        "6": ["Ox|Cow|Bull"]
+      }
+    },
+    {
+      "id": "gen-woodwind-instrument",
+      "difficulty": "medium",
+      "prompt": "Name a woodwind instrument",
+      "explanation": "Woodwinds sound by splitting air over an edge or vibrating a reed, even when they are made of metal.",
+      "tiers": {
+        "1": ["Flute", "Clarinet"],
+        "3": ["Saxophone|Sax", "Oboe"],
+        "4": ["Bassoon", "Recorder", "Piccolo"],
+        "5": ["Bagpipes|Bagpipe", "Tin whistle|Penny whistle", "Ocarina", "Pan flute|Panpipes|Pan pipes", "Cor anglais|English horn", "Contrabassoon", "Bass clarinet", "Fife", "Shakuhachi", "Alto flute"],
+        "6": ["Duduk"]
+      }
+    },
+    {
+      "id": "gen-brass-instrument",
+      "difficulty": "easy",
+      "prompt": "Name a brass instrument",
+      "explanation": "Brass players make sound by buzzing their lips into a mouthpiece.",
+      "tiers": {
+        "1": ["Trumpet", "Trombone"],
+        "2": ["Tuba"],
+        "3": ["French horn|Horn"],
+        "4": ["Cornet", "Bugle"],
+        "5": ["Euphonium", "Flugelhorn|Flugel horn", "Sousaphone", "Baritone horn|Baritone", "Mellophone", "Alphorn|Alpine horn", "Cimbasso", "Wagner tuba"],
+        "6": ["Ophicleide"]
+      }
+    },
+    {
+      "id": "gen-percussion-instrument",
+      "difficulty": "easy",
+      "prompt": "Name a percussion instrument",
+      "explanation": "Percussion instruments are struck, shaken or scraped.",
+      "tiers": {
+        "1": ["Drum|Snare drum|Snare|Bass drum|Drum kit"],
+        "2": ["Tambourine", "Cymbal|Cymbals"],
+        "3": ["Triangle", "Xylophone", "Maracas|Maraca"],
+        "4": ["Bongo|Bongos", "Timpani|Kettledrum|Kettle drum", "Gong", "Cowbell", "Tabla"],
+        "5": ["Castanets", "Djembe", "Conga|Congas", "Marimba", "Glockenspiel", "Vibraphone", "Claves", "Guiro", "Tubular bells|Chimes", "Crotales", "Woodblock|Wood block", "Dhol"],
+        "6": ["Cajon"]
+      }
+    },
+    {
+      "id": "gen-colour-of-the-olympic-rings",
+      "difficulty": "easy",
+      "prompt": "Name a colour of the Olympic rings",
+      "explanation": "The five rings are blue, yellow, black, green and red on a white field.",
+      "tiers": {
+        "1": ["Red", "Blue"],
+        "3": ["Black"],
+        "4": ["Yellow"],
+        "6": ["Green"]
+      }
+    },
+    {
+      "id": "gen-ingredient-of-a-classic-margherita-pizza",
+      "difficulty": "easy",
+      "prompt": "Name an ingredient of a classic Margherita pizza",
+      "explanation": "A Neapolitan Margherita is dough, tomato, mozzarella, basil, olive oil and salt.",
+      "tiers": {
+        "1": ["Tomato|Tomato sauce", "Mozzarella|Cheese"],
+        "3": ["Basil"],
+        "4": ["Flour|Dough|Base", "Olive oil|Oil"],
+        "5": ["Salt", "Water"],
+        "6": ["Yeast"]
+      }
+    },
+    {
+      "id": "gen-currency-used-in-a-european-country",
+      "difficulty": "medium",
+      "prompt": "Name a currency used in a European country",
+      "explanation": "The euro dominates, but many European states keep their own money.",
+      "tiers": {
+        "1": ["Euro", "Pound|Pound sterling|British pound"],
+        "3": ["Swiss franc|Franc"],
+        "4": ["Krone|Norwegian krone|Danish krone", "Krona|Swedish krona|Icelandic krona", "Zloty|Polish zloty", "Ruble|Rouble"],
+        "5": ["Forint", "Koruna|Czech koruna|Czech crown", "Hryvnia", "Leu|Romanian leu", "Denar", "Convertible mark", "Dinar|Serbian dinar", "Lari", "Lira|Turkish lira", "Manat", "Dram"],
+        "6": ["Lek"]
+      }
+    },
+    {
+      "id": "gen-country-or-territory-whose-money-is-called-a-dollar",
+      "difficulty": "medium",
+      "prompt": "Name a country or territory whose money is called a dollar",
+      "explanation": "More than twenty currencies share the name, and several states simply use the US dollar.",
+      "tiers": {
+        "1": ["United States|USA|US|America"],
+        "2": ["Canada", "Australia"],
+        "3": ["New Zealand", "Singapore", "Hong Kong"],
+        "4": ["Jamaica", "Bahamas", "Taiwan", "Zimbabwe"],
+        "5": ["Fiji", "Barbados", "Ecuador", "Brunei", "Guyana", "Liberia", "Namibia", "Belize", "Trinidad and Tobago|Trinidad", "El Salvador", "Panama", "Solomon Islands", "Kiribati", "Tuvalu", "Nauru", "Marshall Islands", "Micronesia", "Palau", "East Timor|Timor-Leste", "Saint Lucia", "Grenada", "Dominica", "Antigua and Barbuda|Antigua", "Saint Kitts and Nevis|Saint Kitts", "Saint Vincent and the Grenadines|Saint Vincent", "Cayman Islands", "Bermuda", "Puerto Rico", "British Virgin Islands|Virgin Islands", "Cook Islands"],
+        "6": ["Suriname"]
+      }
+    },
+    {
+      "id": "gen-official-language-of-the-united-nations",
+      "difficulty": "medium",
+      "prompt": "Name an official language of the United Nations",
+      "explanation": "The six official languages are Arabic, Chinese, English, French, Russian and Spanish.",
+      "tiers": {
+        "1": ["English"],
+        "2": ["French"],
+        "3": ["Spanish", "Chinese|Mandarin"],
+        "5": ["Arabic"],
+        "6": ["Russian"]
+      }
+    },
+    {
+      "id": "gen-permanent-member-of-the-un-security-council",
+      "difficulty": "medium",
+      "prompt": "Name a permanent member of the UN Security Council",
+      "explanation": "China, France, Russia, the United Kingdom and the United States each hold a veto.",
+      "tiers": {
+        "1": ["United States|USA|US|America"],
+        "2": ["China"],
+        "3": ["United Kingdom|UK|Britain|Great Britain"],
+        "4": ["Russia|Russian Federation"],
+        "6": ["France"]
+      }
+    },
+    {
+      "id": "gen-g7-country",
+      "difficulty": "medium",
+      "prompt": "Name a G7 country",
+      "explanation": "The G7 is Canada, France, Germany, Italy, Japan, the United Kingdom and the United States.",
+      "tiers": {
+        "1": ["United States|USA|US|America"],
+        "2": ["United Kingdom|UK|Britain", "Germany"],
+        "3": ["France", "Japan"],
+        "4": ["Canada"],
+        "6": ["Italy"]
+      }
+    },
+    {
+      "id": "gen-one-of-the-five-countries-that-give-brics-its-letters",
+      "difficulty": "easy",
+      "prompt": "Name one of the five countries that give BRICS its letters",
+      "explanation": "The acronym stands for Brazil, Russia, India, China and South Africa.",
+      "tiers": {
+        "1": ["India", "China"],
+        "3": ["Russia"],
+        "4": ["Brazil"],
+        "6": ["South Africa"]
+      }
+    },
+    {
+      "id": "gen-word-from-the-nato-phonetic-alphabet",
+      "difficulty": "medium",
+      "prompt": "Name a word from the NATO phonetic alphabet",
+      "explanation": "The alphabet gives one code word to each letter, from Alfa to Zulu.",
+      "tiers": {
+        "1": ["Alpha|Alfa", "Bravo", "Charlie"],
+        "2": ["Delta", "Foxtrot", "Tango"],
+        "3": ["Echo", "Zulu", "Romeo"],
+        "4": ["Golf", "Hotel", "India", "Mike", "Oscar", "Papa", "Sierra", "Victor", "Whiskey|Whisky", "X-ray|Xray"],
+        "5": ["Juliett|Juliet", "Kilo", "Lima", "November", "Quebec", "Yankee"],
+        "6": ["Uniform"]
+      }
+    },
+    {
+      "id": "gen-letter-of-the-greek-alphabet",
+      "difficulty": "medium",
+      "prompt": "Name a letter of the Greek alphabet",
+      "explanation": "The Greek alphabet has 24 letters, from alpha to omega.",
+      "tiers": {
+        "1": ["Alpha", "Beta", "Pi"],
+        "2": ["Gamma", "Delta", "Omega"],
+        "3": ["Sigma", "Theta", "Lambda"],
+        "4": ["Epsilon", "Mu", "Phi", "Kappa", "Zeta", "Tau", "Rho"],
+        "5": ["Chi", "Psi", "Omicron", "Eta", "Iota", "Nu", "Xi"],
+        "6": ["Upsilon"]
+      }
+    },
+    {
+      "id": "gen-material-traditionally-linked-to-a-wedding-anniversary",
+      "difficulty": "hard",
+      "prompt": "Name a material traditionally linked to a wedding anniversary",
+      "explanation": "Paper marks the first year, silver the 25th, gold the 50th and diamond the 60th, though traditions vary.",
+      "tiers": {
+        "1": ["Gold|Golden", "Silver"],
+        "2": ["Diamond"],
+        "3": ["Paper", "Ruby"],
+        "4": ["Pearl", "Wood"],
+        "5": ["Cotton", "Sapphire", "Emerald", "Leather", "Crystal", "Tin", "Platinum", "China", "Steel", "Linen", "Lace", "Silk", "Bronze", "Pottery", "Aluminium|Aluminum", "Iron", "Wool", "Copper", "Sugar", "Flowers", "Fruit", "Ivory", "Jade"],
+        "6": ["Coral"]
+      }
+    },
+    {
+      "id": "gen-birthstone",
+      "difficulty": "hard",
+      "prompt": "Name a birthstone",
+      "explanation": "Jewellers give each month one or more gems, from January's garnet to December's turquoise.",
+      "tiers": {
+        "1": ["Diamond", "Ruby"],
+        "2": ["Emerald", "Sapphire"],
+        "3": ["Pearl", "Amethyst"],
+        "4": ["Opal", "Topaz", "Garnet", "Aquamarine"],
+        "5": ["Turquoise", "Peridot", "Citrine", "Moonstone", "Tanzanite", "Zircon", "Bloodstone", "Spinel", "Sardonyx", "Carnelian", "Lapis lazuli"],
+        "6": ["Alexandrite"]
+      }
+    },
+    {
+      "id": "gen-fruit-with-a-single-large-stone-or-pit",
+      "difficulty": "easy",
+      "prompt": "Name a fruit with a single large stone or pit",
+      "explanation": "Stone fruits are mostly drupes; the avocado's big seed makes it an honorary member.",
+      "tiers": {
+        "1": ["Peach", "Cherry"],
+        "2": ["Mango"],
+        "3": ["Plum", "Apricot", "Avocado"],
+        "4": ["Date", "Olive", "Nectarine", "Lychee|Litchi"],
+        "5": ["Longan", "Coconut", "Damson", "Sloe", "Jujube|Ber", "Almond", "Rambutan", "Jamun|Java plum", "Amla|Indian gooseberry"],
+        "6": ["Greengage"]
+      }
+    },
+    {
+      "id": "gen-citrus-fruit",
+      "difficulty": "easy",
+      "prompt": "Name a citrus fruit",
+      "explanation": "Citrus fruits all belong to the rue family.",
+      "tiers": {
+        "1": ["Orange", "Lemon"],
+        "2": ["Lime"],
+        "3": ["Grapefruit", "Mandarin|Tangerine"],
+        "4": ["Clementine", "Kumquat"],
+        "5": ["Pomelo", "Yuzu", "Blood orange", "Satsuma", "Bergamot", "Citron", "Tangelo|Ugli fruit", "Calamansi", "Kaffir lime|Makrut lime", "Finger lime", "Sweet lime|Mosambi", "Seville orange|Bitter orange", "Meyer lemon", "Key lime"],
+        "6": ["Buddha's hand"]
+      }
+    },
+    {
+      "id": "gen-one-of-the-five-classic-human-senses",
+      "difficulty": "easy",
+      "prompt": "Name one of the five classic human senses",
+      "explanation": "Sight, hearing, touch, taste and smell; scientists count several more, such as balance.",
+      "tiers": {
+        "1": ["Sight|Vision|Seeing"],
+        "3": ["Hearing|Sound"],
+        "4": ["Touch|Feeling"],
+        "5": ["Taste"],
+        "6": ["Smell"]
+      }
+    },
+    {
+      "id": "gen-punctuation-mark",
+      "difficulty": "easy",
+      "prompt": "Name a punctuation mark",
+      "explanation": "English punctuation runs from the humble full stop to the rare interrobang.",
+      "tiers": {
+        "1": ["Full stop|Period", "Comma"],
+        "2": ["Question mark", "Exclamation mark|Exclamation point"],
+        "3": ["Apostrophe", "Colon", "Semicolon|Semi colon", "Quotation marks|Quotes|Speech marks|Inverted commas"],
+        "4": ["Hyphen", "Dash|Em dash|En dash", "Brackets|Parentheses"],
+        "5": ["Ellipsis", "Slash|Forward slash", "Braces|Curly brackets", "Guillemets", "Pilcrow"],
+        "6": ["Interrobang"]
+      }
+    },
+    {
+      "id": "gen-one-of-the-14-allergens-eu-law-requires-food-businesses-to-declare",
+      "difficulty": "hard",
+      "prompt": "Name one of the 14 allergens EU law requires food businesses to declare",
+      "explanation": "The list runs from cereals containing gluten and milk to lupin and molluscs.",
+      "tiers": {
+        "1": ["Peanuts", "Milk|Dairy|Lactose"],
+        "2": ["Eggs", "Gluten|Wheat|Cereals"],
+        "3": ["Fish", "Soy|Soya|Soybeans", "Tree nuts|Nuts"],
+        "4": ["Crustaceans|Shellfish|Prawns", "Sesame|Sesame seeds"],
+        "5": ["Mustard", "Celery", "Molluscs|Mollusks", "Sulphites|Sulfites|Sulphur dioxide"],
+        "6": ["Lupin|Lupine"]
+      }
+    },
+    {
+      "id": "gen-nobel-prize-category",
+      "difficulty": "easy",
+      "prompt": "Name a Nobel Prize category",
+      "explanation": "Alfred Nobel's will set up five prizes; an economics prize was added in 1968.",
+      "tiers": {
+        "1": ["Peace"],
+        "2": ["Physics"],
+        "3": ["Literature"],
+        "4": ["Chemistry"],
+        "5": ["Medicine|Physiology or Medicine|Physiology"],
+        "6": ["Economics|Economic Sciences"]
+      }
+    },
+    {
+      "id": "gen-ivy-league-university",
+      "difficulty": "hard",
+      "prompt": "Name an Ivy League university",
+      "explanation": "The eight are Brown, Columbia, Cornell, Dartmouth, Harvard, Pennsylvania, Princeton and Yale.",
+      "tiers": {
+        "1": ["Harvard"],
+        "2": ["Yale"],
+        "3": ["Princeton", "Columbia"],
+        "4": ["Cornell", "Brown"],
+        "5": ["Penn|University of Pennsylvania|Pennsylvania"],
+        "6": ["Dartmouth"]
+      }
+    },
+    {
+      "id": "gen-type-of-pasta",
+      "difficulty": "medium",
+      "prompt": "Name a type of pasta",
+      "explanation": "Italy has hundreds of pasta shapes, many with regional names.",
+      "tiers": {
+        "1": ["Spaghetti", "Penne"],
+        "2": ["Macaroni", "Fusilli"],
+        "3": ["Lasagne|Lasagna", "Fettuccine|Fettucine", "Ravioli"],
+        "4": ["Tagliatelle", "Linguine", "Farfalle|Bow tie|Bowtie", "Rigatoni", "Tortellini", "Gnocchi", "Cannelloni"],
+        "5": ["Orzo", "Orecchiette", "Pappardelle", "Conchiglie|Shells", "Ziti", "Capellini|Angel hair", "Vermicelli", "Rotini", "Bucatini", "Cavatappi", "Paccheri", "Trofie", "Mafaldine", "Agnolotti", "Manicotti", "Ditalini", "Gemelli", "Casarecce", "Radiatori", "Gigli", "Tortelloni", "Cappelletti", "Stelline"],
+        "6": ["Strozzapreti"]
+      }
+    },
+    {
+      "id": "gen-kind-of-cheese",
+      "difficulty": "easy",
+      "prompt": "Name a kind of cheese",
+      "explanation": "France alone makes hundreds of cheeses; the world makes well over a thousand.",
+      "tiers": {
+        "1": ["Cheddar", "Mozzarella", "Parmesan|Parmigiano|Parmigiano Reggiano"],
+        "2": ["Brie", "Feta"],
+        "3": ["Gouda", "Camembert", "Gorgonzola"],
+        "4": ["Swiss", "Ricotta", "Paneer", "Edam", "Gruyere", "Halloumi", "Mascarpone", "Cream cheese", "Cottage cheese", "Blue cheese"],
+        "5": ["Emmental|Emmentaler", "Provolone", "Roquefort", "Stilton", "Manchego", "Pecorino", "Monterey Jack", "Burrata", "Wensleydale", "Asiago", "Havarti", "Muenster|Munster", "Colby", "Raclette", "Taleggio", "Fontina", "Reblochon", "Comte", "Red Leicester", "Jarlsberg", "Queso fresco", "Cotija", "Cheshire", "Double Gloucester", "Epoisses", "Chevre|Goat cheese", "Port Salut", "Appenzeller", "Kasseri"],
+        "6": ["Limburger"]
+      }
+    },
+    {
+      "id": "gen-popular-coffee-drink",
+      "difficulty": "easy",
+      "prompt": "Name a popular coffee drink",
+      "explanation": "Most cafe drinks start with espresso and differ in how much milk or water they add.",
+      "tiers": {
+        "1": ["Espresso", "Latte|Caffe latte", "Cappuccino"],
+        "2": ["Americano"],
+        "3": ["Mocha", "Macchiato"],
+        "4": ["Flat white", "Frappe|Frappuccino", "Irish coffee", "Turkish coffee", "Cold brew", "Filter coffee"],
+        "5": ["Cortado", "Affogato", "Ristretto", "Doppio", "Cafe au lait", "Iced coffee", "Lungo", "Vienna coffee", "Breve", "Piccolo", "Long black", "Galao", "Con panna|Espresso con panna", "Cafe con leche"],
+        "6": ["Red eye"]
+      }
+    },
+    {
+      "id": "gen-part-of-a-bicycle",
+      "difficulty": "medium",
+      "prompt": "Name a part of a bicycle",
+      "explanation": "A modern bike combines a frame, wheels, a drivetrain, brakes and steering.",
+      "tiers": {
+        "1": ["Wheel", "Handlebar|Handlebars", "Pedal", "Seat|Saddle"],
+        "2": ["Chain", "Brake|Brakes"],
+        "3": ["Frame", "Tyre|Tire", "Gear|Gears"],
+        "4": ["Spoke", "Bell", "Fork"],
+        "5": ["Crank", "Derailleur", "Mudguard|Fender", "Kickstand|Stand", "Rim", "Reflector", "Seat post|Seatpost", "Hub", "Cassette", "Sprocket|Cog", "Headset", "Stem", "Chainring", "Valve", "Grips"],
+        "6": ["Bottom bracket"]
+      }
+    },
+    {
+      "id": "gen-card-game",
+      "difficulty": "medium",
+      "prompt": "Name a card game",
+      "explanation": "Card games range from quick family favourites to tournament classics.",
+      "tiers": {
+        "1": ["Poker|Texas Holdem|Holdem", "Blackjack|21|Twenty one"],
+        "2": ["Rummy|Gin rummy", "Solitaire|Patience|Klondike"],
+        "3": ["Uno", "Bridge", "Go Fish", "Snap"],
+        "4": ["Hearts", "Spades", "War", "Teen Patti"],
+        "5": ["Cribbage", "Canasta", "Baccarat", "Crazy Eights", "Whist", "Euchre", "Old Maid", "Pinochle", "Bezique", "Skat", "Piquet", "Durak", "President", "Speed", "Cheat|Bluff", "Slapjack", "Phase 10", "Spider Solitaire", "FreeCell"],
+        "6": ["Oh Hell"]
+      }
+    },
+    {
+      "id": "gen-board-game-that-uses-dice",
+      "difficulty": "medium",
+      "prompt": "Name a board game that uses dice",
+      "explanation": "From Ludo to backgammon, dice have driven board games for thousands of years.",
+      "tiers": {
+        "1": ["Monopoly", "Ludo"],
+        "2": ["Snakes and Ladders|Chutes and Ladders"],
+        "3": ["Backgammon", "Yahtzee", "Risk"],
+        "4": ["Catan|Settlers of Catan", "Trivial Pursuit"],
+        "5": ["Cluedo|Clue", "Parcheesi|Pachisi", "Trouble", "Can't Stop", "Axis and Allies", "HeroQuest", "Talisman", "Pictionary"],
+        "6": ["Shut the Box"]
+      }
+    },
+    {
+      "id": "gen-famous-work-by-leonardo-da-vinci",
+      "difficulty": "medium",
+      "prompt": "Name a famous work by Leonardo da Vinci",
+      "explanation": "Fewer than twenty paintings are firmly attributed to Leonardo, alongside thousands of notebook pages.",
+      "tiers": {
+        "1": ["Mona Lisa|La Gioconda"],
+        "2": ["The Last Supper|Last Supper"],
+        "3": ["Vitruvian Man"],
+        "4": ["Salvator Mundi", "Lady with an Ermine"],
+        "5": ["The Virgin of the Rocks|Virgin of the Rocks|Madonna of the Rocks", "Annunciation", "Saint John the Baptist", "Adoration of the Magi", "Saint Jerome in the Wilderness|Saint Jerome", "La Belle Ferronniere", "The Virgin and Child with Saint Anne|Virgin and Child with Saint Anne", "Benois Madonna", "Madonna of the Carnation", "Portrait of a Musician", "Baptism of Christ"],
+        "6": ["Ginevra de' Benci"]
+      }
+    },
+    {
+      "id": "gen-painting-by-vincent-van-gogh",
+      "difficulty": "medium",
+      "prompt": "Name a painting by Vincent van Gogh",
+      "explanation": "Van Gogh produced around 900 paintings in about a decade.",
+      "tiers": {
+        "1": ["The Starry Night|Starry Night", "Sunflowers"],
+        "3": ["Self-Portrait"],
+        "4": ["Irises", "Cafe Terrace at Night", "The Bedroom|Bedroom in Arles"],
+        "5": ["The Potato Eaters", "Wheatfield with Crows", "Almond Blossom", "Starry Night Over the Rhone", "The Yellow House", "Portrait of Dr Gachet|Dr Gachet", "The Night Cafe", "The Sower", "The Postman|Portrait of Joseph Roulin", "L'Arlesienne", "The Church at Auvers", "Tree Roots"],
+        "6": ["The Red Vineyard"]
+      }
+    },
+    {
+      "id": "gen-item-in-a-full-english-breakfast",
+      "difficulty": "easy",
+      "prompt": "Name an item in a full English breakfast",
+      "explanation": "A classic fry-up mixes eggs, bacon, sausage, beans and toast.",
+      "tiers": {
+        "1": ["Egg|Fried egg", "Bacon", "Sausage"],
+        "2": ["Baked beans|Beans", "Toast|Bread"],
+        "3": ["Mushrooms", "Tomato|Grilled tomato"],
+        "4": ["Black pudding", "Hash brown"],
+        "5": ["Fried bread", "Tea", "Coffee", "White pudding", "Kidneys", "Marmalade", "Orange juice"],
+        "6": ["Bubble and squeak"]
+      }
+    },
+    {
+      "id": "gen-unit-of-time",
+      "difficulty": "easy",
+      "prompt": "Name a unit of time",
+      "explanation": "The second is the SI base unit; calendars and history use much longer ones.",
+      "tiers": {
+        "1": ["Second", "Minute", "Hour"],
+        "2": ["Day", "Year"],
+        "3": ["Week", "Month"],
+        "4": ["Decade", "Century", "Millisecond"],
+        "5": ["Millennium", "Fortnight", "Nanosecond", "Microsecond", "Eon|Aeon", "Epoch", "Era", "Quarter", "Lustrum", "Olympiad", "Picosecond", "Planck time", "Femtosecond"],
+        "6": ["Jiffy"]
+      }
+    },
+    {
+      "id": "gen-unit-of-length-or-distance",
+      "difficulty": "medium",
+      "prompt": "Name a unit of length or distance",
+      "explanation": "Units range from the femtometre used in nuclear physics to the parsec used between stars.",
+      "tiers": {
+        "1": ["Metre|Meter", "Kilometre|Kilometer|km"],
+        "2": ["Centimetre|Centimeter|cm", "Mile", "Inch", "Foot|Feet"],
+        "3": ["Millimetre|Millimeter|mm", "Yard", "Light year|Lightyear"],
+        "4": ["Nautical mile", "Nanometre|Nanometer", "Parsec"],
+        "5": ["Furlong", "Fathom", "Astronomical unit|AU", "Angstrom", "Micrometre|Micrometer|Micron", "League", "Chain", "Hand", "Span", "Rod", "Ell", "Link", "Femtometre|Femtometer", "Cable"],
+        "6": ["Cubit"]
+      }
+    },
+    {
+      "id": "gen-tool-you-would-find-in-a-household-toolkit",
+      "difficulty": "easy",
+      "prompt": "Name a tool you would find in a household toolkit",
+      "explanation": "A basic kit covers driving, gripping, cutting and measuring.",
+      "tiers": {
+        "1": ["Hammer", "Screwdriver"],
+        "2": ["Spanner|Wrench", "Pliers"],
+        "3": ["Saw", "Drill", "Tape measure|Measuring tape"],
+        "4": ["Spirit level|Level", "Allen key|Hex key", "Utility knife|Box cutter|Stanley knife"],
+        "5": ["Chisel", "Mallet", "File", "Clamp", "Wire cutter|Wire stripper", "Crowbar", "Socket set|Ratchet", "Sandpaper", "Vice|Vise", "Plane", "Voltage tester|Tester", "Torch|Flashlight"],
+        "6": ["Awl"]
+      }
+    },
+    {
+      "id": "gen-vegetable-that-grows-underground",
+      "difficulty": "easy",
+      "prompt": "Name a vegetable that grows underground",
+      "explanation": "Roots, tubers, bulbs and rhizomes all store a plant's food below the soil.",
+      "tiers": {
+        "1": ["Potato", "Carrot", "Onion"],
+        "2": ["Radish", "Garlic"],
+        "3": ["Beetroot|Beet", "Sweet potato", "Turnip", "Ginger"],
+        "4": ["Yam", "Peanut|Groundnut", "Parsnip"],
+        "5": ["Cassava|Tapioca", "Turmeric", "Shallot", "Taro|Arbi", "Horseradish", "Lotus root", "Jicama", "Daikon", "Swede|Rutabaga", "Salsify", "Elephant foot yam|Suran", "Arrowroot"],
+        "6": ["Celeriac"]
+      }
+    },
+    {
+      "id": "gen-flower-commonly-grown-from-a-bulb-or-corm",
+      "difficulty": "hard",
+      "prompt": "Name a flower commonly grown from a bulb or corm",
+      "explanation": "Bulbs store energy so the plant can return each season.",
+      "tiers": {
+        "1": ["Tulip", "Daffodil|Narcissus"],
+        "2": ["Lily"],
+        "3": ["Hyacinth", "Snowdrop"],
+        "4": ["Crocus", "Iris", "Amaryllis"],
+        "5": ["Bluebell", "Allium", "Gladiolus", "Freesia", "Ranunculus", "Muscari|Grape hyacinth", "Scilla|Squill", "Anemone", "Tuberose", "Hippeastrum"],
+        "6": ["Fritillary"]
+      }
+    },
+    {
+      "id": "gen-traditional-japanese-dish",
+      "difficulty": "easy",
+      "prompt": "Name a traditional Japanese dish",
+      "explanation": "Japanese cuisine was added to UNESCO's intangible heritage list in 2013.",
+      "tiers": {
+        "1": ["Sushi", "Ramen"],
+        "2": ["Tempura", "Udon"],
+        "3": ["Sashimi", "Miso soup|Miso", "Teriyaki", "Mochi"],
+        "4": ["Soba", "Onigiri|Rice ball", "Tonkatsu", "Gyoza"],
+        "5": ["Takoyaki", "Yakitori", "Okonomiyaki", "Donburi", "Katsu curry", "Shabu-shabu|Shabu shabu", "Sukiyaki", "Oden", "Unagi", "Natto", "Karaage", "Nikujaga", "Kaiseki", "Edamame", "Tamagoyaki", "Dorayaki"],
+        "6": ["Chawanmushi"]
+      }
+    },
+    {
+      "id": "gen-mexican-dish",
+      "difficulty": "easy",
+      "prompt": "Name a Mexican dish",
+      "explanation": "Traditional Mexican cooking is also on UNESCO's intangible heritage list.",
+      "tiers": {
+        "1": ["Taco", "Burrito"],
+        "2": ["Quesadilla", "Nachos"],
+        "3": ["Guacamole", "Enchilada"],
+        "4": ["Fajita", "Churro", "Tamale"],
+        "5": ["Mole", "Pozole", "Tostada", "Empanada", "Elote", "Sopes", "Gordita", "Huevos rancheros", "Birria", "Carnitas", "Barbacoa", "Flautas", "Chimichanga", "Ceviche", "Menudo", "Aguachile"],
+        "6": ["Chilaquiles"]
+      }
+    },
+    {
+      "id": "gen-international-organisation-usually-known-by-its-initials",
+      "difficulty": "easy",
+      "prompt": "Name an international organisation usually known by its initials",
+      "explanation": "Many bodies are better known by acronym than by their full names.",
+      "tiers": {
+        "1": ["UN|United Nations", "WHO|World Health Organization"],
+        "2": ["NATO", "EU|European Union"],
+        "3": ["UNESCO", "UNICEF", "IMF|International Monetary Fund"],
+        "4": ["WTO", "FIFA", "OPEC", "ASEAN"],
+        "5": ["IOC", "G20", "ILO", "SAARC", "OECD", "FAO", "IMO", "ICAO", "ICJ", "ICC", "WWF", "BRICS", "ITU", "WIPO", "UNHCR", "WFP", "IFRC", "Interpol", "APEC"],
+        "6": ["IAEA"]
+      }
+    },
+    {
+      "id": "gen-major-world-religion-or-faith-tradition",
+      "difficulty": "medium",
+      "prompt": "Name a major world religion or faith tradition",
+      "explanation": "Christianity and Islam are the two largest faiths by number of followers.",
+      "tiers": {
+        "1": ["Christianity", "Islam"],
+        "2": ["Hinduism", "Buddhism"],
+        "3": ["Judaism", "Sikhism"],
+        "4": ["Jainism"],
+        "5": ["Taoism|Daoism", "Shinto", "Confucianism", "Bahai|Bahai Faith", "Rastafari", "Cao Dai", "Tenrikyo"],
+        "6": ["Zoroastrianism|Parsi"]
+      }
+    },
+    {
+      "id": "gen-type-of-knot",
+      "difficulty": "hard",
+      "prompt": "Name a type of knot",
+      "explanation": "Sailors, climbers and tailors have named thousands of knots.",
+      "tiers": {
+        "1": ["Reef knot|Square knot", "Bowline"],
+        "2": ["Slip knot|Slipknot", "Granny knot"],
+        "3": ["Clove hitch", "Figure eight|Figure of eight"],
+        "4": ["Half hitch", "Overhand knot", "Windsor|Windsor knot"],
+        "5": ["Sheet bend", "Sheepshank", "Fisherman's knot", "Trucker's hitch", "Taut-line hitch", "Constrictor knot", "Four-in-hand", "Carrick bend", "Prusik", "Larks head|Cow hitch", "Rolling hitch", "Half Windsor", "Anchor bend", "Zeppelin bend"],
+        "6": ["Monkey's fist"]
+      }
+    },
+    {
+      "id": "gen-item-of-clothing-beginning-with-the-letter-s",
+      "difficulty": "easy",
+      "prompt": "Name an item of clothing beginning with the letter S",
+      "explanation": "English has no shortage of clothes starting with S.",
+      "tiers": {
+        "1": ["Shirt", "Socks", "Shoes|Shoe"],
+        "2": ["Shorts", "Skirt", "Scarf"],
+        "3": ["Sweater", "Suit", "Saree|Sari"],
+        "4": ["Sweatshirt", "Swimsuit", "Sandals", "Slippers"],
+        "5": ["Shawl", "Stockings", "Sarong", "Sneakers", "Sweatpants", "Singlet", "Stole", "Snood", "Spats", "Smock", "Sherwani", "Slip", "Shrug", "Sombrero", "Sash", "Salwar", "Skort", "Surplice", "Suspenders"],
+        "6": ["Sporran"]
+      }
+    },
+    {
+      "id": "gen-part-of-the-face",
+      "difficulty": "easy",
+      "prompt": "Name a part of the face",
+      "explanation": "The face is built from features, bones and the soft tissue between them.",
+      "tiers": {
+        "1": ["Nose", "Eyes", "Mouth"],
+        "2": ["Lips", "Ears"],
+        "3": ["Cheeks", "Chin", "Forehead"],
+        "4": ["Eyebrows", "Eyelashes", "Jaw"],
+        "5": ["Nostrils", "Temple", "Eyelids", "Dimple", "Glabella", "Brow ridge", "Cheekbone", "Jawline", "Septum", "Columella"],
+        "6": ["Philtrum"]
+      }
+    },
+    {
+      "id": "gen-gas-or-liquid-fuel-used-for-vehicles-or-cooking",
+      "difficulty": "medium",
+      "prompt": "Name a gas or liquid fuel used for vehicles or cooking",
+      "explanation": "Most are hydrocarbons, though hydrogen and alcohols are alternatives.",
+      "tiers": {
+        "1": ["Petrol|Gasoline", "Diesel"],
+        "2": ["LPG|Propane", "CNG|Natural gas"],
+        "3": ["Kerosene|Paraffin", "Ethanol"],
+        "4": ["Hydrogen", "Butane", "Biodiesel"],
+        "5": ["Methanol", "LNG", "Jet fuel|Aviation fuel", "Biogas", "Methane", "Fuel oil", "Acetylene", "Dimethyl ether"],
+        "6": ["Naphtha"]
+      }
+    }
+  ]
+}

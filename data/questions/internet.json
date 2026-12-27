@@ -1,0 +1,671 @@
+{
+  "category": "internet",
+  "questions": [
+    {
+      "id": "net-social-media-platform",
+      "difficulty": "easy",
+      "prompt": "Name a social media platform",
+      "explanation": "Billions of people use social networks every day.",
+      "tiers": {
+        "1": ["Instagram|Insta", "Facebook|FB", "TikTok"],
+        "2": ["X|Twitter", "YouTube", "Snapchat"],
+        "3": ["Reddit", "LinkedIn", "Pinterest", "WhatsApp"],
+        "4": ["Threads", "Telegram", "Discord", "Tumblr"],
+        "5": ["Mastodon", "Bluesky", "Twitch", "WeChat", "Vine", "MySpace", "BeReal", "Orkut", "Weibo", "Clubhouse", "Signal", "Quora", "VK", "LINE", "Kik", "Bebo", "Google Plus|Google+", "ShareChat", "Moj", "Koo", "Lemon8", "Flickr", "Vimeo", "Nextdoor", "Goodreads", "Letterboxd", "DeviantArt", "Hi5", "Xiaohongshu|RedNote", "Douyin"],
+        "6": ["Friendster"]
+      }
+    },
+    {
+      "id": "net-messaging-app",
+      "difficulty": "easy",
+      "prompt": "Name a messaging app",
+      "explanation": "Instant messaging replaced much of the humble text message.",
+      "tiers": {
+        "1": ["WhatsApp", "Telegram"],
+        "2": ["Messenger|Facebook Messenger", "Snapchat", "iMessage"],
+        "3": ["Signal", "Discord", "WeChat"],
+        "4": ["Viber", "Skype", "LINE", "Slack", "Teams|Microsoft Teams"],
+        "5": ["Kik", "KakaoTalk", "Google Messages", "MSN Messenger|MSN|Windows Live Messenger", "Yahoo Messenger", "BBM|BlackBerry Messenger", "Hike", "Zalo", "Threema", "Wire", "Element", "Session", "AIM|AOL Instant Messenger", "Arattai", "Botim", "imo"],
+        "6": ["ICQ"]
+      }
+    },
+    {
+      "id": "net-search-engine",
+      "difficulty": "easy",
+      "prompt": "Name a search engine",
+      "explanation": "Google handles most searches worldwide, but it has plenty of rivals.",
+      "tiers": {
+        "1": ["Google", "Bing"],
+        "2": ["Yahoo", "DuckDuckGo"],
+        "3": ["Ask|Ask Jeeves", "Baidu", "Yandex"],
+        "4": ["Ecosia", "Brave Search|Brave", "AltaVista", "AOL"],
+        "5": ["Startpage", "Qwant", "Naver", "Perplexity", "Seznam", "Sogou", "Kagi", "Mojeek", "Excite", "Lycos", "WebCrawler", "Infoseek", "SearXNG", "Swisscows", "MetaGer"],
+        "6": ["Dogpile"]
+      }
+    },
+    {
+      "id": "net-famous-internet-meme",
+      "difficulty": "medium",
+      "prompt": "Name a famous internet meme",
+      "explanation": "Memes spread and mutate as people copy them.",
+      "tiers": {
+        "1": ["Distracted Boyfriend", "Doge", "Rickroll|Rickrolling|Never Gonna Give You Up"],
+        "2": ["Grumpy Cat", "Woman Yelling at a Cat", "This Is Fine", "Drake|Hotline Bling|Drakeposting"],
+        "3": ["Success Kid", "Pepe the Frog|Pepe", "Trollface|Troll Face", "Surprised Pikachu", "Mocking SpongeBob"],
+        "4": ["Nyan Cat", "Harlem Shake", "Salt Bae", "Hide the Pain Harold", "Disaster Girl", "Expanding Brain|Galaxy Brain", "Change My Mind", "One Does Not Simply"],
+        "5": ["Bad Luck Brian", "Overly Attached Girlfriend", "Two Buttons", "Is This a Pigeon", "Ancient Aliens", "Philosoraptor", "Roll Safe", "Stonks", "Crying Jordan", "Evil Kermit", "Kermit Sipping Tea|But That's None of My Business", "Arthur's Fist|Arthur Fist", "Gru's Plan", "Skibidi Toilet", "Chill Guy", "Keyboard Cat", "Ermahgerd", "Confused Nick Young|Nick Young", "Panik Kalm", "Buff Doge vs Cheems|Cheems", "Bernie's Mittens|Bernie Sanders Mittens", "Dramatic Chipmunk", "Charlie Bit My Finger", "Double Rainbow", "Numa Numa", "Leeroy Jenkins", "Chocolate Rain", "Moo Deng", "Italian Brainrot|Tralalero Tralala", "Scumbag Steve", "Good Guy Greg", "Socially Awkward Penguin", "Me Gusta", "Forever Alone", "Y U No", "Wojak|Feels Guy", "Gigachad", "Sigma", "Among Us", "Coffin Dance", "Dancing Baby", "Spiderman Pointing|Spider-Man Pointing", "Monkey Puppet|Side Eye Monkey"],
+        "6": ["Dat Boi"]
+      }
+    },
+    {
+      "id": "net-common-internet-abbreviation",
+      "difficulty": "easy",
+      "prompt": "Name a common internet abbreviation",
+      "explanation": "Shorthand like this grew out of chat rooms and text messages.",
+      "tiers": {
+        "1": ["LOL", "OMG", "BRB"],
+        "2": ["IDK", "BTW", "LMAO"],
+        "3": ["TBH", "SMH", "IMO", "ROFL", "FYI", "DM", "GG"],
+        "4": ["IMHO", "FOMO", "YOLO", "TTYL", "IRL", "NSFW", "AFK", "ASAP", "JK"],
+        "5": ["TLDR|TL", "DR", "ICYMI", "NGL", "IYKYK", "FR", "BFF", "GOAT", "AMA", "ELI5", "TIL", "ILY", "OOTD", "POV", "HMU", "WYD", "RN", "IKR", "ATM", "YW", "NP", "PLZ|PLS", "THX|TY", "ISTG", "MFW", "TFW", "MRW", "AITA", "OP", "FTW", "IDC", "NVM", "BF", "GF", "WFH", "TBF", "FWIW", "HBD", "SRSLY", "ILU", "G2G|GTG"],
+        "6": ["TIFU"]
+      }
+    },
+    {
+      "id": "net-slang-word-popular-with-gen-z-or-gen-alpha",
+      "difficulty": "medium",
+      "prompt": "Name a slang word popular with Gen Z or Gen Alpha",
+      "explanation": "Online slang moves fast, and much of it borrows from older dialects.",
+      "tiers": {
+        "1": ["Rizz", "Slay", "Sus"],
+        "2": ["No cap|Cap", "Skibidi", "Bet", "Delulu"],
+        "3": ["Sigma", "Bussin", "Vibe", "Mid", "Gyat"],
+        "4": ["Cringe", "Ghosting", "Stan", "Simp", "Based", "Lit", "Yeet", "Drip", "Flex", "Salty"],
+        "5": ["Periodt|Period", "Snack", "Ick", "Cooked", "Aura", "Brainrot|Brain rot", "Ohio", "Fanum tax", "Mewing", "NPC", "Rent free", "Tea", "Lowkey", "Highkey", "Fire", "Goat", "Main character", "Situationship", "Clapback", "Finsta", "Unalive", "Side eye", "It's giving", "Ate", "Tweaking", "Six seven|67", "Looksmaxxing", "Gatekeep", "Girlboss", "Era", "Bestie", "Sheesh", "Extra", "Shook", "Pressed", "Basic", "Clout"],
+        "6": ["Glazing"]
+      }
+    },
+    {
+      "id": "net-video-game-that-is-popular-on-livestreams",
+      "difficulty": "easy",
+      "prompt": "Name a video game that is popular on livestreams",
+      "explanation": "Game streaming turned playing into a spectator sport.",
+      "tiers": {
+        "1": ["Fortnite", "Minecraft", "League of Legends|LoL"],
+        "2": ["Valorant", "GTA V|Grand Theft Auto|GTA", "Call of Duty|Warzone"],
+        "3": ["Counter-Strike|CSGO|CS2", "Roblox", "Apex Legends|Apex", "Among Us"],
+        "4": ["Dota 2|Dota", "PUBG|BGMI", "Overwatch", "Fall Guys", "Rocket League", "Elden Ring"],
+        "5": ["World of Warcraft|WoW", "Genshin Impact|Genshin", "Marvel Rivals", "Free Fire", "Hearthstone", "Chess", "EA FC|FIFA", "Dead by Daylight", "Phasmophobia", "Lethal Company", "Mobile Legends", "Clash Royale", "Rust", "Escape from Tarkov|Tarkov", "Stardew Valley", "Hades", "Teamfight Tactics|TFT", "Geoguessr", "Pokemon", "Smash Bros|Super Smash Bros", "Street Fighter", "Tekken", "Path of Exile", "Diablo", "Peak", "REPO"],
+        "6": ["Balatro"]
+      }
+    },
+    {
+      "id": "net-well-known-youtuber-or-youtube-group",
+      "difficulty": "medium",
+      "prompt": "Name a well-known YouTuber or YouTube group",
+      "explanation": "The platform launched in 2005.",
+      "tiers": {
+        "1": ["MrBeast|Mr Beast", "PewDiePie"],
+        "2": ["KSI", "CarryMinati", "Markiplier"],
+        "3": ["Dude Perfect", "Mark Rober", "Logan Paul", "Jake Paul", "Jacksepticeye", "Dream", "MKBHD|Marques Brownlee"],
+        "4": ["IShowSpeed|Speed", "Sidemen", "Ninja", "BB Ki Vines|Bhuvan Bam", "Emma Chamberlain", "Technoblade", "Vsauce", "Smosh"],
+        "5": ["Veritasium", "Kurzgesagt", "Casey Neistat", "Tom Scott", "Ashish Chanchlani", "NigaHiga|Ryan Higa", "Lilly Singh", "Jenna Marbles", "Zoella", "Good Mythical Morning|Rhett and Link", "Ludwig", "Unbox Therapy", "Shane Dawson", "Kai Cenat", "Michael Reeves", "Danny Gonzalez", "Drew Gooden", "Simone Giertz", "Mumbo Jumbo", "Grian", "Sam and Colby", "Airrack", "Ryan Trahan", "Technical Guruji", "Triggered Insaan", "Flying Beast", "Total Gaming", "Stokes Twins", "Like Nastya|Nastya", "Ms Rachel", "Binging with Babish|Babish", "CGP Grey", "SmarterEveryDay"],
+        "6": ["3Blue1Brown"]
+      }
+    },
+    {
+      "id": "net-viral-internet-challenge-or-dance-trend",
+      "difficulty": "medium",
+      "prompt": "Name a viral internet challenge or dance trend",
+      "explanation": "Some trends raised millions for charity; others were pure silliness.",
+      "tiers": {
+        "1": ["Ice Bucket Challenge|Ice Bucket"],
+        "2": ["Mannequin Challenge|Mannequin", "Harlem Shake"],
+        "3": ["Bottle Cap Challenge|Bottle Cap", "Planking", "In My Feelings|Kiki Challenge|Kiki"],
+        "4": ["Dalgona Coffee|Dalgona", "Renegade", "Savage Dance|Savage"],
+        "5": ["10 Year Challenge|Ten Year Challenge", "Running Man Challenge|Running Man", "Dele Alli Challenge|Dele Alli", "Toosie Slide", "Sea Shanty", "Flip the Switch", "Wipe It Down", "Bussit Challenge|Bussit", "Koala Challenge", "Tree Pose", "Don't Rush Challenge", "Say So Dance|Say So", "Milk Crate Challenge"],
+        "6": ["Trashtag|Trash Tag"]
+      }
+    },
+    {
+      "id": "net-type-of-minecraft-mob",
+      "difficulty": "easy",
+      "prompt": "Name a type of Minecraft mob",
+      "explanation": "Minecraft's creatures range from friendly farm animals to hostile monsters.",
+      "tiers": {
+        "1": ["Creeper", "Zombie", "Skeleton"],
+        "2": ["Enderman", "Pig", "Cow", "Spider", "Villager"],
+        "3": ["Sheep", "Chicken", "Wolf", "Ghast", "Ender Dragon", "Warden", "Iron Golem"],
+        "4": ["Blaze", "Slime", "Witch", "Wither", "Piglin", "Axolotl", "Bee"],
+        "5": ["Snow Golem", "Fox", "Panda", "Parrot", "Cat", "Dolphin", "Phantom", "Drowned", "Pillager", "Shulker", "Goat", "Frog", "Allay", "Camel", "Sniffer", "Turtle", "Horse", "Ocelot", "Squid", "Glow Squid", "Llama", "Donkey", "Mule", "Rabbit", "Husk", "Stray", "Vindicator", "Evoker", "Ravager", "Vex", "Guardian", "Elder Guardian", "Silverfish", "Magma Cube", "Hoglin", "Zoglin", "Armadillo", "Breeze", "Bogged", "Creaking", "Happy Ghast", "Salmon", "Cod", "Pufferfish", "Tropical Fish", "Polar Bear", "Bat", "Mooshroom", "Trader Llama", "Wandering Trader", "Endermite", "Cave Spider", "Zombie Villager", "Wither Skeleton", "Zombified Piglin", "Piglin Brute", "Copper Golem", "Zombie Horse", "Skeleton Horse", "Tadpole"],
+        "6": ["Strider"]
+      }
+    },
+    {
+      "id": "net-google-product-or-service",
+      "difficulty": "easy",
+      "prompt": "Name a Google product or service",
+      "explanation": "Google has launched, and retired, a great many products.",
+      "tiers": {
+        "1": ["Gmail", "Google Maps|Maps", "Google Search|Search"],
+        "2": ["Google Drive|Drive", "Chrome", "YouTube", "Android"],
+        "3": ["Google Docs|Docs", "Google Photos|Photos", "Google Translate|Translate", "Google Meet|Meet"],
+        "4": ["Google Sheets|Sheets", "Google Calendar|Calendar", "Google Slides|Slides", "Pixel", "Google Pay|GPay", "Google Earth|Earth", "Play Store|Google Play", "Gemini"],
+        "5": ["Google Keep|Keep", "Google Classroom|Classroom", "Google Forms|Forms", "Google Nest|Nest", "Google Scholar|Scholar", "Chromebook", "Google Cloud", "Google Wallet|Wallet", "Google News", "Google Books", "Google Sites", "Google Analytics", "AdSense", "Google Ads|AdWords", "Fitbit", "Chromecast", "Google Lens|Lens", "Google Flights", "Google Trends", "Google Voice", "Google Fi", "NotebookLM", "Google One", "Google Home", "Firebase", "Google Assistant", "Google Arts and Culture"],
+        "6": ["Waze"]
+      }
+    },
+    {
+      "id": "net-famous-internet-cat",
+      "difficulty": "medium",
+      "prompt": "Name a famous internet cat",
+      "explanation": "Cats were among the web's first stars.",
+      "tiers": {
+        "1": ["Grumpy Cat|Tardar Sauce"],
+        "2": ["Nyan Cat", "Keyboard Cat"],
+        "3": ["Smudge", "Pusheen"],
+        "5": ["Maru", "Lil Bub", "Longcat", "Simon's Cat", "Henri|Henri Le Chat Noir", "Venus", "Choupette", "Cole and Marmalade", "OMG Cat", "Nala Cat|Nala", "Limecat", "Ceiling Cat", "Business Cat", "Hover Cat", "Sad Cat|Crying Cat"],
+        "6": ["Colonel Meow"]
+      }
+    },
+    {
+      "id": "net-internet-domain-ending",
+      "difficulty": "easy",
+      "prompt": "Name an internet domain ending",
+      "explanation": "The part after the last dot says something about a website, or at least used to.",
+      "tiers": {
+        "1": ["com", "org"],
+        "2": ["net", "in", "uk"],
+        "3": ["edu", "gov"],
+        "4": ["io", "co", "ai"],
+        "5": ["info", "app", "dev", "tv", "me", "us", "ca", "au", "de", "fr", "jp", "xyz", "biz", "cn", "ru", "br", "mil", "int", "name", "pro", "aero", "coop", "shop", "blog", "online", "site", "tech", "cc", "ly", "gg", "fm", "nl", "it", "es", "ch", "se", "no", "za", "nz", "kr", "sg", "lk", "pk", "bd", "np", "ae", "eu", "asia", "mobi", "jobs", "travel", "store", "art", "club", "design", "game", "lol", "wtf"],
+        "6": ["museum"]
+      }
+    },
+    {
+      "id": "net-music-streaming-service",
+      "difficulty": "easy",
+      "prompt": "Name a music streaming service",
+      "explanation": "Streaming now dominates how people listen to music.",
+      "tiers": {
+        "1": ["Spotify", "Apple Music"],
+        "2": ["YouTube Music", "Amazon Music", "SoundCloud"],
+        "3": ["JioSaavn|Saavn", "Gaana", "Deezer", "Tidal", "Pandora"],
+        "5": ["Wynk", "Audiomack", "Bandcamp", "Napster", "iHeartRadio", "Qobuz", "Anghami", "Boomplay", "Resso", "Last.fm", "KKBox", "Melon", "QQ Music", "Hungama"],
+        "6": ["Grooveshark"]
+      }
+    },
+    {
+      "id": "net-video-streaming-service",
+      "difficulty": "easy",
+      "prompt": "Name a video streaming service",
+      "explanation": "Streaming changed how television is made and watched.",
+      "tiers": {
+        "1": ["Netflix", "Amazon Prime Video|Prime Video|Prime"],
+        "2": ["Disney+|Disney Plus|Disney", "JioHotstar|Hotstar|Disney Hotstar"],
+        "3": ["Hulu", "HBO Max|Max|HBO", "YouTube"],
+        "4": ["Apple TV+|Apple TV", "Paramount+|Paramount Plus", "Crunchyroll", "SonyLIV|Sony Liv", "Zee5"],
+        "5": ["Peacock", "Mubi", "Discovery+|Discovery Plus", "Tubi", "Pluto TV", "Aha", "MX Player", "Stan", "BritBox", "iQiyi", "Viu", "Hoichoi", "Sun NXT", "Criterion Channel", "Shudder", "Rakuten TV", "BBC iPlayer|iPlayer", "Sling", "Plex", "Kanopy", "Curiosity Stream", "Viki", "Lionsgate Play", "ALTBalaji"],
+        "6": ["Crave"]
+      }
+    },
+    {
+      "id": "net-online-shopping-site-or-app",
+      "difficulty": "easy",
+      "prompt": "Name an online shopping site or app",
+      "explanation": "E-commerce has made almost everything a tap away.",
+      "tiers": {
+        "1": ["Amazon", "Flipkart"],
+        "2": ["eBay", "Meesho", "Myntra", "Temu"],
+        "3": ["AliExpress", "Shein", "Etsy", "Walmart"],
+        "4": ["Shopee", "Ajio", "Nykaa", "Alibaba", "Snapdeal", "Lazada"],
+        "5": ["Mercado Libre", "Rakuten", "JD.com|JD", "Taobao", "Wish", "Zalando", "ASOS", "Target", "Best Buy", "OLX", "Facebook Marketplace|Marketplace", "Craigslist", "Gumtree", "Depop", "Vinted", "Poshmark", "StockX", "BigBasket", "Tata Cliq", "Jumia", "Noon", "Daraz", "Allegro", "Coupang", "Pinduoduo", "Tokopedia", "Argos", "Wayfair", "Blinkit", "Zepto"],
+        "6": ["Newegg"]
+      }
+    },
+    {
+      "id": "net-product-or-app-owned-by-meta",
+      "difficulty": "medium",
+      "prompt": "Name a product or app owned by Meta",
+      "explanation": "Meta, formerly Facebook, owns several of the world's most used apps.",
+      "tiers": {
+        "1": ["Facebook", "Instagram", "WhatsApp"],
+        "3": ["Messenger", "Threads"],
+        "4": ["Meta Quest|Quest|Oculus"],
+        "5": ["Meta AI", "Ray-Ban Meta|Meta glasses|Ray-Ban", "Horizon Worlds|Horizon", "Marketplace", "Facebook Groups", "Facebook Dating", "Reels", "Llama"],
+        "6": ["Portal"]
+      }
+    },
+    {
+      "id": "net-microsoft-product-or-service",
+      "difficulty": "easy",
+      "prompt": "Name a Microsoft product or service",
+      "explanation": "Microsoft's reach runs from office software to game consoles.",
+      "tiers": {
+        "1": ["Windows", "Word", "Excel"],
+        "2": ["PowerPoint", "Xbox", "Outlook"],
+        "3": ["Teams", "Edge", "Bing", "Surface"],
+        "4": ["OneDrive", "OneNote", "Azure", "Access", "Copilot", "Office|Microsoft 365"],
+        "5": ["Visual Studio", "VS Code", "GitHub", "LinkedIn", "Paint", "Notepad", "SharePoint", "Skype", "Publisher", "Minecraft", "Power BI", "Dynamics", "Defender", "Hotmail", "Windows Phone", "Kinect", "Cortana", "Clippy", "Internet Explorer", "SQL Server", "Solitaire", "Minesweeper", "Activision", "Nuance"],
+        "6": ["Zune"]
+      }
+    },
+    {
+      "id": "net-live-streaming-platform",
+      "difficulty": "medium",
+      "prompt": "Name a live-streaming platform",
+      "explanation": "Live streaming lets anyone broadcast in real time.",
+      "tiers": {
+        "1": ["Twitch", "YouTube"],
+        "2": ["Kick", "TikTok Live|TikTok"],
+        "3": ["Instagram Live|Instagram", "Facebook Gaming|Facebook Live|Facebook"],
+        "5": ["Rooter", "Loco", "DLive", "Trovo", "Bigo Live|Bigo", "Nimo TV", "AfreecaTV|SOOP", "Mixer", "Periscope", "Meerkat", "Ustream", "Caffeine", "Booyah", "Steam", "CHZZK", "Niconico", "Huya", "Douyu"],
+        "6": ["Justin.tv"]
+      }
+    },
+    {
+      "id": "net-video-calling-app",
+      "difficulty": "easy",
+      "prompt": "Name a video calling app",
+      "explanation": "Video calls went from science fiction to everyday life.",
+      "tiers": {
+        "1": ["Zoom", "WhatsApp"],
+        "2": ["Google Meet|Meet", "Microsoft Teams|Teams", "FaceTime"],
+        "3": ["Skype"],
+        "4": ["Discord", "Webex", "Signal", "Telegram"],
+        "5": ["Google Duo|Duo", "Messenger", "Snapchat", "Slack", "GoToMeeting", "BlueJeans", "Whereby", "Viber", "imo", "Botim", "Tango", "Houseparty", "JioMeet", "Chime", "Zoho Meeting", "Gather"],
+        "6": ["Jitsi"]
+      }
+    },
+    {
+      "id": "net-daily-browser-puzzle-game",
+      "difficulty": "medium",
+      "prompt": "Name a daily browser puzzle game",
+      "explanation": "Wordle's success in 2022 started a wave of once-a-day games.",
+      "tiers": {
+        "1": ["Wordle"],
+        "2": ["Connections", "Sudoku"],
+        "3": ["Spelling Bee", "Heardle", "Worldle"],
+        "4": ["Globle", "Quordle", "Strands", "Nerdle", "Framed"],
+        "5": ["Semantle", "Waffle", "Contexto", "Immaculate Grid", "Travle", "Tradle", "Octordle", "Dordle", "The Mini|Mini Crossword", "Poeltl", "Pinpoint", "Queens", "Tango", "Absurdle", "Flagle", "Actorle", "Moviedle", "Mathle|Mathler", "Crosswordle", "Squaredle", "Murdle", "Letter Boxed", "Timeguessr", "Gamedle", "Pips", "Bandle"],
+        "6": ["Redactle"]
+      }
+    },
+    {
+      "id": "net-website-or-app-that-was-big-in-the-2000s",
+      "difficulty": "medium",
+      "prompt": "Name a website or app that was big in the 2000s",
+      "explanation": "The early social web had its own favourite haunts.",
+      "tiers": {
+        "1": ["MySpace", "Orkut"],
+        "2": ["Yahoo Messenger|Yahoo", "MSN Messenger|MSN"],
+        "3": ["Club Penguin", "Friendster", "LimeWire", "Napster"],
+        "4": ["Neopets", "Miniclip", "Habbo Hotel|Habbo", "Newgrounds", "Bebo", "GeoCities"],
+        "5": ["eBaum's World", "AltaVista", "Digg", "StumbleUpon", "RuneScape", "Yahoo Answers", "Hi5", "LiveJournal", "Ask Jeeves", "Addicting Games", "Stickpage", "YTMND", "Gaia Online", "Tagged", "Xanga", "Delicious", "Flickr", "Photobucket", "Kazaa", "Winamp", "iGoogle", "Bolt", "Albino Blacksheep", "Webkinz", "Stardoll", "Piczo"],
+        "6": ["Homestar Runner"]
+      }
+    },
+    {
+      "id": "net-linux-distribution",
+      "difficulty": "hard",
+      "prompt": "Name a Linux distribution",
+      "explanation": "Linux comes in hundreds of flavours built around the same kernel.",
+      "tiers": {
+        "1": ["Ubuntu"],
+        "2": ["Debian", "Fedora"],
+        "3": ["Linux Mint|Mint", "Arch Linux|Arch", "Kali Linux|Kali"],
+        "4": ["CentOS", "Red Hat|RHEL", "openSUSE|SUSE", "Manjaro"],
+        "5": ["Gentoo", "Pop OS|Pop!_OS", "Zorin", "Alpine", "Raspberry Pi OS|Raspbian", "SteamOS", "Slackware", "elementary OS|elementary", "Rocky Linux|Rocky", "AlmaLinux|Alma", "MX Linux|MX", "Void", "Tails", "Puppy Linux|Puppy", "Deepin", "EndeavourOS", "Solus", "Parrot OS|Parrot", "Qubes", "Lubuntu", "Kubuntu", "Xubuntu", "Garuda", "Knoppix", "Mandriva", "Mageia", "Peppermint", "Bazzite"],
+        "6": ["NixOS"]
+      }
+    },
+    {
+      "id": "net-html-tag",
+      "difficulty": "hard",
+      "prompt": "Name an HTML tag",
+      "explanation": "HTML tags describe the structure of a web page.",
+      "tiers": {
+        "1": ["div", "p", "a"],
+        "2": ["img", "h1", "br", "body", "html"],
+        "3": ["span", "head", "ul", "li", "table"],
+        "4": ["form", "input", "button", "nav", "header", "footer", "title"],
+        "5": ["section", "article", "strong", "em", "script", "style", "link", "meta", "iframe", "video", "audio", "h2", "h3", "ol", "tr", "td", "canvas", "svg", "label", "select", "option", "textarea", "hr", "th", "pre", "code", "blockquote", "aside", "main", "figure", "figcaption", "details", "summary", "dialog", "template", "picture", "source", "thead", "tbody", "small", "sub", "sup", "mark", "progress", "meter", "fieldset", "legend", "caption", "abbr", "address", "cite", "dl", "dt", "dd", "noscript", "object", "embed", "map", "area", "time", "var", "samp", "u", "i", "b", "s", "q", "h4", "h5", "h6"],
+        "6": ["kbd"]
+      }
+    },
+    {
+      "id": "net-http-status-code",
+      "difficulty": "hard",
+      "prompt": "Name an HTTP status code",
+      "explanation": "Every web request gets a numbered answer.",
+      "tiers": {
+        "1": ["404", "200"],
+        "2": ["500", "403"],
+        "3": ["401", "503", "301"],
+        "4": ["400", "502", "302", "418"],
+        "5": ["201", "204", "304", "429", "504", "405", "402", "407", "100", "101", "307", "308", "206", "501", "505", "511", "408", "409", "410", "413", "415", "422", "202", "303", "406", "411", "412", "414", "416", "417", "425", "426", "428", "431", "102", "103", "203", "205", "300", "507", "508", "207", "208", "226", "305", "421", "423", "424", "506", "510"],
+        "6": ["451"]
+      }
+    },
+    {
+      "id": "net-popular-mobile-game",
+      "difficulty": "easy",
+      "prompt": "Name a popular mobile game",
+      "explanation": "Smartphones turned billions of people into gamers.",
+      "tiers": {
+        "1": ["Candy Crush|Candy Crush Saga", "Subway Surfers", "Angry Birds"],
+        "2": ["Temple Run", "Clash of Clans", "PUBG Mobile|PUBG|BGMI"],
+        "3": ["Free Fire", "Pokemon Go", "Ludo King|Ludo", "Among Us"],
+        "4": ["Flappy Bird", "8 Ball Pool", "Clash Royale", "Roblox", "Minecraft"],
+        "5": ["Brawl Stars", "Coin Master", "Genshin Impact", "Call of Duty Mobile", "Fruit Ninja", "Plants vs Zombies", "Cut the Rope", "Monopoly Go", "2048", "Hay Day", "Wordscapes", "Geometry Dash", "Snake", "Tetris", "Royal Match", "Honor of Kings", "Mobile Legends", "Teen Patti", "Asphalt", "Crossy Road", "Stumble Guys", "Block Blast", "Hill Climb Racing", "Talking Tom", "Jetpack Joyride", "Archero", "Last War", "Whiteout Survival", "Township", "Homescapes", "Gardenscapes"],
+        "6": ["Doodle Jump"]
+      }
+    },
+    {
+      "id": "net-piece-of-online-gaming-slang",
+      "difficulty": "easy",
+      "prompt": "Name a piece of online gaming slang",
+      "explanation": "Gamers have a whole language of their own.",
+      "tiers": {
+        "1": ["GG", "Noob", "Lag"],
+        "2": ["AFK", "OP|Overpowered", "Nerf"],
+        "3": ["Buff", "Camping|Camper", "Respawn", "Clutch"],
+        "4": ["Spawn", "Loot", "XP", "Rage quit", "Grind", "Smurf", "NPC", "Ping", "Meta"],
+        "5": ["GLHF", "Aimbot", "DPS", "Tank", "Healer", "Griefing", "Tryhard", "DLC", "PvP", "Headshot", "Cooldown", "Combo", "PvE", "Kill streak|Killstreak", "Frag", "Sweaty", "Carry", "Feed|Feeding", "Gank", "Aggro", "Speedrun", "Mob", "Boss", "Hitbox", "Wallhack", "Stream snipe|Stream sniping", "Pwned", "Clan", "Glitch"],
+        "6": ["Kiting"]
+      }
+    },
+    {
+      "id": "net-type-of-online-scam-or-cyber-attack",
+      "difficulty": "medium",
+      "prompt": "Name a type of online scam or cyber attack",
+      "explanation": "Knowing the names helps you spot them.",
+      "tiers": {
+        "1": ["Phishing", "Hacking"],
+        "2": ["Ransomware", "Malware", "Trojan", "Spam"],
+        "3": ["DDoS", "Spoofing", "Catfishing", "Keylogger", "Virus"],
+        "4": ["Spyware", "Worm", "Identity theft", "Romance scam", "Brute force"],
+        "5": ["Vishing", "Smishing", "Adware", "Man in the middle", "SQL injection", "Social engineering", "SIM swapping", "Zero day", "Botnet", "Cryptojacking", "Credential stuffing", "Pharming", "Whaling", "Spear phishing", "Clickjacking", "XSS|Cross site scripting", "Pig butchering", "Skimming", "Rootkit", "Backdoor", "Deepfake", "Pump and dump", "Rug pull"],
+        "6": ["Quishing"]
+      }
+    },
+    {
+      "id": "net-password-manager",
+      "difficulty": "hard",
+      "prompt": "Name a password manager",
+      "explanation": "Password managers remember strong, unique passwords so you do not have to.",
+      "tiers": {
+        "1": ["LastPass", "Google Password Manager|Google"],
+        "2": ["1Password", "Bitwarden"],
+        "3": ["Dashlane", "NordPass", "iCloud Keychain|Apple Passwords|Keychain"],
+        "4": ["KeePass"],
+        "5": ["Keeper", "RoboForm", "Proton Pass", "Enpass", "Sticky Password", "Zoho Vault", "LogMeOnce", "KeePassXC", "Norton Password Manager|Norton"],
+        "6": ["Buttercup"]
+      }
+    },
+    {
+      "id": "net-browser-game-or-website-used-to-waste-time",
+      "difficulty": "easy",
+      "prompt": "Name a browser game or website used to waste time",
+      "explanation": "The web is full of delightful distractions.",
+      "tiers": {
+        "1": ["Slither.io|Slither", "Agar.io"],
+        "2": ["Krunker.io|Krunker", "skribbl.io|Skribbl", "Geoguessr"],
+        "3": ["2048", "Cookie Clicker", "Little Alchemy", "Line Rider", "Friv"],
+        "4": ["Gartic Phone", "Diep.io", "Cool Math Games|Coolmath", "Poki", "CrazyGames"],
+        "5": ["Shell Shockers", "Paper.io", "Lichess", "Chess.com", "Jackbox", "Bloons", "Happy Wheels", "Zombs Royale", "surviv.io", "Moomoo.io", "Infinite Craft", "Neal.fun", "Powerline.io", "Wormate", "Hole.io", "Territorial.io", "Drawize", "Kahoot", "Quizizz", "Sporcle", "JetPunk"],
+        "6": ["The Useless Web"]
+      }
+    },
+    {
+      "id": "net-piece-of-internet-or-computer-history-with-a-famous-name",
+      "difficulty": "hard",
+      "prompt": "Name a piece of internet or computer history with a famous name",
+      "explanation": "Early online life has its landmarks.",
+      "tiers": {
+        "1": ["World Wide Web|WWW", "Dial-up|Dial up modem"],
+        "2": ["ARPANET", "Floppy disk"],
+        "3": ["Netscape", "Windows 95"],
+        "4": ["Clippy", "Napster", "Y2K bug|Y2K|Millennium bug", "Geocities"],
+        "5": ["Usenet", "BBS|Bulletin board system", "AOL", "IRC", "Netiquette", "Gopher", "First email|Email", "Mosaic", "Internet Explorer", "The first webcam|Trojan Room coffee pot", "Hamster Dance", "Million Dollar Homepage", "Ask Jeeves", "Compuserve", "Minitel", "FidoNet", "Morris worm", "ILOVEYOU virus|I Love You virus"],
+        "6": ["Eternal September"]
+      }
+    },
+    {
+      "id": "net-emoji-friendly-reaction-offered-on-a-major-social-app",
+      "difficulty": "easy",
+      "prompt": "Name an emoji-friendly reaction offered on a major social app",
+      "explanation": "Most apps let you react with a tap instead of a comment.",
+      "tiers": {
+        "1": ["Like|Thumbs up", "Love|Heart"],
+        "2": ["Laugh|Haha|Crying laughing"],
+        "3": ["Wow|Surprised", "Sad|Cry"],
+        "4": ["Angry"],
+        "5": ["Care|Hug", "Celebrate", "Support", "Funny", "Fire", "Clap|Applause", "Repost", "Upvote", "Downvote", "Question", "Emphasise|Emphasize", "Dislike", "Curious"],
+        "6": ["Insightful"]
+      }
+    },
+    {
+      "id": "net-one-of-the-magnificent-seven-technology-companies",
+      "difficulty": "medium",
+      "prompt": "Name one of the \"Magnificent Seven\" technology companies",
+      "explanation": "The nickname groups Alphabet, Amazon, Apple, Meta, Microsoft, Nvidia and Tesla.",
+      "tiers": {
+        "1": ["Apple", "Google|Alphabet"],
+        "2": ["Microsoft", "Amazon"],
+        "3": ["Meta|Facebook"],
+        "4": ["Tesla"],
+        "6": ["Nvidia"]
+      }
+    },
+    {
+      "id": "net-cloud-storage-or-file-sharing-service",
+      "difficulty": "easy",
+      "prompt": "Name a cloud storage or file-sharing service",
+      "explanation": "The cloud is, in the end, someone else's computer.",
+      "tiers": {
+        "1": ["Google Drive|Drive", "Dropbox"],
+        "2": ["OneDrive", "iCloud|iCloud Drive"],
+        "3": ["WeTransfer", "MEGA"],
+        "4": ["Box", "MediaFire", "TeraBox"],
+        "5": ["pCloud", "Proton Drive", "Nextcloud", "Amazon Drive", "SharePoint", "ownCloud", "Sync.com", "SwissTransfer", "4shared", "RapidShare", "Backblaze", "IDrive", "Yandex Disk", "DigiLocker"],
+        "6": ["Megaupload"]
+      }
+    },
+    {
+      "id": "net-photo-or-video-editing-app-or-program",
+      "difficulty": "medium",
+      "prompt": "Name a photo or video editing app or program",
+      "explanation": "Editing tools range from phone filters to Hollywood suites.",
+      "tiers": {
+        "1": ["Photoshop|Adobe Photoshop", "CapCut", "Canva"],
+        "2": ["Premiere Pro|Premiere|Adobe Premiere", "iMovie", "Lightroom"],
+        "3": ["Snapseed", "PicsArt", "Final Cut Pro|Final Cut"],
+        "4": ["GIMP", "DaVinci Resolve|DaVinci", "InShot", "After Effects", "VSCO"],
+        "5": ["Figma", "Illustrator", "CorelDRAW", "Affinity|Affinity Photo", "Pixlr", "Procreate", "Filmora", "KineMaster", "VN", "Paint.NET", "Krita", "Photopea", "Shotcut", "Kdenlive", "OpenShot", "Vegas Pro|Vegas", "Avid", "Clipchamp", "Facetune", "Darktable", "Luminar"],
+        "6": ["Inkscape"]
+      }
+    },
+    {
+      "id": "net-website-or-app-known-for-reviews-and-ratings",
+      "difficulty": "easy",
+      "prompt": "Name a website or app known for reviews and ratings",
+      "explanation": "Star ratings guide where we eat, stay and what we watch.",
+      "tiers": {
+        "1": ["Yelp", "IMDb", "Tripadvisor"],
+        "2": ["Google Reviews|Google|Google Maps", "Rotten Tomatoes"],
+        "3": ["Zomato", "Amazon"],
+        "4": ["Trustpilot", "Letterboxd", "Goodreads", "Metacritic"],
+        "5": ["Glassdoor", "Airbnb", "MyAnimeList|MAL", "G2", "Capterra", "AmbitionBox", "Common Sense Media", "OpenTable", "Backloggd", "Vivino", "AllTrails", "Steam"],
+        "6": ["Untappd"]
+      }
+    },
+    {
+      "id": "net-crowdfunding-or-creator-support-platform",
+      "difficulty": "hard",
+      "prompt": "Name a crowdfunding or creator-support platform",
+      "explanation": "These sites let audiences fund people and projects directly.",
+      "tiers": {
+        "1": ["Kickstarter", "Patreon"],
+        "2": ["GoFundMe"],
+        "3": ["Indiegogo"],
+        "4": ["Ko-fi|Kofi", "Buy Me a Coffee", "Substack"],
+        "5": ["Ketto", "Milaap", "JustGiving", "Gumroad", "Crowdfunder", "Open Collective", "Liberapay", "Fundrazr", "Seedrs", "Crowdcube", "Wefunder", "DonorsChoose", "Memberful", "Fanfix"],
+        "6": ["Kiva"]
+      }
+    },
+    {
+      "id": "net-ride-hailing-or-food-delivery-app",
+      "difficulty": "easy",
+      "prompt": "Name a ride-hailing or food delivery app",
+      "explanation": "A tap can bring a car or a dinner to your door.",
+      "tiers": {
+        "1": ["Uber", "Zomato", "Swiggy"],
+        "2": ["Ola", "Uber Eats", "DoorDash"],
+        "3": ["Rapido", "Lyft", "Deliveroo"],
+        "4": ["Grab", "Bolt", "Foodpanda", "Just Eat", "Grubhub"],
+        "5": ["inDrive", "Gojek", "DiDi", "Instacart", "Blinkit", "Zepto", "Glovo", "Postmates", "Dunzo", "FreeNow", "Cabify", "Yandex Go", "Meituan", "Ele.me", "Wolt", "Talabat", "BigBasket", "Namma Yatri"],
+        "6": ["Careem"]
+      }
+    },
+    {
+      "id": "net-well-known-tech-founder-or-chief-executive",
+      "difficulty": "easy",
+      "prompt": "Name a well-known tech founder or chief executive",
+      "explanation": "A few names dominate technology headlines.",
+      "tiers": {
+        "1": ["Elon Musk|Musk", "Mark Zuckerberg|Zuckerberg", "Bill Gates|Gates", "Steve Jobs|Jobs"],
+        "2": ["Jeff Bezos|Bezos", "Sundar Pichai|Pichai"],
+        "3": ["Tim Cook|Cook", "Satya Nadella|Nadella", "Sam Altman|Altman"],
+        "4": ["Jensen Huang|Huang", "Larry Page|Page", "Jack Ma", "Jack Dorsey|Dorsey"],
+        "5": ["Sergey Brin|Brin", "Steve Wozniak|Wozniak", "Larry Ellison|Ellison", "Linus Torvalds|Torvalds", "Jimmy Wales|Wales", "Daniel Ek", "Susan Wojcicki", "Sheryl Sandberg", "Brian Chesky", "Travis Kalanick", "Evan Spiegel", "Steve Ballmer", "Paul Allen", "Reid Hoffman", "Pavel Durov", "Zhang Yiming", "Tim Berners-Lee", "Dara Khosrowshahi", "Lisa Su", "Dario Amodei", "Demis Hassabis", "Andy Jassy", "Marissa Mayer", "Michael Dell", "Gordon Moore", "Meg Whitman", "Palmer Luckey", "Kevin Systrom", "Peter Thiel"],
+        "6": ["Reed Hastings"]
+      }
+    },
+    {
+      "id": "net-action-you-can-take-on-a-social-media-post",
+      "difficulty": "easy",
+      "prompt": "Name an action you can take on a social media post",
+      "explanation": "Every platform has its own buttons, but many are shared.",
+      "tiers": {
+        "1": ["Like", "Share", "Comment"],
+        "2": ["Repost|Retweet", "Save|Bookmark"],
+        "3": ["Report", "Reply", "Follow"],
+        "4": ["Delete", "Block", "Mute", "Tag"],
+        "5": ["Pin", "Quote", "React", "Forward", "Hide", "Subscribe", "Unfollow", "Edit", "Archive", "Embed", "Boost", "Translate", "Copy link", "Downvote", "Upvote", "Duet", "Restrict", "Not interested"],
+        "6": ["Stitch"]
+      }
+    },
+    {
+      "id": "net-video-that-famously-went-viral-on-youtube",
+      "difficulty": "medium",
+      "prompt": "Name a video that famously went viral on YouTube",
+      "explanation": "Some clips from the early days are still quoted today.",
+      "tiers": {
+        "1": ["Gangnam Style", "Charlie Bit My Finger", "Baby Shark"],
+        "2": ["Rickroll|Never Gonna Give You Up", "Keyboard Cat"],
+        "3": ["Me at the Zoo", "Evolution of Dance", "Double Rainbow"],
+        "4": ["Harlem Shake", "David After Dentist", "What Does the Fox Say|The Fox", "Friday"],
+        "5": ["Numa Numa", "Leave Britney Alone", "Chocolate Rain", "Pen Pineapple Apple Pen|PPAP", "Dramatic Chipmunk|Dramatic Prairie Dog", "Nyan Cat", "Despacito", "Star Wars Kid", "Shoes", "Bed Intruder Song", "Kony 2012", "The Duck Song", "Will It Blend", "Where the Hell is Matt", "Ultimate Dog Tease", "Nek Minnit", "Damn Daniel"],
+        "6": ["Sneezing Baby Panda|Sneezing Panda"]
+      }
+    },
+    {
+      "id": "net-game-that-came-preinstalled-on-old-computers-or-phones",
+      "difficulty": "medium",
+      "prompt": "Name a game that came preinstalled on old computers or phones",
+      "explanation": "Before app stores, these filled many spare minutes.",
+      "tiers": {
+        "1": ["Snake", "Solitaire|Klondike", "Minesweeper"],
+        "3": ["Pinball|Space Cadet|3D Pinball", "Hearts", "Dino Game|Dinosaur Game|Chrome Dino"],
+        "4": ["FreeCell", "Spider Solitaire"],
+        "5": ["Space Impact", "Bounce", "Chess|Chess Titans", "Purble Place", "Mahjong Titans", "Ski Free|SkiFree", "Snake II", "Rapid Roll", "Hover", "Reversi", "Memory", "Pairs II"],
+        "6": ["InkBall"]
+      }
+    },
+    {
+      "id": "net-tech-mascot-or-brand-character",
+      "difficulty": "medium",
+      "prompt": "Name a tech mascot or brand character",
+      "explanation": "A good mascot can make software feel friendly.",
+      "tiers": {
+        "1": ["Android robot|Android|Bugdroid|Andy", "Clippy|Clippit"],
+        "2": ["Tux|Linux penguin", "Duo|Duolingo owl"],
+        "3": ["Snoo|Reddit alien", "Octocat|GitHub Octocat", "Twitter bird|Larry the bird"],
+        "4": ["Mario", "Snapchat ghost|Ghostface Chillah", "Firefox"],
+        "5": ["Wumpus", "Go Gopher|Gopher", "Moby Dock|Docker whale", "Freddie|Mailchimp Freddie", "Ferris", "Duke", "Beastie|BSD daemon", "Slonik", "Sakila", "ElePHPant", "BonziBuddy|Bonzi", "Mozilla dinosaur|Mozilla", "Kit", "Rover", "Sam the paper clip"],
+        "6": ["Dogcow|Clarus"]
+      }
+    },
+    {
+      "id": "net-ai-image-or-video-generator",
+      "difficulty": "medium",
+      "prompt": "Name an AI image or video generator",
+      "explanation": "These tools turn written prompts into pictures and clips.",
+      "tiers": {
+        "1": ["Midjourney", "DALL-E|DALLE|Dalle 3"],
+        "2": ["Sora", "Stable Diffusion"],
+        "3": ["Gemini|Nano Banana", "ChatGPT"],
+        "4": ["Adobe Firefly|Firefly", "Canva"],
+        "5": ["Veo", "Runway", "Imagen", "Flux", "Leonardo|Leonardo AI", "Bing Image Creator|Copilot", "Ideogram", "Pika", "Kling", "DreamStudio", "NightCafe", "Artbreeder", "Luma|Dream Machine", "Hailuo", "Seedance", "Grok Imagine", "Recraft", "Playground"],
+        "6": ["Craiyon|DALL-E mini"]
+      }
+    },
+    {
+      "id": "net-note-taking-or-productivity-app",
+      "difficulty": "medium",
+      "prompt": "Name a note-taking or productivity app",
+      "explanation": "Lists and notes live in countless apps.",
+      "tiers": {
+        "1": ["Notion", "Google Keep|Keep"],
+        "2": ["OneNote", "Apple Notes|Notes", "Evernote"],
+        "3": ["Trello", "Obsidian", "Slack"],
+        "4": ["Todoist", "Asana", "Microsoft To Do", "Google Docs"],
+        "5": ["ClickUp", "Monday|monday.com", "Jira", "TickTick", "Google Calendar", "Airtable", "Any.do", "Roam", "Bear", "Logseq", "Miro", "Basecamp", "Things", "Craft", "Simplenote", "Standard Notes", "Forest", "Habitica", "Linear", "Coda"],
+        "6": ["Joplin"]
+      }
+    },
+    {
+      "id": "net-email-service",
+      "difficulty": "easy",
+      "prompt": "Name an email service",
+      "explanation": "Email remains the backbone of life online.",
+      "tiers": {
+        "1": ["Gmail", "Outlook|Microsoft Outlook"],
+        "2": ["Yahoo Mail|Yahoo", "Hotmail"],
+        "3": ["iCloud Mail|iCloud", "Proton Mail|Protonmail|Proton"],
+        "4": ["AOL Mail|AOL", "Zoho Mail|Zoho", "Rediffmail"],
+        "5": ["Yandex Mail|Yandex", "GMX", "Tutanota|Tuta", "Fastmail", "Mail.com", "Mail.ru", "Web.de", "Lycos", "Posteo", "Mailfence", "Runbox", "StartMail"],
+        "6": ["HEY"]
+      }
+    },
+    {
+      "id": "net-online-learning-platform",
+      "difficulty": "easy",
+      "prompt": "Name an online learning platform",
+      "explanation": "You can learn almost anything from a screen.",
+      "tiers": {
+        "1": ["Coursera", "Udemy", "Khan Academy"],
+        "2": ["Duolingo", "BYJU'S|Byjus"],
+        "3": ["edX", "Unacademy", "Physics Wallah"],
+        "4": ["Skillshare", "LinkedIn Learning", "Codecademy", "Vedantu"],
+        "5": ["MasterClass", "Brilliant", "upGrad", "Udacity", "Pluralsight", "Great Learning", "Simplilearn", "FutureLearn", "freeCodeCamp", "DataCamp", "Babbel", "Memrise", "Quizlet", "Outschool", "Cambly", "Treehouse", "NPTEL"],
+        "6": ["SWAYAM"]
+      }
+    },
+    {
+      "id": "net-major-technology-trade-show-or-developer-conference",
+      "difficulty": "hard",
+      "prompt": "Name a major technology trade show or developer conference",
+      "explanation": "These events are where many products are first shown.",
+      "tiers": {
+        "1": ["CES", "WWDC"],
+        "2": ["Google I/O|IO"],
+        "3": ["MWC|Mobile World Congress", "E3"],
+        "4": ["Gamescom", "Microsoft Build|Build", "AWS re:Invent|reInvent"],
+        "5": ["Tokyo Game Show", "Web Summit", "Computex", "IFA", "SXSW", "DEF CON|Defcon", "Black Hat", "GDC|Game Developers Conference", "Dreamforce", "GITEX", "VivaTech", "CeBIT", "Slush", "TwitchCon", "BlizzCon", "Meta Connect", "GTC|Nvidia GTC"],
+        "6": ["COMDEX"]
+      }
+    }
+  ]
+}

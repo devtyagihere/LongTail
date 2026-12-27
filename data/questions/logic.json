@@ -1,0 +1,692 @@
+{
+  "category": "logic",
+  "questions": [
+    {
+      "id": "log-prime-number-below-100",
+      "difficulty": "easy",
+      "prompt": "Name a prime number below 100",
+      "explanation": "There are exactly 25 primes below 100.",
+      "tiers": {
+        "1": ["Three|3", "Seven|7", "Five|5"],
+        "2": ["Two|2", "Eleven|11", "Thirteen|13", "Ninety seven|97"],
+        "3": ["17", "19", "23"],
+        "4": ["29", "31", "37", "41"],
+        "5": ["43", "47", "53", "59", "61", "71", "73", "79", "83", "89"],
+        "6": ["67"]
+      }
+    },
+    {
+      "id": "log-prime-number-between-100-and-200",
+      "difficulty": "hard",
+      "prompt": "Name a prime number between 100 and 200",
+      "explanation": "There are 21 primes between 100 and 200.",
+      "tiers": {
+        "1": ["101"],
+        "2": ["103", "199"],
+        "3": ["107", "113", "127"],
+        "4": ["109", "131", "137", "149"],
+        "5": ["139", "151", "157", "163", "173", "179", "181", "191", "193", "197"],
+        "6": ["167"]
+      }
+    },
+    {
+      "id": "log-perfect-square-below-200",
+      "difficulty": "easy",
+      "prompt": "Name a perfect square below 200",
+      "explanation": "A perfect square is a whole number multiplied by itself.",
+      "tiers": {
+        "1": ["4", "9", "16"],
+        "2": ["25", "100", "1"],
+        "3": ["36", "49"],
+        "4": ["64", "81", "144"],
+        "5": ["121", "169", "196"],
+        "6": ["0|Zero"]
+      }
+    },
+    {
+      "id": "log-perfect-cube-below-1-000",
+      "difficulty": "medium",
+      "prompt": "Name a perfect cube below 1,000",
+      "explanation": "A cube is a whole number multiplied by itself twice: n times n times n.",
+      "tiers": {
+        "1": ["8", "27"],
+        "2": ["1"],
+        "3": ["64", "125"],
+        "4": ["216"],
+        "5": ["343", "512", "729"],
+        "6": ["0|Zero"]
+      }
+    },
+    {
+      "id": "log-fibonacci-number-between-10-and-1-000",
+      "difficulty": "medium",
+      "prompt": "Name a Fibonacci number between 10 and 1,000",
+      "explanation": "Each Fibonacci number is the sum of the two before it.",
+      "tiers": {
+        "1": ["13", "21"],
+        "2": ["34"],
+        "3": ["55", "89"],
+        "4": ["144"],
+        "5": ["233", "377", "610"],
+        "6": ["987"]
+      }
+    },
+    {
+      "id": "log-whole-number-that-divides-exactly-into-60",
+      "difficulty": "easy",
+      "prompt": "Name a whole number that divides exactly into 60",
+      "explanation": "60 has twelve factors, which is why it suits clocks and angles.",
+      "tiers": {
+        "1": ["10", "6", "5"],
+        "2": ["2", "30"],
+        "3": ["3", "12"],
+        "4": ["4", "20", "15"],
+        "5": ["1"],
+        "6": ["60"]
+      }
+    },
+    {
+      "id": "log-multiple-of-13-below-150",
+      "difficulty": "medium",
+      "prompt": "Name a multiple of 13 below 150",
+      "explanation": "Multiples of 13 are 13, 26, 39 and so on.",
+      "tiers": {
+        "1": ["13", "26"],
+        "2": ["39", "52"],
+        "3": ["65"],
+        "4": ["78", "91"],
+        "5": ["104", "130", "117", "143"],
+        "6": ["0|Zero"]
+      }
+    },
+    {
+      "id": "log-power-of-two-between-1-and-10-000",
+      "difficulty": "medium",
+      "prompt": "Name a power of two between 1 and 10,000",
+      "explanation": "Powers of two double each time: 2, 4, 8, 16.",
+      "tiers": {
+        "1": ["8", "16", "32"],
+        "2": ["2", "4", "64"],
+        "3": ["128", "256", "1024"],
+        "4": ["512"],
+        "5": ["2048", "4096", "8192"],
+        "6": ["1|One"]
+      }
+    },
+    {
+      "id": "log-two-digit-palindrome",
+      "difficulty": "medium",
+      "prompt": "Name a two-digit palindrome",
+      "explanation": "A palindromic number reads the same backwards.",
+      "tiers": {
+        "1": ["11"],
+        "2": ["22"],
+        "3": ["33", "99"],
+        "4": ["55", "77"],
+        "5": ["44", "88"],
+        "6": ["66"]
+      }
+    },
+    {
+      "id": "log-triangular-number-between-1-and-100",
+      "difficulty": "hard",
+      "prompt": "Name a triangular number between 1 and 100",
+      "explanation": "Triangular numbers count dots stacked into triangles: 1, 3, 6, 10.",
+      "tiers": {
+        "1": ["3", "6"],
+        "2": ["1", "10"],
+        "3": ["15", "21"],
+        "4": ["28", "36", "55"],
+        "5": ["45", "66", "78"],
+        "6": ["91"]
+      }
+    },
+    {
+      "id": "log-perfect-number",
+      "difficulty": "hard",
+      "prompt": "Name a perfect number",
+      "explanation": "A perfect number equals the sum of its proper divisors: 6 is 1 plus 2 plus 3.",
+      "tiers": {
+        "1": ["6"],
+        "3": ["28"],
+        "4": ["496"],
+        "5": ["8128"],
+        "6": ["33550336"]
+      }
+    },
+    {
+      "id": "log-total-you-can-get-by-adding-two-different-single-digit-primes",
+      "difficulty": "medium",
+      "prompt": "Name a total you can get by adding two different single-digit primes",
+      "explanation": "The single-digit primes are 2, 3, 5 and 7.",
+      "tiers": {
+        "1": ["5", "8"],
+        "2": ["10"],
+        "3": ["7", "12"],
+        "6": ["9"]
+      }
+    },
+    {
+      "id": "log-total-you-can-roll-with-two-six-sided-dice",
+      "difficulty": "easy",
+      "prompt": "Name a total you can roll with two six-sided dice",
+      "explanation": "Seven is the most likely total, with six ways to roll it.",
+      "tiers": {
+        "1": ["12", "2"],
+        "2": ["7"],
+        "3": ["6", "8"],
+        "4": ["3", "11"],
+        "5": ["4", "10", "9"],
+        "6": ["5"]
+      }
+    },
+    {
+      "id": "log-letter-used-as-a-roman-numeral",
+      "difficulty": "medium",
+      "prompt": "Name a letter used as a Roman numeral",
+      "explanation": "The seven symbols are I, V, X, L, C, D and M.",
+      "tiers": {
+        "1": ["X", "V"],
+        "2": ["I"],
+        "3": ["L", "C"],
+        "4": ["M"],
+        "6": ["D"]
+      }
+    },
+    {
+      "id": "log-type-of-triangle",
+      "difficulty": "easy",
+      "prompt": "Name a type of triangle",
+      "explanation": "Triangles are classed by their sides and by their angles.",
+      "tiers": {
+        "1": ["Equilateral|Equiangular", "Right angled|Right|Right angle"],
+        "2": ["Isosceles"],
+        "3": ["Scalene"],
+        "5": ["Acute|Acute angled"],
+        "6": ["Obtuse|Obtuse angled"]
+      }
+    },
+    {
+      "id": "log-four-sided-shape",
+      "difficulty": "easy",
+      "prompt": "Name a four-sided shape",
+      "explanation": "All quadrilaterals have interior angles that add up to 360 degrees.",
+      "tiers": {
+        "1": ["Square", "Rectangle|Oblong"],
+        "2": ["Rhombus|Diamond"],
+        "3": ["Parallelogram", "Trapezium|Trapezoid"],
+        "4": ["Kite|Deltoid"],
+        "5": ["Quadrilateral", "Cyclic quadrilateral", "Isosceles trapezium|Isosceles trapezoid", "Tangential quadrilateral"],
+        "6": ["Dart|Arrowhead"]
+      }
+    },
+    {
+      "id": "log-polygon-with-more-than-four-sides",
+      "difficulty": "easy",
+      "prompt": "Name a polygon with more than four sides",
+      "explanation": "The names mostly come from Greek number words.",
+      "tiers": {
+        "1": ["Pentagon", "Hexagon", "Octagon"],
+        "2": ["Heptagon|Septagon"],
+        "3": ["Decagon", "Nonagon|Enneagon"],
+        "4": ["Dodecagon"],
+        "5": ["Hendecagon|Undecagon", "Icosagon", "Tridecagon", "Tetradecagon", "Pentadecagon", "Myriagon", "Hectogon", "Megagon", "Heptadecagon"],
+        "6": ["Chiliagon"]
+      }
+    },
+    {
+      "id": "log-one-of-the-five-platonic-solids",
+      "difficulty": "medium",
+      "prompt": "Name one of the five Platonic solids",
+      "explanation": "Each Platonic solid has identical regular faces meeting the same way at every corner.",
+      "tiers": {
+        "1": ["Cube|Hexahedron"],
+        "2": ["Tetrahedron"],
+        "3": ["Octahedron"],
+        "4": ["Dodecahedron"],
+        "6": ["Icosahedron"]
+      }
+    },
+    {
+      "id": "log-three-dimensional-shape",
+      "difficulty": "easy",
+      "prompt": "Name a three-dimensional shape",
+      "explanation": "Solid shapes have length, width and depth.",
+      "tiers": {
+        "1": ["Cube", "Sphere"],
+        "2": ["Cone", "Cylinder", "Pyramid"],
+        "3": ["Cuboid", "Prism"],
+        "4": ["Torus|Doughnut|Donut", "Tetrahedron"],
+        "5": ["Hemisphere", "Octahedron", "Dodecahedron", "Icosahedron", "Ellipsoid", "Parallelepiped", "Toroid", "Spheroid", "Antiprism", "Paraboloid", "Hyperboloid", "Rhombohedron"],
+        "6": ["Frustum"]
+      }
+    },
+    {
+      "id": "log-famous-mathematical-constant",
+      "difficulty": "medium",
+      "prompt": "Name a famous mathematical constant",
+      "explanation": "Some numbers turn up again and again across mathematics.",
+      "tiers": {
+        "1": ["Pi"],
+        "2": ["e|Eulers number", "Golden ratio|Phi"],
+        "4": ["i|Imaginary unit", "Tau", "Square root of 2|Root 2|Pythagoras constant"],
+        "5": ["Euler-Mascheroni constant|Gamma", "Zero", "Apery's constant", "Catalan's constant", "Square root of 3", "Khinchin's constant", "Omega constant", "Plastic number", "Silver ratio", "Conway's constant"],
+        "6": ["Feigenbaum constant"]
+      }
+    },
+    {
+      "id": "log-english-word-that-is-a-palindrome",
+      "difficulty": "medium",
+      "prompt": "Name an English word that is a palindrome",
+      "explanation": "A palindrome reads the same in both directions, like \"rotator\".",
+      "tiers": {
+        "1": ["Level", "Racecar", "Mom", "Dad"],
+        "2": ["Radar", "Kayak", "Madam"],
+        "3": ["Noon", "Civic", "Eye", "Wow", "Pop"],
+        "4": ["Rotor", "Refer", "Peep", "Deed", "Tenet", "Bob", "Anna", "Hannah"],
+        "5": ["Solos", "Stats", "Sagas", "Toot", "Poop", "Pup", "Nun", "Sis", "Gig", "Bib", "Aha", "Did", "Mum", "Ewe", "Otto", "Ada", "Huh", "Reviver", "Rotator", "Redder", "Repaper", "Deified", "Minim", "Tot", "Pip", "Gag", "Kook", "Sexes", "Shahs", "Boob", "Sees", "Pep", "Tat", "Lol", "Aga", "Ere", "Eve", "Nan", "Redivider", "Tacocat", "Murdrum"],
+        "6": ["Detartrated"]
+      }
+    },
+    {
+      "id": "log-anagram-of-the-word-listen",
+      "difficulty": "hard",
+      "prompt": "Name an anagram of the word \"listen\"",
+      "explanation": "An anagram uses exactly the same letters in a new order.",
+      "tiers": {
+        "1": ["Silent"],
+        "2": ["Tinsel"],
+        "3": ["Enlist"],
+        "5": ["Inlets"],
+        "6": ["Elints"]
+      }
+    },
+    {
+      "id": "log-anagram-of-the-word-stop",
+      "difficulty": "medium",
+      "prompt": "Name an anagram of the word \"stop\"",
+      "explanation": "The letters S, T, O and P make a surprising number of words.",
+      "tiers": {
+        "1": ["Pots"],
+        "2": ["Tops", "Post"],
+        "3": ["Spot"],
+        "6": ["Opts"]
+      }
+    },
+    {
+      "id": "log-anagram-of-the-word-stare",
+      "difficulty": "hard",
+      "prompt": "Name an anagram of the word \"stare\"",
+      "explanation": "These five letters are a favourite of word-game players.",
+      "tiers": {
+        "1": ["Tears"],
+        "2": ["Rates"],
+        "3": ["Aster", "Taser"],
+        "5": ["Tares", "Arets", "Teras", "Strae", "Reast", "Earst", "Stear"],
+        "6": ["Resat"]
+      }
+    },
+    {
+      "id": "log-anagram-of-the-word-meat",
+      "difficulty": "medium",
+      "prompt": "Name an anagram of the word \"meat\"",
+      "explanation": "Four common letters, several common words.",
+      "tiers": {
+        "1": ["Team"],
+        "2": ["Mate"],
+        "3": ["Tame"],
+        "6": ["Meta"]
+      }
+    },
+    {
+      "id": "log-word-that-can-follow-sun-to-make-a-new-word",
+      "difficulty": "easy",
+      "prompt": "Name a word that can follow \"sun\" to make a new word",
+      "explanation": "English builds many compounds from \"sun\".",
+      "tiers": {
+        "1": ["Flower", "Shine", "Light", "Day"],
+        "2": ["Set", "Rise", "Burn", "Glasses"],
+        "3": ["Screen", "Tan", "Dial"],
+        "4": ["Beam", "Roof", "Hat"],
+        "5": ["Spot", "Stroke", "Block", "Down", "Bathe", "Lamp", "Bird", "Fish", "Bed", "Worship", "Room", "Lounger", "Scorched", "Wise", "Deck", "Dress", "Shade"],
+        "6": ["Dew"]
+      }
+    },
+    {
+      "id": "log-word-that-can-follow-fire-to-make-a-new-word-or-phrase",
+      "difficulty": "easy",
+      "prompt": "Name a word that can follow \"fire\" to make a new word or phrase",
+      "explanation": "From fireworks to firefighters, \"fire\" combines freely.",
+      "tiers": {
+        "1": ["Fighter", "Place", "Work|Works"],
+        "2": ["Man", "Fly", "Arm"],
+        "3": ["Ball", "Wood", "Proof"],
+        "4": ["House", "Side", "Alarm", "Engine", "Truck", "Drill"],
+        "5": ["Wall", "Storm", "Cracker", "Brigade", "Station", "Hydrant", "Pit", "Power", "Trap", "Starter", "Light", "Damp", "Bird", "Dog", "Escape", "Extinguisher", "Guard", "Lighter", "Men", "Water", "Exit", "Ant"],
+        "6": ["Brand"]
+      }
+    },
+    {
+      "id": "log-word-that-can-come-before-ball-to-make-a-new-word",
+      "difficulty": "easy",
+      "prompt": "Name a word that can come before \"ball\" to make a new word",
+      "explanation": "Plenty of sports, and some other things, end in \"ball\".",
+      "tiers": {
+        "1": ["Foot", "Basket", "Base"],
+        "2": ["Snow", "Volley"],
+        "3": ["Hand", "Soft", "Meat", "Eye"],
+        "4": ["Net", "Dodge", "Cannon", "Paint", "Fire"],
+        "5": ["Odd", "Screw", "Pin", "Black", "Beach", "Butter", "Moth", "Fast", "Blow", "Break", "Curve", "Gum", "High", "Low", "Spit", "Wrecking", "Hair", "Goof", "Tennis", "Golf", "Pool", "Pickle", "Rice", "Mud", "Crystal", "Bowling", "Foos", "Ping pong", "Puff", "Fur", "Fly", "Knuckle", "Cue", "Stick", "Kick", "Masked", "Disco", "Lace", "Speed"],
+        "6": ["Korf"]
+      }
+    },
+    {
+      "id": "log-word-that-can-follow-rain-to-make-a-new-word",
+      "difficulty": "medium",
+      "prompt": "Name a word that can follow \"rain\" to make a new word",
+      "explanation": "\"Rain\" gives us coats, bows and forests.",
+      "tiers": {
+        "1": ["Bow", "Coat", "Drop"],
+        "2": ["Fall", "Forest"],
+        "3": ["Water", "Storm", "Proof"],
+        "4": ["Cloud", "Maker"],
+        "5": ["Check", "Gauge", "Wear", "Dance", "Swept", "Spout", "Fly", "Out", "Bird", "Day", "Jacket", "Hat", "Boot"],
+        "6": ["Shadow"]
+      }
+    },
+    {
+      "id": "log-word-that-can-follow-snow-to-make-a-new-word",
+      "difficulty": "medium",
+      "prompt": "Name a word that can follow \"snow\" to make a new word",
+      "explanation": "Winter has a vocabulary of its own.",
+      "tiers": {
+        "1": ["Man", "Ball", "Flake"],
+        "2": ["Board", "Storm", "Fall"],
+        "3": ["Drift", "Shoe"],
+        "4": ["Plough|Plow", "Mobile", "Suit"],
+        "5": ["Globe", "Bank", "Cap", "Drop", "Melt", "Bird", "Scape", "White", "Fight", "Angel", "Boot", "Cat", "Line", "Tyre", "Blower", "Capped", "Bound"],
+        "6": ["Leopard"]
+      }
+    },
+    {
+      "id": "log-word-that-can-follow-book-to-make-a-new-word",
+      "difficulty": "medium",
+      "prompt": "Name a word that can follow \"book\" to make a new word",
+      "explanation": "Bookworms know most of these.",
+      "tiers": {
+        "1": ["Mark", "Shop", "Case", "Shelf"],
+        "2": ["Worm", "Store"],
+        "3": ["Keeper", "End"],
+        "4": ["Let", "Maker", "Seller"],
+        "5": ["Binder", "Plate", "Stall", "Club", "Bag", "Work", "Stand", "Rest", "Mobile", "Ends", "Lover", "Signing"],
+        "6": ["Keeping"]
+      }
+    },
+    {
+      "id": "log-word-that-can-follow-water-to-make-a-new-word",
+      "difficulty": "medium",
+      "prompt": "Name a word that can follow \"water\" to make a new word",
+      "explanation": "Few English words start as many compounds as \"water\".",
+      "tiers": {
+        "1": ["Fall", "Melon", "Proof"],
+        "2": ["Way", "Front", "Colour|Color"],
+        "3": ["Mark", "Bed", "Tight"],
+        "4": ["Wheel", "Works", "Logged", "Line"],
+        "5": ["Cress", "Shed", "Spout", "Lily", "Polo", "Slide", "Ski", "Bottle", "Tank", "Gate", "Course", "Craft", "Fowl", "Hole", "Jet", "Side", "Borne", "Cooler"],
+        "6": ["Buffalo"]
+      }
+    },
+    {
+      "id": "log-word-that-can-come-before-house-to-make-a-new-word",
+      "difficulty": "medium",
+      "prompt": "Name a word that can come before \"house\" to make a new word",
+      "explanation": "All sorts of buildings end in \"house\".",
+      "tiers": {
+        "1": ["Green", "Light", "Ware"],
+        "2": ["Farm", "Dog", "Tree", "Play"],
+        "3": ["Bird", "Power", "Club", "Boat"],
+        "4": ["Court", "Work", "Pent"],
+        "5": ["Slaughter", "Store", "Full", "Out", "Safe", "Guest", "White", "Ale", "Bath", "Beach", "Bunk", "Chop", "Coffee", "Custom", "Doll", "Fire", "Guard", "Hot", "Ice", "Mad", "Pilot", "Porter", "Poor", "Public", "Round", "School", "Smoke", "Steak", "Summer", "Tea", "Town", "Wheel", "Ranch", "Road"],
+        "6": ["Charnel"]
+      }
+    },
+    {
+      "id": "log-word-that-can-follow-hand-to-make-a-new-word",
+      "difficulty": "medium",
+      "prompt": "Name a word that can follow \"hand\" to make a new word",
+      "explanation": "A handy list of compounds.",
+      "tiers": {
+        "1": ["Shake", "Bag"],
+        "2": ["Book", "Made"],
+        "3": ["Some", "Rail", "Writing"],
+        "4": ["Cuff", "Ball", "Stand"],
+        "5": ["Kerchief", "Brake", "Held", "Gun", "Out", "Pick", "Set", "Spring", "Work", "Cart", "Craft", "Saw", "Wash", "Glider", "Printed", "Written", "Picked", "Grip", "Towel", "Over", "Off"],
+        "6": ["Maiden"]
+      }
+    },
+    {
+      "id": "log-two-digit-number-that-looks-the-same-turned-upside-down",
+      "difficulty": "medium",
+      "prompt": "Name a two-digit number that looks the same turned upside down",
+      "explanation": "Digital-style 0, 1 and 8 keep their shape, and 6 and 9 swap.",
+      "tiers": {
+        "1": ["69"],
+        "2": ["88"],
+        "3": ["11"],
+        "6": ["96"]
+      }
+    },
+    {
+      "id": "log-two-digit-number-whose-digits-add-up-to-9",
+      "difficulty": "medium",
+      "prompt": "Name a two-digit number whose digits add up to 9",
+      "explanation": "Numbers whose digits sum to 9 are all multiples of 9.",
+      "tiers": {
+        "1": ["18", "81"],
+        "2": ["36", "45"],
+        "3": ["27", "72"],
+        "4": ["63", "90"],
+        "6": ["54"]
+      }
+    },
+    {
+      "id": "log-number-up-to-100-that-divides-by-both-3-and-4",
+      "difficulty": "medium",
+      "prompt": "Name a number up to 100 that divides by both 3 and 4",
+      "explanation": "A number that divides by 3 and 4 divides by 12.",
+      "tiers": {
+        "1": ["12"],
+        "2": ["24"],
+        "3": ["36", "48"],
+        "4": ["60"],
+        "5": ["72", "96"],
+        "6": ["84"]
+      }
+    },
+    {
+      "id": "log-leap-year-between-1980-and-2030",
+      "difficulty": "easy",
+      "prompt": "Name a leap year between 1980 and 2030",
+      "explanation": "Leap years add 29 February, usually every four years.",
+      "tiers": {
+        "1": ["2024", "2020"],
+        "2": ["2000", "2028"],
+        "3": ["2016", "2012"],
+        "4": ["1996", "2008"],
+        "5": ["1980", "2004", "1988", "1992"],
+        "6": ["1984"]
+      }
+    },
+    {
+      "id": "log-month-with-exactly-30-days",
+      "difficulty": "easy",
+      "prompt": "Name a month with exactly 30 days",
+      "explanation": "April, June, September and November have 30 days.",
+      "tiers": {
+        "1": ["April", "June"],
+        "3": ["September"],
+        "6": ["November"]
+      }
+    },
+    {
+      "id": "log-month-whose-name-has-five-letters-or-fewer",
+      "difficulty": "easy",
+      "prompt": "Name a month whose name has five letters or fewer",
+      "explanation": "Five months are short words.",
+      "tiers": {
+        "1": ["May"],
+        "2": ["June"],
+        "3": ["July"],
+        "4": ["March"],
+        "6": ["April"]
+      }
+    },
+    {
+      "id": "log-whole-number-from-1-to-100-with-no-letter-e-when-spelled-in-english",
+      "difficulty": "hard",
+      "prompt": "Name a whole number from 1 to 100 with no letter \"e\" when spelled in English",
+      "explanation": "Numbers built from two, four, six, thirty, forty, fifty and sixty avoid the letter e.",
+      "tiers": {
+        "1": ["2|Two", "4|Four"],
+        "2": ["6|Six"],
+        "3": ["40|Forty", "50|Fifty"],
+        "4": ["30|Thirty", "60|Sixty"],
+        "5": ["32|Thirty two", "42|Forty two", "62|Sixty two", "36|Thirty six", "44|Forty four", "46|Forty six", "52|Fifty two", "54|Fifty four", "56|Fifty six", "64|Sixty four", "66|Sixty six"],
+        "6": ["34|Thirty four"]
+      }
+    },
+    {
+      "id": "log-number-from-1-to-100-whose-digits-multiply-to-12",
+      "difficulty": "hard",
+      "prompt": "Name a number from 1 to 100 whose digits multiply to 12",
+      "explanation": "Think of factor pairs of 12 that are single digits.",
+      "tiers": {
+        "2": ["34"],
+        "3": ["26"],
+        "4": ["43"],
+        "6": ["62"]
+      }
+    },
+    {
+      "id": "log-composite-number-between-20-and-30",
+      "difficulty": "medium",
+      "prompt": "Name a composite number between 20 and 30",
+      "explanation": "A composite number has divisors other than 1 and itself.",
+      "tiers": {
+        "1": ["21", "25"],
+        "2": ["22", "24"],
+        "3": ["27"],
+        "4": ["26"],
+        "5": ["20", "30"],
+        "6": ["28"]
+      }
+    },
+    {
+      "id": "log-capital-letter-with-a-vertical-line-of-symmetry",
+      "difficulty": "medium",
+      "prompt": "Name a capital letter with a vertical line of symmetry",
+      "explanation": "A letter with vertical symmetry looks the same in a mirror.",
+      "tiers": {
+        "1": ["A", "H"],
+        "2": ["O", "T"],
+        "3": ["M", "V"],
+        "4": ["I", "X"],
+        "5": ["W", "U"],
+        "6": ["Y"]
+      }
+    },
+    {
+      "id": "log-capital-letter-with-a-horizontal-line-of-symmetry",
+      "difficulty": "hard",
+      "prompt": "Name a capital letter with a horizontal line of symmetry",
+      "explanation": "These letters look the same when flipped top to bottom.",
+      "tiers": {
+        "1": ["E", "B"],
+        "2": ["H", "O"],
+        "3": ["C", "D"],
+        "4": ["X"],
+        "5": ["I"],
+        "6": ["K"]
+      }
+    },
+    {
+      "id": "log-branch-of-mathematics",
+      "difficulty": "medium",
+      "prompt": "Name a branch of mathematics",
+      "explanation": "Mathematics splits into many overlapping fields.",
+      "tiers": {
+        "1": ["Algebra", "Geometry"],
+        "2": ["Calculus", "Trigonometry", "Statistics"],
+        "3": ["Arithmetic", "Probability"],
+        "4": ["Number theory", "Topology", "Logic"],
+        "5": ["Linear algebra", "Combinatorics", "Set theory", "Graph theory", "Analysis", "Category theory", "Differential equations", "Game theory", "Measure theory", "Numerical analysis", "Discrete mathematics", "Differential geometry", "Complex analysis", "Real analysis", "Algebraic geometry", "Cryptography", "Fractal geometry", "Order theory", "Model theory", "Mechanics", "Optimisation|Optimization"],
+        "6": ["Knot theory"]
+      }
+    },
+    {
+      "id": "log-famous-mathematician",
+      "difficulty": "medium",
+      "prompt": "Name a famous mathematician",
+      "explanation": "From Euclid to Mirzakhani, mathematics has many heroes.",
+      "tiers": {
+        "1": ["Pythagoras", "Isaac Newton|Newton", "Archimedes"],
+        "2": ["Euclid", "Srinivasa Ramanujan|Ramanujan"],
+        "3": ["Leonhard Euler|Euler", "Carl Friedrich Gauss|Gauss", "Albert Einstein|Einstein"],
+        "4": ["Fibonacci", "Alan Turing|Turing", "Blaise Pascal|Pascal", "Ada Lovelace|Lovelace", "Aryabhata", "Rene Descartes|Descartes", "Pierre de Fermat|Fermat"],
+        "5": ["Gottfried Leibniz|Leibniz", "Bernhard Riemann|Riemann", "Emmy Noether|Noether", "Al-Khwarizmi", "Brahmagupta", "John Nash|Nash", "Kurt Godel|Godel", "Andrew Wiles|Wiles", "Terence Tao|Tao", "David Hilbert|Hilbert", "Henri Poincare|Poincare", "Georg Cantor|Cantor", "Pierre-Simon Laplace|Laplace", "Joseph-Louis Lagrange|Lagrange", "Joseph Fourier|Fourier", "Augustin Cauchy|Cauchy", "Evariste Galois|Galois", "Niels Abel|Abel", "George Boole|Boole", "Bernoulli", "Hypatia", "Paul Erdos|Erdos", "Benoit Mandelbrot|Mandelbrot", "Grigori Perelman|Perelman", "John von Neumann|von Neumann", "Andrey Kolmogorov|Kolmogorov", "G H Hardy|Hardy", "Thales", "Gerolamo Cardano|Cardano", "John Napier|Napier", "Adrien-Marie Legendre|Legendre", "Maryam Mirzakhani|Mirzakhani", "Johannes Kepler|Kepler", "Bhaskara", "Shakuntala Devi", "Katherine Johnson", "Zeno", "Diophantus"],
+        "6": ["Sophie Germain|Germain"]
+      }
+    },
+    {
+      "id": "log-unit-for-measuring-angles",
+      "difficulty": "medium",
+      "prompt": "Name a unit for measuring angles",
+      "explanation": "Degrees divide a circle into 360 parts; radians use its radius.",
+      "tiers": {
+        "1": ["Degree"],
+        "2": ["Radian"],
+        "4": ["Gradian|Gon|Grad"],
+        "5": ["Turn|Revolution", "Arcminute|Minute of arc", "Arcsecond|Second of arc", "Mil", "Quadrant"],
+        "6": ["Sextant"]
+      }
+    },
+    {
+      "id": "log-chess-piece-that-can-move-diagonally",
+      "difficulty": "medium",
+      "prompt": "Name a chess piece that can move diagonally",
+      "explanation": "Some pieces move diagonally always, others only sometimes.",
+      "tiers": {
+        "1": ["Bishop", "Queen"],
+        "3": ["King"],
+        "6": ["Pawn"]
+      }
+    },
+    {
+      "id": "log-letter-used-for-one-of-the-seven-tetris-pieces",
+      "difficulty": "easy",
+      "prompt": "Name a letter used for one of the seven Tetris pieces",
+      "explanation": "Each falling piece is made of four squares and nicknamed after a letter.",
+      "tiers": {
+        "1": ["L", "I"],
+        "2": ["T"],
+        "3": ["O", "Z"],
+        "4": ["S"],
+        "6": ["J"]
+      }
+    },
+    {
+      "id": "log-english-word-that-is-also-an-animal-and-a-verb",
+      "difficulty": "medium",
+      "prompt": "Name an English word that is also an animal and a verb",
+      "explanation": "You can badger, hound or ferret; all are animals too.",
+      "tiers": {
+        "1": ["Duck", "Fly", "Dog"],
+        "2": ["Bear", "Fish"],
+        "3": ["Bug", "Horse", "Badger"],
+        "4": ["Hound", "Ferret", "Parrot", "Wolf", "Pig"],
+        "5": ["Cow", "Hawk", "Crane", "Seal", "Monkey", "Snake", "Worm", "Rat", "Ape", "Buffalo", "Weasel", "Squirrel", "Clam", "Lark", "Skunk", "Gull", "Louse", "Crow", "Swan", "Fox", "Rabbit", "Carp", "Quail", "Steer", "Kid", "Beaver", "Hog", "Slug", "Snail", "Ram", "Shark", "Whale", "Yak", "Cat"],
+        "6": ["Grouse"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "category": "oddities",
+  "questions": [
+    {
+      "id": "odd-mammal-that-lays-eggs",
+      "difficulty": "easy",
+      "prompt": "Name a mammal that lays eggs",
+      "explanation": "Only the platypus and the echidnas, together called monotremes, lay eggs.",
+      "tiers": {
+        "1": ["Platypus|Duck billed platypus"],
+        "3": ["Echidna|Spiny anteater"],
+        "5": ["Short-beaked echidna", "Long-beaked echidna", "Western long-beaked echidna", "Eastern long-beaked echidna"],
+        "6": ["Sir David's long-beaked echidna|Attenborough's echidna"]
+      }
+    },
+    {
+      "id": "odd-food-that-is-botanically-a-berry",
+      "difficulty": "medium",
+      "prompt": "Name a food that is botanically a berry",
+      "explanation": "Bananas and tomatoes are berries to a botanist; strawberries and raspberries are not.",
+      "tiers": {
+        "1": ["Tomato", "Banana"],
+        "2": ["Grape"],
+        "3": ["Blueberry", "Kiwi|Kiwifruit"],
+        "4": ["Aubergine|Eggplant|Brinjal", "Watermelon", "Avocado", "Cranberry"],
+        "5": ["Cucumber", "Pumpkin", "Chilli|Chili|Chilli pepper", "Pepper|Capsicum|Bell pepper", "Orange", "Lemon", "Papaya", "Guava", "Pomegranate", "Persimmon", "Gooseberry", "Currant|Blackcurrant|Redcurrant", "Melon", "Squash", "Courgette|Zucchini", "Lime", "Grapefruit", "Passion fruit", "Goji", "Kumquat"],
+        "6": ["Date"]
+      }
+    },
+    {
+      "id": "odd-animal-that-can-change-colour",
+      "difficulty": "easy",
+      "prompt": "Name an animal that can change colour",
+      "explanation": "Some change to hide, some to signal and some with the seasons.",
+      "tiers": {
+        "1": ["Chameleon"],
+        "2": ["Octopus"],
+        "3": ["Squid", "Cuttlefish"],
+        "4": ["Flounder|Flatfish", "Arctic fox", "Seahorse", "Tree frog", "Anole"],
+        "5": ["Stoat|Ermine", "Snowshoe hare|Arctic hare", "Crab spider", "Ptarmigan", "Frogfish", "Mimic octopus", "Grouper", "Panther chameleon", "Scorpion fish"],
+        "6": ["Golden tortoise beetle"]
+      }
+    },
+    {
+      "id": "odd-animal-that-can-regrow-a-lost-body-part",
+      "difficulty": "easy",
+      "prompt": "Name an animal that can regrow a lost body part",
+      "explanation": "Regeneration ranges from a lizard's tail to a flatworm's whole body.",
+      "tiers": {
+        "1": ["Lizard", "Starfish|Sea star"],
+        "2": ["Salamander", "Axolotl"],
+        "3": ["Gecko", "Crab"],
+        "4": ["Octopus", "Spider", "Planarian|Flatworm", "Sea cucumber", "Earthworm", "Newt"],
+        "5": ["Deer", "Zebrafish", "Lobster", "Hydra", "Sponge", "Frog", "Crayfish", "Shrimp", "Brittle star", "Conch", "Stick insect", "Sea urchin", "Jellyfish", "Skink", "Iguana", "Scorpion"],
+        "6": ["African spiny mouse|Spiny mouse"]
+      }
+    },
+    {
+      "id": "odd-flightless-bird",
+      "difficulty": "easy",
+      "prompt": "Name a flightless bird",
+      "explanation": "Flight is expensive, so birds without predators often gave it up.",
+      "tiers": {
+        "1": ["Ostrich", "Penguin"],
+        "2": ["Emu", "Kiwi"],
+        "3": ["Dodo"],
+        "4": ["Cassowary", "Rhea"],
+        "5": ["Kakapo", "Moa", "Great auk", "Elephant bird", "Weka", "Steamer duck", "Flightless cormorant|Galapagos cormorant", "Inaccessible Island rail", "Guam rail", "Tasmanian nativehen"],
+        "6": ["Takahe"]
+      }
+    },
+    {
+      "id": "odd-venomous-mammal",
+      "difficulty": "hard",
+      "prompt": "Name a venomous mammal",
+      "explanation": "Venom is very rare among mammals.",
+      "tiers": {
+        "1": ["Platypus"],
+        "3": ["Shrew"],
+        "4": ["Slow loris", "Solenodon"],
+        "5": ["Water shrew|Eurasian water shrew", "Mole|European mole", "Northern short-tailed shrew", "Mediterranean water shrew", "Hispaniolan solenodon"],
+        "6": ["Cuban solenodon"]
+      }
+    },
+    {
+      "id": "odd-animal-that-can-sleep-or-doze-standing-up",
+      "difficulty": "easy",
+      "prompt": "Name an animal that can sleep or doze standing up",
+      "explanation": "Locking leg joints let some large animals rest on their feet.",
+      "tiers": {
+        "1": ["Horse"],
+        "2": ["Giraffe", "Cow"],
+        "3": ["Elephant", "Flamingo"],
+        "4": ["Zebra"],
+        "5": ["Rhinoceros|Rhino", "Donkey", "Bison", "Mule", "Ox", "Emu", "Deer", "Reindeer", "Camel"],
+        "6": ["Moose"]
+      }
+    },
+    {
+      "id": "odd-animal-whose-young-is-called-a-joey",
+      "difficulty": "medium",
+      "prompt": "Name an animal whose young is called a joey",
+      "explanation": "Joey is the usual name for a baby marsupial.",
+      "tiers": {
+        "1": ["Kangaroo"],
+        "2": ["Koala"],
+        "3": ["Wallaby"],
+        "4": ["Possum", "Wombat"],
+        "5": ["Opossum", "Sugar glider", "Tasmanian devil", "Quokka", "Bandicoot", "Bilby", "Tree kangaroo", "Wallaroo", "Dunnart", "Quoll", "Potoroo", "Bettong"],
+        "6": ["Numbat"]
+      }
+    },
+    {
+      "id": "odd-animal-with-blue-blood",
+      "difficulty": "medium",
+      "prompt": "Name an animal with blue blood",
+      "explanation": "Many molluscs and arthropods carry oxygen with copper-based haemocyanin, which turns blue.",
+      "tiers": {
+        "1": ["Horseshoe crab", "Octopus"],
+        "3": ["Squid"],
+        "4": ["Crab", "Lobster", "Spider"],
+        "5": ["Cuttlefish", "Snail", "Scorpion", "Shrimp", "Crayfish", "Slug", "Clam", "Prawn", "Krill", "Tarantula"],
+        "6": ["Nautilus"]
+      }
+    },
+    {
+      "id": "odd-animal-that-glows-in-the-dark-by-itself",
+      "difficulty": "easy",
+      "prompt": "Name an animal that glows in the dark by itself",
+      "explanation": "Bioluminescence is especially common in the deep sea.",
+      "tiers": {
+        "1": ["Firefly", "Jellyfish"],
+        "2": ["Anglerfish", "Glow-worm"],
+        "4": ["Squid"],
+        "5": ["Lanternfish", "Dinoflagellate|Plankton", "Click beetle", "Millipede", "Sea pen", "Comb jelly", "Hatchetfish", "Dragonfish", "Siphonophore", "Lantern shark", "Cookiecutter shark", "Flashlight fish", "Krill", "Brittle star", "Vampire squid"],
+        "6": ["Railroad worm"]
+      }
+    },
+    {
+      "id": "odd-food-or-drink-made-with-fermentation",
+      "difficulty": "easy",
+      "prompt": "Name a food or drink made with fermentation",
+      "explanation": "Yeasts and bacteria transform many everyday foods.",
+      "tiers": {
+        "1": ["Bread", "Yogurt|Yoghurt|Curd"],
+        "2": ["Beer", "Wine", "Cheese"],
+        "3": ["Kimchi", "Sauerkraut", "Soy sauce", "Kombucha"],
+        "4": ["Vinegar", "Miso", "Kefir", "Idli", "Dosa", "Sourdough", "Pickles"],
+        "5": ["Tempeh", "Chocolate", "Coffee", "Salami", "Fish sauce", "Sake", "Natto", "Cider", "Mead", "Injera", "Dhokla", "Kanji", "Kvass", "Garri", "Tabasco|Hot sauce", "Worcestershire sauce", "Lassi", "Buttermilk", "Kumis", "Pulque", "Tepache", "Ayran"],
+        "6": ["Surstromming"]
+      }
+    },
+    {
+      "id": "odd-animal-that-hibernates-or-becomes-dormant-in-winter",
+      "difficulty": "easy",
+      "prompt": "Name an animal that hibernates or becomes dormant in winter",
+      "explanation": "Hibernators slow their heart and breathing to save energy.",
+      "tiers": {
+        "1": ["Bear"],
+        "2": ["Hedgehog", "Bat"],
+        "3": ["Groundhog|Woodchuck", "Dormouse", "Squirrel|Ground squirrel"],
+        "4": ["Frog", "Snake", "Turtle|Tortoise", "Marmot", "Chipmunk"],
+        "5": ["Hamster", "Toad", "Lizard", "Fat-tailed dwarf lemur|Lemur", "Echidna", "Bumblebee", "Ladybird|Ladybug", "Snail", "Skunk", "Raccoon", "Prairie dog", "Butterfly", "Wasp", "Badger"],
+        "6": ["Poorwill"]
+      }
+    },
+    {
+      "id": "odd-animal-famous-for-long-distance-migration",
+      "difficulty": "easy",
+      "prompt": "Name an animal famous for long-distance migration",
+      "explanation": "Some animals travel thousands of kilometres every year.",
+      "tiers": {
+        "1": ["Arctic tern", "Monarch butterfly|Butterfly", "Salmon"],
+        "2": ["Humpback whale|Whale"],
+        "3": ["Wildebeest", "Caribou|Reindeer", "Goose|Geese", "Swallow"],
+        "4": ["Sea turtle|Turtle", "Crane", "Stork"],
+        "5": ["Eel", "Bar-tailed godwit|Godwit", "Elephant seal", "Grey whale|Gray whale", "Shearwater", "Great white shark", "Locust", "Tuna", "Cuckoo", "Swift", "Flamingo", "Amur falcon", "Siberian crane"],
+        "6": ["Globe skimmer dragonfly|Dragonfly"]
+      }
+    },
+    {
+      "id": "odd-animal-known-to-use-tools",
+      "difficulty": "medium",
+      "prompt": "Name an animal known to use tools",
+      "explanation": "Tool use was once thought to be uniquely human.",
+      "tiers": {
+        "1": ["Chimpanzee|Chimp"],
+        "2": ["Crow|New Caledonian crow", "Orangutan"],
+        "3": ["Octopus", "Sea otter", "Gorilla"],
+        "4": ["Dolphin", "Elephant", "Capuchin"],
+        "5": ["Parrot|Cockatoo", "Macaque", "Raven", "Egyptian vulture", "Archerfish", "Bonobo", "Badger", "Crocodile|Alligator", "Wrasse|Tuskfish", "Ant", "Wasp", "Green heron|Heron", "Rook", "Jay", "Cow"],
+        "6": ["Woodpecker finch"]
+      }
+    },
+    {
+      "id": "odd-phobia-by-its-phobia-name",
+      "difficulty": "medium",
+      "prompt": "Name a phobia by its \"-phobia\" name",
+      "explanation": "The suffix comes from the Greek word for fear.",
+      "tiers": {
+        "1": ["Arachnophobia", "Claustrophobia"],
+        "2": ["Acrophobia", "Agoraphobia"],
+        "3": ["Aerophobia", "Hydrophobia|Aquaphobia", "Xenophobia"],
+        "4": ["Trypophobia", "Nyctophobia", "Triskaidekaphobia"],
+        "5": ["Ophidiophobia", "Glossophobia", "Cynophobia", "Mysophobia|Germophobia", "Nomophobia", "Coulrophobia", "Hippopotomonstrosesquippedaliophobia", "Ailurophobia", "Thanatophobia", "Astraphobia", "Entomophobia", "Trypanophobia", "Haemophobia|Hemophobia", "Autophobia", "Pyrophobia", "Ornithophobia", "Zoophobia", "Emetophobia", "Gamophobia"],
+        "6": ["Pogonophobia"]
+      }
+    },
+    {
+      "id": "odd-collective-noun-for-a-group-of-animals",
+      "difficulty": "medium",
+      "prompt": "Name a collective noun for a group of animals",
+      "explanation": "English has colourful names such as a murder of crows.",
+      "tiers": {
+        "1": ["Herd", "Flock", "Pack"],
+        "2": ["Pride", "School", "Swarm"],
+        "3": ["Pod", "Murder", "Colony"],
+        "4": ["Gaggle", "Troop", "Parliament"],
+        "5": ["Flamboyance", "Murmuration", "Shoal", "Litter", "Brood", "Caravan", "Tower", "Crash", "Unkindness", "Smack", "Mob", "Prickle", "Shrewdness", "Bloat", "Business", "Ostentation", "Convocation", "Charm", "Dazzle|Zeal", "Leap", "Ambush", "Wisdom", "Conspiracy", "Cackle", "Embarrassment", "Congregation", "Bask", "Knot", "Army", "Quiver", "Exaltation", "Clowder", "Kindle", "Drove", "Sounder", "Cete", "Skulk", "Paddling", "Raft", "Cloud", "Nest", "Kennel", "Bevy", "Fluther"],
+        "6": ["Implausibility"]
+      }
+    },
+    {
+      "id": "odd-animal-whose-baby-is-called-a-kit",
+      "difficulty": "medium",
+      "prompt": "Name an animal whose baby is called a kit",
+      "explanation": "\"Kit\" is shorthand for kitten and is used for several small mammals.",
+      "tiers": {
+        "1": ["Rabbit", "Fox"],
+        "2": ["Beaver"],
+        "3": ["Ferret", "Skunk", "Squirrel"],
+        "4": ["Raccoon"],
+        "5": ["Weasel", "Mink", "Badger", "Muskrat", "Cougar", "Marten", "Otter"],
+        "6": ["Polecat"]
+      }
+    },
+    {
+      "id": "odd-animal-whose-baby-is-called-a-calf",
+      "difficulty": "easy",
+      "prompt": "Name an animal whose baby is called a calf",
+      "explanation": "Calf is not just for cattle.",
+      "tiers": {
+        "1": ["Cow", "Elephant"],
+        "2": ["Whale"],
+        "3": ["Giraffe", "Dolphin", "Buffalo"],
+        "4": ["Hippopotamus|Hippo", "Rhinoceros|Rhino", "Camel", "Deer"],
+        "5": ["Moose", "Bison", "Reindeer", "Yak", "Manatee", "Antelope", "Elk", "Walrus", "Eland", "Gnu|Wildebeest", "Porpoise"],
+        "6": ["Dugong"]
+      }
+    },
+    {
+      "id": "odd-animal-whose-baby-is-called-a-cub",
+      "difficulty": "easy",
+      "prompt": "Name an animal whose baby is called a cub",
+      "explanation": "Cubs are usually young meat-eaters.",
+      "tiers": {
+        "1": ["Lion", "Bear"],
+        "2": ["Tiger"],
+        "3": ["Fox", "Panda", "Wolf", "Leopard"],
+        "4": ["Cheetah", "Polar bear"],
+        "5": ["Jaguar", "Hyena", "Badger", "Raccoon", "Lynx", "Puma|Cougar", "Otter"],
+        "6": ["Shark"]
+      }
+    },
+    {
+      "id": "odd-animal-other-than-a-human-that-has-fingerprint-like-ridges",
+      "difficulty": "hard",
+      "prompt": "Name an animal other than a human that has fingerprint-like ridges",
+      "explanation": "A koala's prints are remarkably similar to ours.",
+      "tiers": {
+        "1": ["Koala"],
+        "2": ["Chimpanzee|Chimp"],
+        "3": ["Gorilla", "Monkey"],
+        "4": ["Orangutan"],
+        "5": ["Bonobo"],
+        "6": ["Gibbon"]
+      }
+    },
+    {
+      "id": "odd-creature-often-called-a-living-fossil",
+      "difficulty": "medium",
+      "prompt": "Name a creature often called a living fossil",
+      "explanation": "The label is given to species that look much like their ancient relatives.",
+      "tiers": {
+        "1": ["Coelacanth", "Crocodile"],
+        "2": ["Horseshoe crab"],
+        "3": ["Nautilus", "Tuatara", "Cockroach"],
+        "4": ["Lungfish", "Sturgeon", "Ginkgo"],
+        "5": ["Platypus", "Opossum", "Shark", "Dawn redwood|Metasequoia", "Cycad", "Aardvark", "Triops|Tadpole shrimp", "Frilled shark", "Goblin shark", "Okapi", "Red panda", "Hoatzin", "Purple frog", "Monito del monte", "Vampire squid"],
+        "6": ["Wollemi pine"]
+      }
+    },
+    {
+      "id": "odd-animal-that-can-breathe-through-its-skin",
+      "difficulty": "medium",
+      "prompt": "Name an animal that can breathe through its skin",
+      "explanation": "Thin, moist skin lets oxygen pass straight into the blood.",
+      "tiers": {
+        "1": ["Frog"],
+        "2": ["Earthworm|Worm"],
+        "3": ["Salamander", "Toad"],
+        "4": ["Axolotl", "Newt"],
+        "5": ["Leech", "Sea snake", "Turtle", "Lungless salamander", "Caecilian", "Flatworm", "Jellyfish", "Eel", "Sea cucumber", "Mudskipper"],
+        "6": ["Julia Creek dunnart"]
+      }
+    },
+    {
+      "id": "odd-animal-that-can-survive-being-frozen-or-extreme-cold-by-freezing",
+      "difficulty": "hard",
+      "prompt": "Name an animal that can survive being frozen or extreme cold by freezing",
+      "explanation": "A few animals use natural antifreeze to get through winter.",
+      "tiers": {
+        "1": ["Tardigrade|Water bear"],
+        "2": ["Wood frog"],
+        "4": ["Arctic woolly bear|Woolly bear caterpillar|Woolly bear"],
+        "5": ["Painted turtle", "Siberian salamander", "Grey tree frog|Gray tree frog", "Alpine weta|Weta", "Antarctic nematode|Nematode", "Belgica antarctica|Antarctic midge", "Red flat bark beetle", "Rotifer", "Box turtle"],
+        "6": ["Spring peeper"]
+      }
+    },
+    {
+      "id": "odd-famous-discovery-or-invention-that-happened-by-accident",
+      "difficulty": "medium",
+      "prompt": "Name a famous discovery or invention that happened by accident",
+      "explanation": "Serendipity has a distinguished record in science.",
+      "tiers": {
+        "1": ["Penicillin", "Microwave oven|Microwave"],
+        "2": ["X-rays", "Post-it Note|Sticky notes|Post it"],
+        "3": ["Teflon", "Superglue", "Velcro"],
+        "4": ["Saccharin|Artificial sweetener", "Slinky", "Vulcanised rubber|Vulcanized rubber", "Potato chips|Crisps"],
+        "5": ["Safety glass", "Silly Putty", "Radioactivity", "Popsicle|Ice lolly", "Corn flakes", "Pacemaker", "Mauveine|Mauve", "Viagra", "LSD", "Play-Doh", "Chocolate chip cookie", "Scotchgard", "Smoke detector", "Stainless steel", "Kevlar", "Inkjet printer", "Matches"],
+        "6": ["Cosmic microwave background"]
+      }
+    },
+    {
+      "id": "odd-food-that-keeps-almost-indefinitely-if-stored-well",
+      "difficulty": "medium",
+      "prompt": "Name a food that keeps almost indefinitely if stored well",
+      "explanation": "With little water or plenty of sugar, salt or acid, microbes struggle to grow.",
+      "tiers": {
+        "1": ["Honey"],
+        "2": ["Salt", "Sugar", "Rice|White rice"],
+        "3": ["Vinegar"],
+        "4": ["Dried beans|Beans|Lentils", "Spirits|Alcohol|Whisky|Vodka"],
+        "5": ["Soy sauce", "Vanilla extract", "Maple syrup", "Ghee", "Cornstarch|Cornflour", "Instant coffee", "Dried pasta|Pasta", "Molasses", "Pemmican", "Jaggery", "Powdered milk", "Baking soda"],
+        "6": ["Hardtack"]
+      }
+    },
+    {
+      "id": "odd-animal-that-is-highly-resistant-to-snake-venom",
+      "difficulty": "hard",
+      "prompt": "Name an animal that is highly resistant to snake venom",
+      "explanation": "Some predators have evolved proteins that neutralise toxins.",
+      "tiers": {
+        "1": ["Mongoose"],
+        "2": ["Honey badger"],
+        "3": ["Opossum"],
+        "4": ["Hedgehog"],
+        "5": ["King snake", "Pig", "Ground squirrel", "Skunk", "Eel", "Moray eel"],
+        "6": ["Woodrat"]
+      }
+    },
+    {
+      "id": "odd-carnivorous-plant",
+      "difficulty": "medium",
+      "prompt": "Name a carnivorous plant",
+      "explanation": "These plants trap insects to get nitrogen that poor soils lack.",
+      "tiers": {
+        "1": ["Venus flytrap"],
+        "2": ["Pitcher plant"],
+        "4": ["Sundew"],
+        "5": ["Bladderwort", "Butterwort", "Cobra lily", "Nepenthes", "Sarracenia", "Roridula", "Corkscrew plant", "Dewy pine", "Trigger plant", "Brocchinia", "Byblis", "Triphyophyllum", "Australian pitcher plant|Cephalotus"],
+        "6": ["Waterwheel plant"]
+      }
+    },
+    {
+      "id": "odd-animal-often-said-to-mate-for-life",
+      "difficulty": "medium",
+      "prompt": "Name an animal often said to mate for life",
+      "explanation": "Lifelong pairs are unusual in nature, and not always strictly faithful.",
+      "tiers": {
+        "1": ["Swan", "Penguin"],
+        "2": ["Wolf"],
+        "3": ["Albatross", "Beaver"],
+        "4": ["Gibbon", "Bald eagle", "Crane"],
+        "5": ["Seahorse", "Barn owl", "Prairie vole", "Turtle dove|Dove", "French angelfish|Angelfish", "Termite", "Macaw", "Sandhill crane", "Atlantic puffin|Puffin", "Condor", "Coyote", "Dik-dik", "Goose", "Vulture", "Hornbill", "Sarus crane"],
+        "6": ["Shingleback skink"]
+      }
+    },
+    {
+      "id": "odd-animal-where-the-male-carries-or-looks-after-the-eggs",
+      "difficulty": "hard",
+      "prompt": "Name an animal where the male carries or looks after the eggs",
+      "explanation": "Role reversals are most common among fish and frogs.",
+      "tiers": {
+        "1": ["Seahorse"],
+        "3": ["Emperor penguin|Penguin"],
+        "4": ["Pipefish"],
+        "5": ["Seadragon|Sea dragon", "Darwin's frog", "Midwife toad", "Arowana", "Cardinalfish", "Jawfish", "Rhea", "Emu", "Stickleback", "Clownfish", "Kiwi", "Jacana", "Poison dart frog", "Cassowary"],
+        "6": ["Giant water bug"]
+      }
+    },
+    {
+      "id": "odd-creature-that-can-live-for-more-than-100-years",
+      "difficulty": "medium",
+      "prompt": "Name a creature that can live for more than 100 years",
+      "explanation": "A few animals easily outlive people.",
+      "tiers": {
+        "1": ["Giant tortoise|Tortoise"],
+        "2": ["Greenland shark", "Bowhead whale"],
+        "3": ["Tuatara", "Koi", "Human|Humans|People"],
+        "4": ["Ocean quahog|Clam", "Jellyfish|Immortal jellyfish"],
+        "5": ["Sturgeon", "Red sea urchin|Sea urchin", "Coral", "Glass sponge|Sponge", "Rougheye rockfish|Rockfish", "Orange roughy", "Lobster", "Freshwater pearl mussel|Mussel", "Tubeworm", "Warty oreo"],
+        "6": ["Olm"]
+      }
+    },
+    {
+      "id": "odd-creature-with-fish-or-bear-in-its-name-that-is-not-one",
+      "difficulty": "easy",
+      "prompt": "Name a creature with \"fish\" or \"bear\" in its name that is not one",
+      "explanation": "Names can mislead: a starfish is no fish and a koala bear is no bear.",
+      "tiers": {
+        "1": ["Starfish", "Jellyfish"],
+        "2": ["Koala bear|Koala"],
+        "3": ["Cuttlefish", "Silverfish", "Crayfish"],
+        "4": ["Shellfish", "Water bear|Tardigrade"],
+        "5": ["Woolly bear", "Bearcat|Binturong", "Blackfish|Pilot whale"],
+        "6": ["Ant bear|Anteater|Aardvark"]
+      }
+    },
+    {
+      "id": "odd-nut-that-is-not-a-nut-to-a-botanist",
+      "difficulty": "medium",
+      "prompt": "Name a nut that is not a nut to a botanist",
+      "explanation": "True botanical nuts include hazelnuts, chestnuts and acorns.",
+      "tiers": {
+        "1": ["Peanut|Groundnut", "Almond"],
+        "2": ["Cashew"],
+        "3": ["Coconut", "Walnut"],
+        "4": ["Pistachio"],
+        "5": ["Brazil nut", "Pecan", "Pine nut", "Macadamia", "Nutmeg", "Kola nut", "Shea nut", "Betel nut|Areca nut"],
+        "6": ["Tiger nut"]
+      }
+    },
+    {
+      "id": "odd-animal-that-can-run-or-walk-on-water",
+      "difficulty": "medium",
+      "prompt": "Name an animal that can run or walk on water",
+      "explanation": "Surface tension or sheer speed keeps them on top.",
+      "tiers": {
+        "1": ["Basilisk lizard|Basilisk|Jesus lizard"],
+        "2": ["Water strider|Pond skater"],
+        "3": ["Fishing spider|Raft spider"],
+        "4": ["Grebe|Western grebe"],
+        "5": ["Gecko", "Mosquito", "Velvet water bug|Water treader", "Storm petrel", "Duck", "Swan", "Pygmy gecko", "Dolphin"],
+        "6": ["Water measurer"]
+      }
+    },
+    {
+      "id": "odd-animal-that-uses-echolocation",
+      "difficulty": "easy",
+      "prompt": "Name an animal that uses echolocation",
+      "explanation": "Echolocating animals build a picture of the world from returning sound.",
+      "tiers": {
+        "1": ["Bat", "Dolphin"],
+        "2": ["Whale|Sperm whale"],
+        "4": ["Porpoise", "Orca|Killer whale"],
+        "5": ["Shrew", "Beluga", "Narwhal", "Oilbird", "Swiftlet", "Tenrec", "Soft-furred tree mouse|Vietnamese pygmy dormouse", "Aye-aye"],
+        "6": ["Human"]
+      }
+    },
+    {
+      "id": "odd-animal-with-more-than-two-eyes",
+      "difficulty": "medium",
+      "prompt": "Name an animal with more than two eyes",
+      "explanation": "Spiders usually have eight; scallops can have around two hundred.",
+      "tiers": {
+        "1": ["Spider"],
+        "2": ["Scorpion", "Bee|Honeybee"],
+        "3": ["Scallop", "Fly|Housefly"],
+        "4": ["Dragonfly", "Box jellyfish", "Praying mantis|Mantis"],
+        "5": ["Horseshoe crab", "Grasshopper", "Ant", "Wasp", "Jumping spider", "Flatworm", "Starfish", "Tuatara", "Cockroach", "Locust", "Cicada", "Cricket", "Clam"],
+        "6": ["Chiton"]
+      }
+    },
+    {
+      "id": "odd-body-of-water-called-a-sea-that-is-really-a-lake",
+      "difficulty": "hard",
+      "prompt": "Name a body of water called a sea that is really a lake",
+      "explanation": "Some \"seas\" are landlocked and fit the definition of a lake.",
+      "tiers": {
+        "1": ["Dead Sea"],
+        "2": ["Caspian Sea|Caspian"],
+        "3": ["Sea of Galilee|Galilee"],
+        "4": ["Aral Sea|Aral"],
+        "6": ["Salton Sea|Salton"]
+      }
+    },
+    {
+      "id": "odd-country-whose-national-flag-shows-an-animal",
+      "difficulty": "hard",
+      "prompt": "Name a country whose national flag shows an animal",
+      "explanation": "Eagles, lions and birds appear on several flags.",
+      "tiers": {
+        "1": ["Mexico", "Bhutan", "Sri Lanka"],
+        "2": ["Albania", "Egypt"],
+        "3": ["Uganda", "Montenegro", "Serbia", "Wales"],
+        "4": ["Kiribati", "Papua New Guinea", "Zambia", "Zimbabwe", "Ecuador"],
+        "5": ["Dominica", "Moldova", "Kazakhstan", "Guatemala", "Spain", "Bolivia", "Croatia", "Fiji"],
+        "6": ["Andorra"]
+      }
+    },
+    {
+      "id": "odd-country-that-drives-on-the-left",
+      "difficulty": "medium",
+      "prompt": "Name a country that drives on the left",
+      "explanation": "About a third of the world's people live in left-driving countries.",
+      "tiers": {
+        "1": ["United Kingdom|UK|Britain|England", "India", "Japan", "Australia"],
+        "2": ["New Zealand", "South Africa", "Thailand"],
+        "3": ["Ireland", "Pakistan", "Indonesia", "Malaysia", "Singapore", "Sri Lanka", "Kenya"],
+        "4": ["Bangladesh", "Nepal", "Jamaica", "Cyprus", "Malta", "Tanzania", "Uganda"],
+        "5": ["Zimbabwe", "Zambia", "Namibia", "Botswana", "Mauritius", "Trinidad and Tobago|Trinidad", "Barbados", "Bahamas", "Fiji", "Bhutan", "Mozambique", "Malawi", "Hong Kong", "Lesotho", "Eswatini|Swaziland", "Seychelles", "Samoa", "Tonga", "Papua New Guinea", "Solomon Islands", "Brunei", "East Timor|Timor-Leste", "Maldives", "Guyana", "Antigua and Barbuda|Antigua", "Dominica", "Grenada", "Saint Kitts and Nevis|Saint Kitts", "Saint Lucia", "Saint Vincent and the Grenadines|Saint Vincent", "Kiribati", "Tuvalu", "Nauru"],
+        "6": ["Suriname"]
+      }
+    },
+    {
+      "id": "odd-country-with-no-permanent-rivers",
+      "difficulty": "hard",
+      "prompt": "Name a country with no permanent rivers",
+      "explanation": "Desert states and small islands often lack a single permanent river.",
+      "tiers": {
+        "1": ["Saudi Arabia"],
+        "2": ["Vatican City|Vatican", "Maldives"],
+        "3": ["Qatar", "Kuwait", "Bahrain", "United Arab Emirates|UAE"],
+        "4": ["Monaco", "Malta", "Oman", "Yemen", "Libya"],
+        "5": ["Kiribati", "Nauru", "Tuvalu", "Tonga", "Bahamas"],
+        "6": ["Marshall Islands"]
+      }
+    },
+    {
+      "id": "odd-country-without-a-standing-army",
+      "difficulty": "hard",
+      "prompt": "Name a country without a standing army",
+      "explanation": "Several states rely on police forces or agreements with neighbours.",
+      "tiers": {
+        "1": ["Costa Rica", "Iceland"],
+        "2": ["Vatican City|Vatican"],
+        "3": ["Panama"],
+        "4": ["Liechtenstein", "Andorra"],
+        "5": ["Mauritius", "Grenada", "Samoa", "Saint Lucia", "Kiribati", "Marshall Islands", "Micronesia", "Nauru", "Palau", "Saint Vincent and the Grenadines|Saint Vincent", "Solomon Islands", "Tuvalu", "Vanuatu"],
+        "6": ["Dominica"]
+      }
+    },
+    {
+      "id": "odd-animal-that-is-mostly-active-at-night",
+      "difficulty": "medium",
+      "prompt": "Name an animal that is mostly active at night",
+      "explanation": "Nocturnal animals often have large eyes or sharp hearing.",
+      "tiers": {
+        "1": ["Owl", "Bat"],
+        "2": ["Raccoon", "Hedgehog"],
+        "3": ["Fox", "Badger", "Koala", "Cat"],
+        "4": ["Moth", "Kiwi", "Aye-aye", "Possum", "Slow loris"],
+        "5": ["Leopard", "Hyena", "Porcupine", "Wombat", "Tarsier", "Gecko", "Skunk", "Pangolin", "Bushbaby|Galago", "Aardvark", "Ocelot", "Scorpion", "Firefly", "Frogmouth", "Nightjar", "Armadillo", "Opossum", "Civet", "Binturong", "Kakapo", "Loris"],
+        "6": ["Kinkajou"]
+      }
+    },
+    {
+      "id": "odd-animal-with-black-and-white-colouring",
+      "difficulty": "easy",
+      "prompt": "Name an animal with black and white colouring",
+      "explanation": "Stripes and patches can warn, hide or signal.",
+      "tiers": {
+        "1": ["Zebra", "Panda|Giant panda"],
+        "2": ["Penguin"],
+        "3": ["Skunk", "Cow", "Orca|Killer whale", "Dalmatian"],
+        "4": ["Badger", "Magpie"],
+        "5": ["Lemur|Ring-tailed lemur", "Puffin", "Tapir|Malayan tapir", "Colobus monkey|Colobus", "Indri", "Gentoo", "Magpie robin", "Pied wagtail", "Avocet", "Oystercatcher", "Black and white ruffed lemur", "Sifaka"],
+        "6": ["Okapi"]
+      }
+    },
+    {
+      "id": "odd-something-your-body-does-without-you-deciding-to",
+      "difficulty": "medium",
+      "prompt": "Name something your body does without you deciding to",
+      "explanation": "Reflexes and automatic functions keep us going without conscious effort.",
+      "tiers": {
+        "1": ["Breathing", "Blinking", "Heartbeat"],
+        "2": ["Sneezing", "Yawning"],
+        "3": ["Digestion", "Sweating", "Hiccups"],
+        "4": ["Shivering", "Coughing", "Goosebumps"],
+        "5": ["Blushing", "Knee jerk", "Gagging|Gag reflex", "Flinching", "Startle", "Hair growth", "Swallowing", "Crying", "Salivating", "Sleeping", "Dreaming", "Healing"],
+        "6": ["Pupil dilation"]
+      }
+    },
+    {
+      "id": "odd-animal-that-is-poisonous-to-touch-or-eat",
+      "difficulty": "medium",
+      "prompt": "Name an animal that is poisonous to touch or eat",
+      "explanation": "Poisonous animals harm you when touched or eaten; venomous ones inject toxins.",
+      "tiers": {
+        "1": ["Poison dart frog|Poison frog", "Pufferfish|Fugu|Blowfish"],
+        "3": ["Cane toad|Toad"],
+        "4": ["Monarch butterfly"],
+        "5": ["Newt|Rough-skinned newt", "Fire salamander|Salamander", "Pitohui", "Hawksbill turtle", "Blister beetle", "Ladybird|Ladybug", "Cinnabar moth", "Garden tiger moth", "Greenland shark", "Sea slug"],
+        "6": ["Golden mantella|Mantella"]
+      }
+    },
+    {
+      "id": "odd-animal-that-lives-in-a-colony-with-a-queen",
+      "difficulty": "medium",
+      "prompt": "Name an animal that lives in a colony with a queen",
+      "explanation": "Queens do the breeding while workers keep the colony running.",
+      "tiers": {
+        "1": ["Bee|Honeybee", "Ant"],
+        "2": ["Wasp", "Termite"],
+        "3": ["Naked mole rat|Mole rat"],
+        "4": ["Hornet", "Bumblebee"],
+        "5": ["Yellowjacket", "Damaraland mole rat", "Ambrosia beetle", "Leafcutter ant", "Stingless bee", "Fire ant", "Army ant"],
+        "6": ["Snapping shrimp"]
+      }
+    },
+    {
+      "id": "odd-animal-that-changes-form-as-it-grows-up",
+      "difficulty": "easy",
+      "prompt": "Name an animal that changes form as it grows up",
+      "explanation": "Metamorphosis turns larvae into very different adults.",
+      "tiers": {
+        "1": ["Butterfly", "Frog"],
+        "2": ["Moth", "Toad"],
+        "3": ["Ladybird|Ladybug", "Dragonfly", "Mosquito"],
+        "4": ["Fly", "Bee", "Beetle", "Salamander", "Newt"],
+        "5": ["Jellyfish", "Crab", "Ant", "Wasp", "Lobster", "Flounder", "Eel", "Starfish", "Cicada", "Lacewing", "Mayfly", "Sea urchin", "Silkworm"],
+        "6": ["Barnacle"]
+      }
+    },
+    {
+      "id": "odd-country-that-has-more-than-one-capital-city",
+      "difficulty": "hard",
+      "prompt": "Name a country that has more than one capital city",
+      "explanation": "Some states split government between two or more cities.",
+      "tiers": {
+        "1": ["South Africa"],
+        "2": ["Bolivia"],
+        "3": ["Netherlands|Holland", "Malaysia"],
+        "4": ["Sri Lanka"],
+        "5": ["Ivory Coast|Cote d'Ivoire", "Tanzania", "Chile", "Eswatini|Swaziland", "Burundi", "Montenegro", "Yemen"],
+        "6": ["Benin"]
+      }
+    },
+    {
+      "id": "odd-fruit-or-vegetable-that-is-about-90-percent-water-or-more",
+      "difficulty": "medium",
+      "prompt": "Name a fruit or vegetable that is about 90 percent water or more",
+      "explanation": "Some produce is barely more solid than a glass of water.",
+      "tiers": {
+        "1": ["Cucumber", "Watermelon"],
+        "2": ["Lettuce|Iceberg lettuce", "Celery"],
+        "3": ["Tomato"],
+        "4": ["Courgette|Zucchini", "Radish", "Strawberry"],
+        "5": ["Bell pepper|Pepper|Capsicum", "Cabbage", "Spinach", "Cauliflower", "Asparagus", "Pumpkin", "Cantaloupe|Muskmelon", "Mushroom", "Bottle gourd|Lauki", "Ash gourd|Winter melon", "Daikon", "Bok choy"],
+        "6": ["Chayote"]
+      }
+    },
+    {
+      "id": "odd-animal-that-can-sleep-with-half-its-brain-at-a-time",
+      "difficulty": "hard",
+      "prompt": "Name an animal that can sleep with half its brain at a time",
+      "explanation": "This lets an animal rest while still swimming, flying or watching for danger.",
+      "tiers": {
+        "1": ["Dolphin"],
+        "2": ["Duck"],
+        "3": ["Whale", "Seal|Fur seal"],
+        "4": ["Bird"],
+        "5": ["Frigatebird", "Manatee", "Sea lion", "Porpoise", "Beluga", "Chicken", "Pigeon", "Orca", "Iguana", "Crocodile"],
+        "6": ["Swift"]
+      }
+    },
+    {
+      "id": "odd-something-that-has-been-used-as-money",
+      "difficulty": "medium",
+      "prompt": "Name something that has been used as money",
+      "explanation": "Long before coins, people traded with all sorts of objects.",
+      "tiers": {
+        "1": ["Salt", "Shells|Cowrie shells|Cowries"],
+        "2": ["Gold", "Silver"],
+        "3": ["Cattle|Livestock|Cows"],
+        "4": ["Beads", "Tobacco", "Cocoa beans|Cacao", "Stones|Rai stones"],
+        "5": ["Tea|Tea bricks", "Rice", "Grain|Barley|Wheat", "Cigarettes", "Feathers", "Knives", "Spades", "Whale teeth", "Squirrel pelts|Pelts|Furs", "Cloth", "Pepper", "Wampum", "Dog teeth", "Iron bars", "Cigarette papers", "Mackerel"],
+        "6": ["Cheese|Parmesan"]
+      }
+    },
+    {
+      "id": "odd-unusual-natural-phenomenon",
+      "difficulty": "medium",
+      "prompt": "Name an unusual natural phenomenon",
+      "explanation": "Nature puts on some shows that look almost impossible.",
+      "tiers": {
+        "1": ["Aurora|Northern lights|Aurora borealis|Southern lights", "Eclipse|Solar eclipse|Lunar eclipse"],
+        "2": ["Rainbow", "Ball lightning"],
+        "3": ["Sun dog|Sundog", "Red tide", "Bioluminescent waves"],
+        "4": ["Moonbow", "Fire whirl|Fire tornado", "Waterspout", "Green flash"],
+        "5": ["Sailing stones", "Halo", "St Elmo's fire", "Light pillar", "Fairy circles", "Penitentes", "Ice circle", "Frost flower", "Snow roller|Snow donut", "Brinicle", "Fire rainbow|Circumhorizontal arc", "Mirage|Fata Morgana", "Brocken spectre", "Morning glory cloud", "Blood rain", "Firefall"],
+        "6": ["Catatumbo lightning"]
+      }
+    },
+    {
+      "id": "odd-animal-whose-name-contains-the-name-of-another-animal",
+      "difficulty": "easy",
+      "prompt": "Name an animal whose name contains the name of another animal",
+      "explanation": "Catfish, bullfrog and zebra shark all borrow from elsewhere in the zoo.",
+      "tiers": {
+        "1": ["Catfish", "Bullfrog"],
+        "2": ["Dogfish", "Elephant seal", "Tiger shark"],
+        "3": ["Lionfish", "Horsefly", "Zebrafish"],
+        "4": ["Bulldog", "Sheepdog", "Spider monkey", "Rabbitfish"],
+        "5": ["Cowbird", "Parrotfish", "Kingfisher", "Ant lion|Antlion", "Butterfly fish", "Toadfish", "Hogfish", "Goatfish", "Frogfish", "Bearcat", "Horse mackerel", "Seahorse", "Raccoon dog", "Leopard seal", "Wolf spider", "Crab spider", "Rat snake", "Cat shark", "Bull shark", "Cattle egret", "Anteater", "Deer mouse", "Flying fox", "Mole rat"],
+        "6": ["Elephant shrew"]
+      }
+    }
+  ]
+}

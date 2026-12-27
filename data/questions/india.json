@@ -1,0 +1,758 @@
+{
+  "category": "india",
+  "questions": [
+    {
+      "id": "ind-state-of-india",
+      "difficulty": "easy",
+      "prompt": "Name a state of India",
+      "explanation": "India has 28 states and 8 union territories.",
+      "tiers": {
+        "1": ["Maharashtra", "Gujarat", "Uttar Pradesh|UP"],
+        "2": ["Kerala", "Punjab", "Rajasthan", "Goa"],
+        "3": ["Tamil Nadu|TN", "Karnataka", "Bihar", "West Bengal|Bengal", "Assam", "Madhya Pradesh|MP"],
+        "4": ["Odisha|Orissa", "Telangana", "Andhra Pradesh|AP", "Haryana", "Himachal Pradesh|HP", "Uttarakhand|Uttaranchal", "Jharkhand", "Sikkim"],
+        "5": ["Chhattisgarh", "Tripura", "Meghalaya", "Manipur", "Nagaland", "Arunachal Pradesh|Arunachal"],
+        "6": ["Mizoram"]
+      }
+    },
+    {
+      "id": "ind-union-territory-of-india",
+      "difficulty": "medium",
+      "prompt": "Name a union territory of India",
+      "explanation": "There are eight union territories.",
+      "tiers": {
+        "1": ["Delhi|NCT of Delhi|New Delhi", "Chandigarh"],
+        "2": ["Jammu and Kashmir|J and K", "Puducherry|Pondicherry"],
+        "3": ["Ladakh"],
+        "4": ["Andaman and Nicobar Islands|Andaman and Nicobar|Andaman"],
+        "5": ["Lakshadweep"],
+        "6": ["Dadra and Nagar Haveli and Daman and Diu|Daman and Diu|Dadra and Nagar Haveli"]
+      }
+    },
+    {
+      "id": "ind-capital-city-of-an-indian-state",
+      "difficulty": "medium",
+      "prompt": "Name the capital city of an Indian state",
+      "explanation": "Some states have separate summer and winter capitals.",
+      "tiers": {
+        "1": ["Mumbai|Bombay", "Chennai|Madras", "Jaipur"],
+        "2": ["Kolkata|Calcutta", "Bengaluru|Bangalore", "Lucknow"],
+        "3": ["Hyderabad", "Patna", "Bhopal", "Thiruvananthapuram|Trivandrum", "Chandigarh"],
+        "4": ["Gandhinagar", "Shimla", "Dispur", "Ranchi", "Bhubaneswar", "Dehradun", "Panaji|Panjim"],
+        "5": ["Raipur", "Amaravati", "Gangtok", "Shillong", "Imphal", "Aizawl", "Kohima", "Agartala", "Nagpur", "Dharamshala|Dharamsala", "Gairsain|Bhararisain"],
+        "6": ["Itanagar"]
+      }
+    },
+    {
+      "id": "ind-one-of-indias-22-scheduled-languages",
+      "difficulty": "medium",
+      "prompt": "Name one of India's 22 scheduled languages",
+      "explanation": "The Eighth Schedule of the Constitution lists 22 languages.",
+      "tiers": {
+        "1": ["Hindi", "Tamil"],
+        "2": ["Bengali|Bangla", "Telugu", "Marathi", "Sanskrit"],
+        "3": ["Kannada", "Malayalam", "Gujarati", "Punjabi", "Urdu"],
+        "4": ["Assamese", "Odia|Oriya"],
+        "5": ["Kashmiri", "Konkani", "Sindhi", "Nepali", "Manipuri|Meitei", "Santali|Santhali", "Maithili", "Dogri"],
+        "6": ["Bodo"]
+      }
+    },
+    {
+      "id": "ind-classical-dance-form-of-india",
+      "difficulty": "medium",
+      "prompt": "Name a classical dance form of India",
+      "explanation": "The Sangeet Natak Akademi recognises eight; some lists add Chhau.",
+      "tiers": {
+        "1": ["Bharatanatyam|Bharatnatyam", "Kathak"],
+        "2": ["Kathakali", "Odissi"],
+        "3": ["Kuchipudi"],
+        "4": ["Mohiniyattam|Mohiniattam"],
+        "5": ["Manipuri", "Chhau"],
+        "6": ["Sattriya"]
+      }
+    },
+    {
+      "id": "ind-river-of-india",
+      "difficulty": "easy",
+      "prompt": "Name a river of India",
+      "explanation": "India's rivers are often honoured as sacred.",
+      "tiers": {
+        "1": ["Ganga|Ganges", "Yamuna"],
+        "2": ["Brahmaputra", "Indus|Sindhu", "Godavari"],
+        "3": ["Narmada", "Krishna", "Kaveri|Cauvery"],
+        "4": ["Tapti|Tapi", "Mahanadi", "Sutlej|Satluj", "Saraswati", "Sabarmati"],
+        "5": ["Chambal", "Gomti", "Jhelum", "Chenab", "Ravi", "Beas", "Periyar", "Teesta", "Kosi", "Betwa", "Son", "Ghaghara", "Gandak", "Vaigai", "Tungabhadra", "Bhima", "Penna|Pennar", "Subarnarekha", "Mahi", "Damodar", "Hooghly|Hugli", "Sharavati", "Netravati", "Mandovi", "Zuari", "Bharathappuzha|Nila", "Barak", "Lohit", "Dibang", "Alaknanda", "Bhagirathi", "Mandakini", "Shipra|Kshipra", "Indravati", "Musi"],
+        "6": ["Luni"]
+      }
+    },
+    {
+      "id": "ind-indian-festival",
+      "difficulty": "easy",
+      "prompt": "Name an Indian festival",
+      "explanation": "The festival calendar is one of the busiest in the world.",
+      "tiers": {
+        "1": ["Diwali|Deepavali", "Holi"],
+        "2": ["Eid|Eid al-Fitr|Eid ul-Fitr", "Navratri", "Christmas", "Dussehra|Vijayadashami"],
+        "3": ["Ganesh Chaturthi", "Durga Puja", "Raksha Bandhan|Rakhi", "Onam", "Pongal", "Makar Sankranti|Sankranti", "Janmashtami"],
+        "4": ["Baisakhi|Vaisakhi", "Lohri", "Chhath|Chhath Puja", "Bihu", "Karva Chauth", "Ugadi", "Gudi Padwa", "Maha Shivaratri|Shivratri", "Gurpurab|Guru Nanak Jayanti"],
+        "5": ["Ram Navami", "Mahavir Jayanti", "Buddha Purnima", "Muharram", "Teej", "Rath Yatra", "Bhai Dooj", "Vishu", "Vasant Panchami|Saraswati Puja", "Eid al-Adha|Bakrid", "Easter", "Good Friday", "Hornbill", "Losar", "Navroz|Nowruz", "Puthandu", "Chapchar Kut", "Wangala", "Ambubachi", "Hemis", "Pushkar Fair", "Hanuman Jayanti", "Dhanteras", "Govardhan Puja", "Kumbh Mela", "Sinjara", "Bathukamma", "Bonalu", "Sume-Gelirak"],
+        "6": ["Thrissur Pooram"]
+      }
+    },
+    {
+      "id": "ind-south-indian-dish",
+      "difficulty": "easy",
+      "prompt": "Name a South Indian dish",
+      "explanation": "South Indian cooking relies on rice, lentils, coconut and curry leaves.",
+      "tiers": {
+        "1": ["Dosa|Masala Dosa", "Idli", "Sambar|Sambhar"],
+        "2": ["Vada|Medu Vada", "Uttapam", "Biryani|Hyderabadi Biryani"],
+        "3": ["Rasam", "Appam", "Upma"],
+        "4": ["Puttu", "Pongal", "Payasam", "Curd rice", "Lemon rice", "Rava Dosa"],
+        "5": ["Avial", "Bisi Bele Bath", "Pesarattu", "Chettinad chicken", "Mysore Pak", "Idiyappam", "Parotta", "Paniyaram|Paddu", "Kootu", "Thoran", "Olan", "Set Dosa", "Akki Roti", "Ragi Mudde", "Gongura", "Pulihora|Tamarind rice", "Kozhukattai", "Adai", "Fish Moilee|Meen Moilee", "Erissery", "Kuzhambu", "Poriyal", "Holige|Obbattu"],
+        "6": ["Neer Dosa"]
+      }
+    },
+    {
+      "id": "ind-north-indian-dish",
+      "difficulty": "easy",
+      "prompt": "Name a North Indian dish",
+      "explanation": "North Indian food is famous for breads, dairy and tandoor cooking.",
+      "tiers": {
+        "1": ["Butter chicken|Murgh makhani", "Paneer Tikka", "Chole Bhature"],
+        "2": ["Dal Makhani", "Rajma|Rajma Chawal", "Naan", "Aloo Paratha|Paratha"],
+        "3": ["Palak Paneer", "Samosa", "Roti|Chapati", "Tandoori Chicken"],
+        "4": ["Rogan Josh", "Kadhi", "Chana Masala", "Sarson ka Saag|Saag", "Paneer Butter Masala", "Kofta|Malai Kofta"],
+        "5": ["Makki di Roti", "Dal Tadka", "Aloo Gobi", "Gajar ka Halwa", "Kulcha", "Pulao|Pulav", "Litti Chokha", "Baingan Bharta", "Dum Aloo", "Matar Paneer", "Shahi Paneer", "Poori|Puri", "Nihari", "Korma", "Seekh Kebab|Kebab", "Bedmi Puri", "Siddu", "Dal Baati Churma"],
+        "6": ["Gushtaba"]
+      }
+    },
+    {
+      "id": "ind-indian-sweet",
+      "difficulty": "easy",
+      "prompt": "Name an Indian sweet",
+      "explanation": "Mithai accompanies almost every Indian celebration.",
+      "tiers": {
+        "1": ["Gulab Jamun", "Jalebi", "Rasgulla|Rosogolla"],
+        "2": ["Laddu|Ladoo", "Barfi|Burfi", "Kaju Katli"],
+        "3": ["Rasmalai", "Kheer", "Halwa|Gajar Halwa"],
+        "4": ["Peda", "Mysore Pak", "Soan Papdi", "Modak", "Sandesh", "Kulfi"],
+        "5": ["Ghevar", "Petha", "Imarti", "Mishti Doi", "Shrikhand", "Payasam", "Malpua", "Kalakand", "Chum Chum", "Phirni", "Balushahi", "Sohan Halwa", "Bal Mithai", "Khaja", "Pongal", "Puran Poli", "Gujiya", "Rabri|Rabdi", "Basundi", "Milk cake", "Anarsa", "Thekua", "Dharwad Peda"],
+        "6": ["Chhena Poda"]
+      }
+    },
+    {
+      "id": "ind-indian-street-food",
+      "difficulty": "easy",
+      "prompt": "Name an Indian street food",
+      "explanation": "Every Indian city has its own street food stars.",
+      "tiers": {
+        "1": ["Pani Puri|Golgappa|Puchka", "Vada Pav", "Samosa"],
+        "2": ["Pav Bhaji", "Bhel Puri|Bhel", "Chaat"],
+        "3": ["Kachori", "Momos", "Pakora|Bhajiya|Bhaji"],
+        "4": ["Dahi Puri", "Sev Puri", "Aloo Tikki", "Kathi Roll|Frankie", "Poha"],
+        "5": ["Jhalmuri", "Dabeli", "Misal Pav", "Chole Kulche", "Egg Roll", "Ragda Pattice", "Bread Pakora", "Papri Chaat", "Dahi Vada|Dahi Bhalla", "Keema Pav", "Bun Maska", "Churmuri", "Ghugni", "Kala Khatta", "Gola|Chuski", "Lassi", "Jalebi Fafda|Fafda", "Mirchi Bajji", "Aloo Chaat"],
+        "6": ["Ram Ladoo"]
+      }
+    },
+    {
+      "id": "ind-spice-commonly-used-in-garam-masala",
+      "difficulty": "medium",
+      "prompt": "Name a spice commonly used in garam masala",
+      "explanation": "Recipes differ from kitchen to kitchen, but several spices are standard.",
+      "tiers": {
+        "1": ["Cumin|Jeera", "Coriander|Dhania", "Cardamom|Elaichi"],
+        "2": ["Cinnamon|Dalchini", "Clove|Laung"],
+        "3": ["Black pepper|Pepper|Peppercorn"],
+        "4": ["Bay leaf|Tej Patta", "Nutmeg|Jaiphal"],
+        "5": ["Mace|Javitri", "Fennel|Saunf", "Black cardamom|Badi Elaichi", "Star anise|Chakri Phool", "Dried ginger|Saunth", "Shahi jeera|Caraway", "Nagkesar"],
+        "6": ["Stone flower|Dagad Phool|Kalpasi"]
+      }
+    },
+    {
+      "id": "ind-mughal-emperor",
+      "difficulty": "medium",
+      "prompt": "Name a Mughal emperor",
+      "explanation": "Babur founded the dynasty in 1526.",
+      "tiers": {
+        "1": ["Akbar", "Shah Jahan"],
+        "2": ["Babur", "Humayun", "Aurangzeb"],
+        "3": ["Jahangir"],
+        "4": ["Bahadur Shah Zafar|Zafar|Bahadur Shah II"],
+        "5": ["Bahadur Shah I", "Farrukhsiyar", "Muhammad Shah", "Shah Alam II|Shah Alam", "Ahmad Shah Bahadur|Ahmad Shah", "Alamgir II", "Akbar II|Akbar Shah II", "Rafi ud-Darajat", "Shah Jahan II|Rafi ud-Daulah", "Shah Jahan III"],
+        "6": ["Jahandar Shah"]
+      }
+    },
+    {
+      "id": "ind-leader-or-hero-of-indias-freedom-struggle",
+      "difficulty": "easy",
+      "prompt": "Name a leader or hero of India's freedom struggle",
+      "explanation": "Millions took part in the long road to independence in 1947.",
+      "tiers": {
+        "1": ["Mahatma Gandhi|Gandhi|Mohandas Gandhi", "Bhagat Singh", "Subhas Chandra Bose|Netaji|Bose"],
+        "2": ["Jawaharlal Nehru|Nehru", "Sardar Patel|Vallabhbhai Patel|Patel", "Rani Lakshmibai|Lakshmibai"],
+        "3": ["Bal Gangadhar Tilak|Tilak", "Chandra Shekhar Azad|Azad", "Mangal Pandey", "B R Ambedkar|Ambedkar"],
+        "4": ["Sarojini Naidu", "Lala Lajpat Rai|Lajpat Rai", "Rajguru", "Sukhdev"],
+        "5": ["Bipin Chandra Pal", "Maulana Azad|Abul Kalam Azad", "Rajendra Prasad", "Dadabhai Naoroji|Naoroji", "Gopal Krishna Gokhale|Gokhale", "Tatya Tope", "Ashfaqulla Khan", "Ram Prasad Bismil|Bismil", "Annie Besant", "Aruna Asaf Ali", "Kasturba Gandhi", "C Rajagopalachari|Rajaji", "Khudiram Bose", "Kittur Chennamma|Rani Chennamma", "Birsa Munda", "Alluri Sitarama Raju", "Matangini Hazra", "Jayaprakash Narayan|JP", "Ram Manohar Lohia", "Kamaladevi Chattopadhyay", "V O Chidambaram Pillai", "Subramania Bharati|Bharathiyar", "Tiruppur Kumaran", "Vinoba Bhave", "Abdul Ghaffar Khan|Frontier Gandhi", "Begum Hazrat Mahal", "Nana Sahib", "Kunwar Singh", "V D Savarkar|Savarkar", "Madan Mohan Malaviya", "Chittaranjan Das"],
+        "6": ["Usha Mehta"]
+      }
+    },
+    {
+      "id": "ind-person-who-served-as-prime-minister-of-india-before-2025",
+      "difficulty": "medium",
+      "prompt": "Name a person who served as Prime Minister of India before 2025",
+      "explanation": "Jawaharlal Nehru held the office for nearly seventeen years.",
+      "tiers": {
+        "1": ["Narendra Modi|Modi", "Jawaharlal Nehru|Nehru"],
+        "2": ["Indira Gandhi", "Manmohan Singh"],
+        "3": ["Rajiv Gandhi", "Atal Bihari Vajpayee|Vajpayee", "Lal Bahadur Shastri|Shastri"],
+        "4": ["Morarji Desai|Desai", "P V Narasimha Rao|Narasimha Rao"],
+        "5": ["Charan Singh", "V P Singh", "I K Gujral|Gujral", "H D Deve Gowda|Deve Gowda", "Chandra Shekhar"],
+        "6": ["Gulzarilal Nanda|Nanda"]
+      }
+    },
+    {
+      "id": "ind-person-who-served-as-president-of-india-before-2027",
+      "difficulty": "hard",
+      "prompt": "Name a person who served as President of India before 2027",
+      "explanation": "The President is India's head of state.",
+      "tiers": {
+        "1": ["A P J Abdul Kalam|Abdul Kalam|Kalam", "Droupadi Murmu|Murmu"],
+        "2": ["Rajendra Prasad", "Ram Nath Kovind|Kovind"],
+        "3": ["Pratibha Patil", "Pranab Mukherjee", "S Radhakrishnan|Radhakrishnan"],
+        "4": ["K R Narayanan|Narayanan", "Zakir Husain|Zakir Hussain"],
+        "5": ["Zail Singh", "R Venkataraman", "Shankar Dayal Sharma", "V V Giri", "Neelam Sanjiva Reddy|Sanjiva Reddy", "M Hidayatullah|Hidayatullah", "B D Jatti|Jatti"],
+        "6": ["Fakhruddin Ali Ahmed"]
+      }
+    },
+    {
+      "id": "ind-person-who-has-captained-india-in-mens-international-cricket",
+      "difficulty": "medium",
+      "prompt": "Name a person who has captained India in men's international cricket",
+      "explanation": "Captaincy is one of the most scrutinised jobs in the country.",
+      "tiers": {
+        "1": ["MS Dhoni|Dhoni|Mahendra Singh Dhoni", "Virat Kohli|Kohli", "Rohit Sharma|Rohit"],
+        "2": ["Sourav Ganguly|Ganguly", "Kapil Dev"],
+        "3": ["Sachin Tendulkar|Sachin|Tendulkar", "Rahul Dravid|Dravid", "Shubman Gill|Gill"],
+        "4": ["Mohammad Azharuddin|Azharuddin|Azhar", "Sunil Gavaskar|Gavaskar", "Suryakumar Yadav|Suryakumar|SKY", "Anil Kumble|Kumble"],
+        "5": ["Hardik Pandya|Hardik", "Virender Sehwag|Sehwag", "Ajinkya Rahane|Rahane", "KL Rahul", "Rishabh Pant|Pant", "Jasprit Bumrah|Bumrah", "Shikhar Dhawan|Dhawan", "Ajit Wadekar", "Tiger Pataudi|Pataudi|Mansoor Ali Khan Pataudi", "Ravi Shastri", "Shreyas Iyer|Iyer", "Bishan Singh Bedi|Bedi", "Dilip Vengsarkar", "Kris Srikkanth|Srikkanth", "Gautam Gambhir|Gambhir", "Suresh Raina|Raina", "Lala Amarnath", "Vijay Hazare", "Vinoo Mankad", "C K Nayudu", "Polly Umrigar", "Nari Contractor", "Chandu Borde", "Gulabrai Ramchand", "Datta Gaekwad", "Pankaj Roy", "Ghulam Ahmed", "Hemu Adhikari", "S Venkataraghavan|Venkataraghavan", "Iftikhar Ali Khan Pataudi", "Gundappa Viswanath|Viswanath", "Ruturaj Gaikwad|Gaikwad"],
+        "6": ["Maharajkumar of Vizianagram|Vizzy"]
+      }
+    },
+    {
+      "id": "ind-indian-state-that-the-tropic-of-cancer-passes-through",
+      "difficulty": "medium",
+      "prompt": "Name an Indian state that the Tropic of Cancer passes through",
+      "explanation": "The line crosses eight states.",
+      "tiers": {
+        "1": ["Gujarat", "Madhya Pradesh|MP"],
+        "2": ["Rajasthan", "West Bengal|Bengal"],
+        "3": ["Jharkhand"],
+        "4": ["Chhattisgarh"],
+        "5": ["Tripura"],
+        "6": ["Mizoram"]
+      }
+    },
+    {
+      "id": "ind-country-that-shares-a-land-border-with-india",
+      "difficulty": "medium",
+      "prompt": "Name a country that shares a land border with India",
+      "explanation": "India's land borders touch its neighbours from Pakistan to Myanmar.",
+      "tiers": {
+        "1": ["Pakistan", "China"],
+        "2": ["Nepal", "Bangladesh"],
+        "3": ["Bhutan"],
+        "4": ["Myanmar|Burma"],
+        "6": ["Afghanistan"]
+      }
+    },
+    {
+      "id": "ind-recipient-of-the-bharat-ratna",
+      "difficulty": "hard",
+      "prompt": "Name a recipient of the Bharat Ratna",
+      "explanation": "India's highest civilian honour was first awarded in 1954.",
+      "tiers": {
+        "1": ["Sachin Tendulkar|Sachin|Tendulkar", "A P J Abdul Kalam|Kalam", "Lata Mangeshkar"],
+        "2": ["B R Ambedkar|Ambedkar", "Mother Teresa", "Atal Bihari Vajpayee|Vajpayee"],
+        "3": ["C V Raman|Raman", "Jawaharlal Nehru|Nehru", "Indira Gandhi", "Sardar Patel|Vallabhbhai Patel", "Bismillah Khan"],
+        "4": ["Rajiv Gandhi", "Lal Bahadur Shastri", "Pranab Mukherjee", "Satyajit Ray", "M S Subbulakshmi", "Nelson Mandela", "S Radhakrishnan"],
+        "5": ["C Rajagopalachari", "Rajendra Prasad", "M Visvesvaraya|Visvesvaraya", "Amartya Sen", "Bhimsen Joshi", "Ravi Shankar", "L K Advani|Advani", "M S Swaminathan", "Charan Singh", "P V Narasimha Rao", "J R D Tata|JRD Tata", "Vinoba Bhave", "G B Pant", "D K Karve", "B C Roy", "P D Tandon", "Zakir Husain", "P V Kane", "V V Giri", "K Kamaraj", "Abdul Ghaffar Khan", "M G Ramachandran|MGR", "Morarji Desai", "Maulana Azad", "Gulzarilal Nanda", "Aruna Asaf Ali", "C Subramaniam", "Jayaprakash Narayan", "Gopinath Bordoloi", "C N R Rao", "Madan Mohan Malaviya", "Bhupen Hazarika", "Nanaji Deshmukh", "Karpoori Thakur"],
+        "6": ["Bhagwan Das"]
+      }
+    },
+    {
+      "id": "ind-indian-chess-grandmaster",
+      "difficulty": "medium",
+      "prompt": "Name an Indian chess grandmaster",
+      "explanation": "Viswanathan Anand became India's first grandmaster in 1988.",
+      "tiers": {
+        "1": ["Viswanathan Anand|Anand", "D Gukesh|Gukesh"],
+        "2": ["R Praggnanandhaa|Praggnanandhaa|Pragg"],
+        "3": ["Koneru Humpy|Humpy", "Arjun Erigaisi|Arjun|Erigaisi"],
+        "4": ["Vidit Gujrathi|Vidit", "Divya Deshmukh|Divya", "R Vaishali|Vaishali", "P Harikrishna|Harikrishna", "Harika Dronavalli|Harika"],
+        "5": ["Nihal Sarin", "Raunak Sadhwani", "Aravindh Chithambaram|Aravindh", "Krishnan Sasikiran|Sasikiran", "Dibyendu Barua", "Surya Shekhar Ganguly", "B Adhiban|Adhiban", "Leon Mendonca", "P Iniyan", "Aryan Chopra", "S L Narayanan", "V Pranav", "M Pranesh", "Murali Karthikeyan", "S P Sethuraman", "Abhimanyu Puranik", "Karthikeyan Venkataraman", "Visakh NR", "Mitrabha Guha", "Bharath Subramaniyam", "Pravin Thipsay", "Abhijit Kunte", "Sandipan Chanda", "Neelotpal Das", "Tejas Bakre", "Deep Sengupta", "MR Lalith Babu", "Diptayan Ghosh", "Sankalp Gupta", "Harshit Raja", "Arjun Kalyan", "Koustav Chatterjee", "Pranav Anand"],
+        "6": ["Abhijeet Gupta"]
+      }
+    },
+    {
+      "id": "ind-indian-who-has-won-an-individual-olympic-medal",
+      "difficulty": "medium",
+      "prompt": "Name an Indian who has won an individual Olympic medal",
+      "explanation": "K. D. Jadhav won independent India's first individual medal in 1952.",
+      "tiers": {
+        "1": ["Neeraj Chopra", "PV Sindhu|Sindhu", "Mary Kom"],
+        "2": ["Abhinav Bindra|Bindra", "Saina Nehwal", "Mirabai Chanu"],
+        "3": ["Manu Bhaker", "Sushil Kumar", "Sakshi Malik"],
+        "4": ["Leander Paes", "Karnam Malleswari", "Vijender Singh", "Bajrang Punia", "Lovlina Borgohain", "Yogeshwar Dutt"],
+        "5": ["Rajyavardhan Rathore", "Gagan Narang", "Vijay Kumar", "Ravi Dahiya|Ravi Kumar Dahiya", "Swapnil Kusale", "Aman Sehrawat", "KD Jadhav"],
+        "6": ["Norman Pritchard"]
+      }
+    },
+    {
+      "id": "ind-sikh-guru",
+      "difficulty": "medium",
+      "prompt": "Name a Sikh Guru",
+      "explanation": "Ten Gurus guided the Sikh faith between the fifteenth and eighteenth centuries.",
+      "tiers": {
+        "1": ["Guru Nanak|Nanak", "Guru Gobind Singh|Gobind Singh"],
+        "2": ["Guru Tegh Bahadur|Tegh Bahadur"],
+        "3": ["Guru Arjan|Arjan Dev|Arjan", "Guru Angad|Angad"],
+        "4": ["Guru Ram Das|Ram Das", "Guru Hargobind|Hargobind"],
+        "5": ["Guru Amar Das|Amar Das", "Guru Har Krishan|Har Krishan"],
+        "6": ["Guru Har Rai|Har Rai"]
+      }
+    },
+    {
+      "id": "ind-one-of-the-pandavas-or-another-major-hero-of-the-mahabharata",
+      "difficulty": "medium",
+      "prompt": "Name one of the Pandavas or another major hero of the Mahabharata",
+      "explanation": "The five Pandava brothers are the heroes of the epic.",
+      "tiers": {
+        "1": ["Arjuna|Arjun", "Bhima|Bheem"],
+        "2": ["Yudhishthira|Yudhisthir", "Krishna", "Karna"],
+        "3": ["Nakula|Nakul", "Sahadeva|Sahadev"],
+        "4": ["Abhimanyu", "Bhishma", "Draupadi"],
+        "5": ["Drona|Dronacharya", "Duryodhana", "Ghatotkacha", "Vidura", "Eklavya", "Kunti", "Gandhari", "Shakuni", "Ashwatthama", "Dhritarashtra", "Pandu", "Dushasana", "Kripa", "Uloopi|Ulupi"],
+        "6": ["Barbarika"]
+      }
+    },
+    {
+      "id": "ind-avatar-of-vishnu",
+      "difficulty": "medium",
+      "prompt": "Name an avatar of Vishnu",
+      "explanation": "The traditional list of ten is called the Dashavatara.",
+      "tiers": {
+        "1": ["Krishna", "Rama|Ram"],
+        "2": ["Narasimha"],
+        "3": ["Vamana", "Matsya"],
+        "4": ["Kurma", "Varaha", "Parashurama"],
+        "5": ["Kalki", "Buddha", "Balarama", "Mohini", "Dhanvantari", "Vyasa", "Narada", "Kapila", "Prithu"],
+        "6": ["Hayagriva"]
+      }
+    },
+    {
+      "id": "ind-hill-station-in-india",
+      "difficulty": "easy",
+      "prompt": "Name a hill station in India",
+      "explanation": "Many hill stations began as summer retreats from the heat of the plains.",
+      "tiers": {
+        "1": ["Shimla", "Manali", "Ooty|Udhagamandalam"],
+        "2": ["Darjeeling", "Mussoorie", "Nainital"],
+        "3": ["Munnar", "Mount Abu", "Lonavala", "Gangtok"],
+        "4": ["Kodaikanal", "Gulmarg", "Mahabaleshwar", "Coorg|Kodagu", "Shillong", "Dalhousie", "Leh"],
+        "5": ["Kasauli", "Dharamshala", "McLeod Ganj", "Pachmarhi", "Matheran", "Panchgani", "Wayanad", "Coonoor", "Kullu", "Pahalgam", "Almora", "Ranikhet", "Yercaud", "Araku Valley|Araku", "Chikmagalur", "Lansdowne", "Auli", "Kalimpong", "Mirik", "Saputara", "Horsley Hills", "Yelagiri", "Khandala", "Mukteshwar", "Tawang", "Ziro", "Chail", "Kufri"],
+        "6": ["Sonamarg"]
+      }
+    },
+    {
+      "id": "ind-national-park-or-tiger-reserve-in-india",
+      "difficulty": "medium",
+      "prompt": "Name a national park or tiger reserve in India",
+      "explanation": "India is home to most of the world's wild tigers.",
+      "tiers": {
+        "1": ["Jim Corbett|Corbett", "Kaziranga", "Ranthambore|Ranthambhore"],
+        "2": ["Gir", "Sundarbans", "Bandhavgarh", "Kanha"],
+        "3": ["Periyar", "Bandipur"],
+        "4": ["Nagarhole", "Sariska", "Tadoba", "Pench", "Manas"],
+        "5": ["Hemis", "Dudhwa", "Keoladeo|Bharatpur", "Mudumalai", "Silent Valley", "Valley of Flowers", "Kuno", "Sanjay Gandhi", "Rajaji", "Dachigam", "Satpura", "Simlipal", "Bhitarkanika", "Anamalai", "Eravikulam", "Namdapha", "Desert National Park", "Panna", "Nanda Devi", "Marine National Park", "Indravati", "Khangchendzonga", "Orang", "Nameri", "Balphakram", "Buxa", "Gorumara", "Neora Valley", "Guindy", "Van Vihar", "Mahavir Harina Vanasthali"],
+        "6": ["Great Himalayan"]
+      }
+    },
+    {
+      "id": "ind-nobel-laureate-who-was-born-in-india-or-held-indian-citizenship",
+      "difficulty": "hard",
+      "prompt": "Name a Nobel laureate who was born in India or held Indian citizenship",
+      "explanation": "India's Nobel story spans literature, science, peace and economics.",
+      "tiers": {
+        "1": ["Rabindranath Tagore|Tagore", "CV Raman|Raman", "Mother Teresa"],
+        "2": ["Amartya Sen|Sen"],
+        "3": ["Kailash Satyarthi|Satyarthi", "Abhijit Banerjee"],
+        "4": ["Har Gobind Khorana|Khorana", "S Chandrasekhar|Chandrasekhar"],
+        "5": ["Venkatraman Ramakrishnan|Venki Ramakrishnan|Ramakrishnan", "Rudyard Kipling|Kipling"],
+        "6": ["Ronald Ross"]
+      }
+    },
+    {
+      "id": "ind-unesco-world-heritage-site-in-india",
+      "difficulty": "hard",
+      "prompt": "Name a UNESCO World Heritage Site in India",
+      "explanation": "India has more than 40 World Heritage Sites.",
+      "tiers": {
+        "1": ["Taj Mahal", "Qutub Minar|Qutb Minar", "Ajanta Caves|Ajanta"],
+        "2": ["Ellora Caves|Ellora", "Red Fort", "Agra Fort", "Konark Sun Temple|Konark"],
+        "3": ["Hampi", "Khajuraho", "Kaziranga", "Fatehpur Sikri", "Jaipur"],
+        "4": ["Humayun's Tomb", "Sanchi|Sanchi Stupa", "Mahabalipuram|Mamallapuram", "Sundarbans", "Churches and Convents of Goa|Goa churches", "Jantar Mantar"],
+        "5": ["Elephanta Caves|Elephanta", "Mahabodhi Temple|Bodh Gaya", "Chhatrapati Shivaji Terminus|CST|Victoria Terminus", "Nalanda", "Western Ghats", "Rani ki Vav", "Mountain Railways of India|Darjeeling Himalayan Railway", "Ahmedabad", "Santiniketan|Shantiniketan", "Dholavira", "Sarnath", "Manas", "Keoladeo", "Pattadakal", "Great Living Chola Temples|Chola Temples|Brihadeeswara Temple", "Nanda Devi and Valley of Flowers|Nanda Devi|Valley of Flowers", "Champaner-Pavagadh|Champaner", "Hill Forts of Rajasthan", "Great Himalayan National Park", "Capitol Complex Chandigarh|Chandigarh", "Khangchendzonga", "Victorian Gothic and Art Deco Mumbai|Marine Drive", "Ramappa Temple|Kakatiya Temple", "Hoysala Temples", "Moidams|Charaideo Moidams", "Maratha Military Landscapes"],
+        "6": ["Bhimbetka"]
+      }
+    },
+    {
+      "id": "ind-traditional-indian-garment",
+      "difficulty": "medium",
+      "prompt": "Name a traditional Indian garment",
+      "explanation": "Indian clothing varies richly from region to region.",
+      "tiers": {
+        "1": ["Saree|Sari", "Kurta", "Dhoti|Veshti"],
+        "2": ["Lehenga|Ghagra", "Salwar Kameez|Salwar|Kameez", "Sherwani"],
+        "3": ["Lungi", "Turban|Pagri|Safa", "Dupatta"],
+        "4": ["Churidar", "Anarkali", "Mundu", "Pyjama|Pajama"],
+        "5": ["Phiran|Pheran", "Mekhela Chador", "Choli", "Bandhgala", "Nehru Jacket", "Angarkha", "Achkan", "Chaniya Choli", "Sharara", "Gharara", "Patiala", "Jodhpuri", "Nauvari", "Stole", "Shawl", "Jainsem", "Kasavu"],
+        "6": ["Puanchei"]
+      }
+    },
+    {
+      "id": "ind-traditional-indian-game-or-sport",
+      "difficulty": "easy",
+      "prompt": "Name a traditional Indian game or sport",
+      "explanation": "Several games played worldwide have Indian roots.",
+      "tiers": {
+        "1": ["Kabaddi", "Kho Kho"],
+        "2": ["Carrom", "Gilli Danda"],
+        "3": ["Chess|Chaturanga", "Ludo|Pachisi", "Kushti|Pehlwani|Wrestling"],
+        "4": ["Mallakhamb", "Kalaripayattu", "Snakes and Ladders|Moksha Patam"],
+        "5": ["Lagori|Pithu|Seven Stones", "Polo|Sagol Kangjei", "Vallam Kali|Boat race", "Jallikattu", "Kite flying", "Marbles|Kancha", "Gatka", "Thang-ta", "Silambam", "Chaupar", "Kith Kith|Stapu", "Yubi Lakpi", "Insuknawr", "Mukna", "Dhopkhel", "Kambala"],
+        "6": ["Pallanguzhi"]
+      }
+    },
+    {
+      "id": "ind-person-of-indian-origin-who-travelled-to-space-before-2026",
+      "difficulty": "medium",
+      "prompt": "Name a person of Indian origin who travelled to space before 2026",
+      "explanation": "Rakesh Sharma was the first Indian in space, in 1984.",
+      "tiers": {
+        "1": ["Rakesh Sharma", "Kalpana Chawla"],
+        "2": ["Sunita Williams"],
+        "3": ["Shubhanshu Shukla"],
+        "5": ["Sirisha Bandla", "Raja Chari"],
+        "6": ["Gopi Thotakura"]
+      }
+    },
+    {
+      "id": "ind-isro-mission-or-satellite",
+      "difficulty": "medium",
+      "prompt": "Name an ISRO mission or satellite",
+      "explanation": "ISRO is India's national space agency.",
+      "tiers": {
+        "1": ["Chandrayaan|Chandrayaan 3", "Mangalyaan|Mars Orbiter Mission|MOM"],
+        "2": ["Aditya-L1|Aditya", "Gaganyaan"],
+        "3": ["Chandrayaan 2", "Aryabhata", "Chandrayaan 1"],
+        "4": ["INSAT", "PSLV", "NavIC|IRNSS"],
+        "5": ["Astrosat", "NISAR", "Cartosat", "GSAT", "SpaDeX", "XPoSat", "Rohini", "RISAT", "EOS", "Oceansat", "Resourcesat", "SARAL", "GSLV", "SSLV", "LVM3", "Kalpana-1", "EDUSAT", "HysIS"],
+        "6": ["Bhaskara"]
+      }
+    },
+    {
+      "id": "ind-one-of-the-navaratnas-the-nine-jewels-of-akbars-court",
+      "difficulty": "hard",
+      "prompt": "Name one of the Navaratnas, the nine jewels of Akbar's court",
+      "explanation": "Akbar gathered gifted courtiers, known as the nine gems.",
+      "tiers": {
+        "1": ["Birbal", "Tansen"],
+        "3": ["Todar Mal"],
+        "4": ["Abul Fazl", "Man Singh"],
+        "5": ["Faizi", "Abdul Rahim Khan-i-Khanan|Rahim", "Fakir Aziao-Din|Fakir Aziauddin", "Aziz Koka|Mirza Aziz Koka"],
+        "6": ["Mullah Do-Piyaza"]
+      }
+    },
+    {
+      "id": "ind-one-of-the-twelve-jyotirlinga-shrines",
+      "difficulty": "hard",
+      "prompt": "Name one of the twelve Jyotirlinga shrines",
+      "explanation": "The Jyotirlingas are among the most sacred shrines to Shiva.",
+      "tiers": {
+        "1": ["Somnath", "Kashi Vishwanath|Kashi|Vishwanath"],
+        "2": ["Kedarnath", "Mahakaleshwar|Mahakal"],
+        "3": ["Omkareshwar", "Rameshwaram|Ramanathaswamy"],
+        "4": ["Trimbakeshwar", "Vaidyanath|Baidyanath"],
+        "5": ["Bhimashankar", "Nageshwar", "Mallikarjuna|Srisailam"],
+        "6": ["Grishneshwar|Ghrishneshwar"]
+      }
+    },
+    {
+      "id": "ind-folk-dance-of-india",
+      "difficulty": "medium",
+      "prompt": "Name a folk dance of India",
+      "explanation": "Folk dances mark harvests, weddings and festivals.",
+      "tiers": {
+        "1": ["Bhangra", "Garba"],
+        "2": ["Dandiya|Dandiya Raas|Raas", "Ghoomar", "Lavani"],
+        "3": ["Bihu", "Giddha"],
+        "4": ["Kalbelia", "Chhau", "Yakshagana"],
+        "5": ["Rouf", "Theyyam", "Cheraw|Bamboo dance", "Nati", "Karagattam", "Kummi", "Tamasha", "Jatra", "Hojagiri", "Sambalpuri", "Fugdi", "Dhimsa", "Perini", "Padayani", "Koli", "Jhumair|Jhumar", "Chari", "Terah Taali", "Gaudiya"],
+        "6": ["Dollu Kunitha"]
+      }
+    },
+    {
+      "id": "ind-famous-fort-of-india",
+      "difficulty": "medium",
+      "prompt": "Name a famous fort of India",
+      "explanation": "India's forts tell the story of centuries of kingdoms.",
+      "tiers": {
+        "1": ["Red Fort", "Agra Fort", "Mehrangarh"],
+        "2": ["Amber Fort|Amer Fort|Amber", "Golconda"],
+        "3": ["Chittorgarh|Chittor", "Kumbhalgarh", "Jaisalmer|Sonar Quila", "Gwalior"],
+        "4": ["Raigad", "Sinhagad", "Jaigarh", "Nahargarh"],
+        "5": ["Daulatabad", "Murud-Janjira|Janjira", "Vellore", "Purana Qila", "Aguada", "Junagarh", "Warangal", "Bidar", "Ahmednagar", "Panhala", "Pratapgad", "Kangra", "Ranthambore", "Lohagarh", "Chapora", "Fort St George", "Shivneri", "Torna", "Rajgad", "Chitradurga", "Bekal", "Asirgarh"],
+        "6": ["Gingee"]
+      }
+    },
+    {
+      "id": "ind-indian-newspaper",
+      "difficulty": "medium",
+      "prompt": "Name an Indian newspaper",
+      "explanation": "India has one of the largest newspaper markets in the world.",
+      "tiers": {
+        "1": ["The Times of India|Times of India|TOI", "The Hindu"],
+        "2": ["Hindustan Times", "The Indian Express|Indian Express"],
+        "3": ["Dainik Jagran", "Dainik Bhaskar", "The Economic Times|Economic Times"],
+        "4": ["The Telegraph", "Deccan Chronicle", "Mint", "Amar Ujala", "Malayala Manorama"],
+        "5": ["Deccan Herald", "The Statesman", "Business Standard", "Eenadu", "Lokmat", "Daily Thanthi|Thanthi", "Anandabazar Patrika", "Sakal", "Gujarat Samachar", "Rajasthan Patrika", "The Tribune", "Free Press Journal", "Mid-Day", "Dinamalar", "Sakshi", "Sandesh", "Prabhat Khabar", "Navbharat Times", "Dinakaran", "Vijay Karnataka", "The New Indian Express"],
+        "6": ["Mathrubhumi"]
+      }
+    },
+    {
+      "id": "ind-celebrated-indian-author-or-poet",
+      "difficulty": "medium",
+      "prompt": "Name a celebrated Indian author or poet",
+      "explanation": "Indian literature spans more than twenty languages.",
+      "tiers": {
+        "1": ["Rabindranath Tagore|Tagore", "R K Narayan|Narayan"],
+        "2": ["Premchand|Munshi Premchand", "Arundhati Roy"],
+        "3": ["Chetan Bhagat", "Ruskin Bond", "Salman Rushdie|Rushdie", "Kalidasa"],
+        "4": ["Sudha Murty", "Amish Tripathi|Amish", "Vikram Seth", "Amitav Ghosh", "Khushwant Singh"],
+        "5": ["Bankim Chandra Chattopadhyay|Bankim Chandra", "Sarat Chandra Chattopadhyay|Sarat Chandra", "Mahadevi Varma", "Amrita Pritam", "Mulk Raj Anand", "Harivansh Rai Bachchan", "Gulzar", "Kiran Desai", "Anita Desai", "Kamala Das", "U R Ananthamurthy", "Perumal Murugan", "Girish Karnad", "Ismat Chughtai", "Saadat Hasan Manto|Manto", "Devdutt Pattanaik", "Durjoy Datta", "Geetanjali Shree", "Banu Mushtaq", "Aravind Adiga", "Shashi Tharoor", "Dinkar", "Maithili Sharan Gupt", "Thiruvalluvar", "Kabir"],
+        "6": ["Mahasweta Devi"]
+      }
+    },
+    {
+      "id": "ind-indian-woman-who-has-won-miss-world-or-miss-universe",
+      "difficulty": "medium",
+      "prompt": "Name an Indian woman who has won Miss World or Miss Universe",
+      "explanation": "Reita Faria was India's first Miss World, in 1966.",
+      "tiers": {
+        "1": ["Aishwarya Rai|Aishwarya", "Sushmita Sen"],
+        "2": ["Priyanka Chopra", "Manushi Chhillar"],
+        "3": ["Lara Dutta", "Harnaaz Sandhu"],
+        "4": ["Yukta Mookhey"],
+        "5": ["Diana Hayden"],
+        "6": ["Reita Faria"]
+      }
+    },
+    {
+      "id": "ind-famous-lake-in-india",
+      "difficulty": "medium",
+      "prompt": "Name a famous lake in India",
+      "explanation": "From Dal to Chilika, India's lakes are very varied.",
+      "tiers": {
+        "1": ["Dal Lake|Dal", "Chilika"],
+        "2": ["Vembanad", "Pangong|Pangong Tso"],
+        "3": ["Naini Lake|Nainital", "Pushkar", "Sambhar", "Lake Pichola|Pichola"],
+        "4": ["Wular", "Loktak", "Hussain Sagar"],
+        "5": ["Pulicat", "Lonar", "Sukhna", "Upper Lake|Bhojtal", "Ashtamudi", "Tso Moriri", "Fateh Sagar", "Kolleru", "Ooty Lake", "Bhimtal", "Sasthamkotta", "Tsomgo|Changu", "Roopkund", "Nakki Lake", "Ana Sagar", "Vellayani", "Umiam", "Chandratal", "Deepor Beel"],
+        "6": ["Gurudongmar"]
+      }
+    },
+    {
+      "id": "ind-indian-vehicle-manufacturer",
+      "difficulty": "medium",
+      "prompt": "Name an Indian vehicle manufacturer",
+      "explanation": "Indian firms make scooters, cars, trucks and buses.",
+      "tiers": {
+        "1": ["Tata|Tata Motors", "Mahindra", "Maruti Suzuki|Maruti"],
+        "2": ["Hero|Hero MotoCorp", "Bajaj"],
+        "3": ["Royal Enfield", "TVS"],
+        "4": ["Ashok Leyland", "Ola Electric|Ola", "Eicher"],
+        "5": ["Force Motors|Force", "Hindustan Motors", "Ather|Ather Energy", "Premier", "Kinetic", "LML", "Atul Auto", "Olectra", "SML Isuzu", "BharatBenz", "Ultraviolette", "Revolt", "Vayve"],
+        "6": ["Reva"]
+      }
+    },
+    {
+      "id": "ind-film-starring-shah-rukh-khan",
+      "difficulty": "medium",
+      "prompt": "Name a film starring Shah Rukh Khan",
+      "explanation": "He has been one of Hindi cinema's biggest stars since the 1990s.",
+      "tiers": {
+        "1": ["Dilwale Dulhania Le Jayenge|DDLJ", "Jawan", "Pathaan"],
+        "2": ["Kuch Kuch Hota Hai|KKHH", "Chak De India", "My Name Is Khan", "Chennai Express"],
+        "3": ["Kabhi Khushi Kabhie Gham|K3G", "Om Shanti Om", "Swades", "Veer-Zaara", "Devdas", "Dunki", "Don"],
+        "4": ["Baazigar", "Kal Ho Naa Ho", "Darr", "Dil Se", "Raees", "Mohabbatein", "Main Hoon Na", "Ra.One", "King"],
+        "5": ["Dil To Pagal Hai", "Karan Arjun", "Pardes", "Rab Ne Bana Di Jodi", "Happy New Year", "Dilwale", "Zero", "Fan", "Don 2", "Dear Zindagi", "Jab Tak Hai Jaan", "Kabhi Alvida Naa Kehna", "Raju Ban Gaya Gentleman", "Anjaam", "Kabhi Haan Kabhi Naa", "Duplicate", "Baadshah", "Josh", "Phir Bhi Dil Hai Hindustani", "Yes Boss", "Asoka", "Paheli", "Maya Memsaab", "Chaahat", "One 2 Ka 4", "Chalte Chalte", "Billu"],
+        "6": ["Deewana"]
+      }
+    },
+    {
+      "id": "ind-feature-film-directed-by-s-s-rajamouli",
+      "difficulty": "hard",
+      "prompt": "Name a feature film directed by S. S. Rajamouli",
+      "explanation": "Rajamouli's RRR won an Oscar for the song Naatu Naatu.",
+      "tiers": {
+        "1": ["RRR", "Baahubali: The Beginning|Baahubali|Bahubali"],
+        "2": ["Baahubali 2: The Conclusion|Baahubali 2|Bahubali 2"],
+        "3": ["Eega|Makkhi"],
+        "4": ["Magadheera"],
+        "5": ["Chatrapathi|Chhatrapati", "Vikramarkudu", "Yamadonga", "Maryada Ramanna", "Simhadri", "Sye"],
+        "6": ["Student No 1"]
+      }
+    },
+    {
+      "id": "ind-bollywood-actor-or-actress-with-the-surname-khan",
+      "difficulty": "easy",
+      "prompt": "Name a Bollywood actor or actress with the surname Khan",
+      "explanation": "Khans have dominated Hindi cinema for decades.",
+      "tiers": {
+        "1": ["Shah Rukh Khan|SRK", "Salman Khan", "Aamir Khan"],
+        "2": ["Saif Ali Khan", "Irrfan Khan|Irrfan"],
+        "3": ["Sara Ali Khan", "Imran Khan"],
+        "4": ["Arbaaz Khan", "Sohail Khan", "Fardeen Khan", "Kader Khan"],
+        "5": ["Zayed Khan", "Feroz Khan", "Amjad Khan", "Fawad Khan", "Soha Ali Khan", "Sanjay Khan", "Ibrahim Ali Khan", "Junaid Khan"],
+        "6": ["Babil Khan"]
+      }
+    },
+    {
+      "id": "ind-famous-indian-playback-singer",
+      "difficulty": "easy",
+      "prompt": "Name a famous Indian playback singer",
+      "explanation": "Playback singers record the songs that actors mime on screen.",
+      "tiers": {
+        "1": ["Lata Mangeshkar|Lata", "Arijit Singh|Arijit", "Kishore Kumar|Kishore"],
+        "2": ["Mohammed Rafi|Rafi", "Asha Bhosle|Asha", "Shreya Ghoshal|Shreya", "Sonu Nigam"],
+        "3": ["Udit Narayan", "Alka Yagnik", "Kumar Sanu", "Neha Kakkar"],
+        "4": ["A R Rahman|Rahman", "Sunidhi Chauhan", "KK|Krishnakumar Kunnath", "S P Balasubrahmanyam|SPB", "Mukesh"],
+        "5": ["K J Yesudas|Yesudas", "K S Chithra|Chithra", "Shaan", "Jubin Nautiyal", "Mika Singh|Mika", "Kavita Krishnamurthy", "Sukhwinder Singh", "Shankar Mahadevan", "Hariharan", "Anuradha Paudwal", "Sadhana Sargam", "Hemant Kumar", "Geeta Dutt", "Suman Kalyanpur", "P Susheela", "S Janaki", "Mohit Chauhan", "Atif Aslam", "Armaan Malik", "Sid Sriram", "Palak Muchhal", "Monali Thakur", "Vani Jairam", "Talat Mahmood", "Shamshad Begum"],
+        "6": ["Manna Dey"]
+      }
+    },
+    {
+      "id": "ind-indian-film-music-composer-or-composer-duo",
+      "difficulty": "medium",
+      "prompt": "Name an Indian film music composer or composer duo",
+      "explanation": "Film songs are central to Indian popular culture.",
+      "tiers": {
+        "1": ["A R Rahman|Rahman"],
+        "2": ["R D Burman|Pancham", "Ilaiyaraaja|Ilayaraja", "Pritam"],
+        "3": ["M M Keeravani|Keeravani", "Anirudh Ravichander|Anirudh", "Vishal-Shekhar", "Shankar-Ehsaan-Loy"],
+        "4": ["S D Burman", "Anu Malik", "Amit Trivedi", "Ajay-Atul", "Devi Sri Prasad|DSP", "Laxmikant-Pyarelal"],
+        "5": ["Shankar-Jaikishan", "Jatin-Lalit", "Bappi Lahiri", "Himesh Reshammiya", "Sachin-Jigar", "Thaman", "O P Nayyar", "Madan Mohan", "Salil Chowdhury", "Kalyanji-Anandji", "Harris Jayaraj", "Yuvan Shankar Raja", "Khayyam", "Ravindra Jain", "G V Prakash", "Santhosh Narayanan", "Mithoon"],
+        "6": ["Naushad"]
+      }
+    },
+    {
+      "id": "ind-instrument-used-in-indian-classical-music",
+      "difficulty": "medium",
+      "prompt": "Name an instrument used in Indian classical music",
+      "explanation": "Hindustani and Carnatic traditions use distinctive instruments.",
+      "tiers": {
+        "1": ["Sitar", "Tabla"],
+        "2": ["Veena", "Flute|Bansuri"],
+        "3": ["Harmonium", "Shehnai", "Sarod", "Santoor", "Mridangam"],
+        "4": ["Tanpura|Tambura", "Violin", "Sarangi", "Ghatam"],
+        "5": ["Pakhawaj", "Nadaswaram|Nagaswaram", "Dholak", "Kanjira", "Morsing", "Thavil", "Esraj", "Dilruba", "Surbahar", "Rudra Veena", "Chitravina", "Swarmandal", "Israj"],
+        "6": ["Jal Tarang"]
+      }
+    },
+    {
+      "id": "ind-indian-scientist-or-mathematician",
+      "difficulty": "medium",
+      "prompt": "Name an Indian scientist or mathematician",
+      "explanation": "India's scientific tradition is long and distinguished.",
+      "tiers": {
+        "1": ["C V Raman|Raman", "A P J Abdul Kalam|Kalam", "Srinivasa Ramanujan|Ramanujan"],
+        "2": ["Aryabhata", "Homi Bhabha|Bhabha", "Vikram Sarabhai|Sarabhai"],
+        "3": ["Jagadish Chandra Bose|JC Bose", "Satyendra Nath Bose|SN Bose", "M Visvesvaraya|Visvesvaraya"],
+        "4": ["Meghnad Saha|Saha", "Har Gobind Khorana|Khorana", "Subrahmanyan Chandrasekhar|Chandrasekhar", "Satish Dhawan", "M S Swaminathan|Swaminathan", "Bhaskara"],
+        "5": ["K Sivan", "Salim Ali", "C N R Rao", "Tessy Thomas", "Prafulla Chandra Ray|PC Ray", "Sushruta", "Charaka", "Venki Ramakrishnan", "Brahmagupta", "Birbal Sahni", "Asima Chatterjee", "Kamala Sohonie", "G N Ramachandran", "Yellapragada Subbarow", "U R Rao", "Jayant Narlikar", "Shanti Swaroop Bhatnagar", "Raja Ramanna", "Anil Kakodkar", "E C George Sudarshan", "Narinder Singh Kapany", "S Somanath", "V Narayanan", "Anna Mani", "Harish-Chandra"],
+        "6": ["Janaki Ammal"]
+      }
+    },
+    {
+      "id": "ind-famous-indian-temple",
+      "difficulty": "easy",
+      "prompt": "Name a famous Indian temple",
+      "explanation": "Temples draw pilgrims from across the country and the world.",
+      "tiers": {
+        "1": ["Tirupati|Tirumala Venkateswara|Balaji|Venkateswara", "Meenakshi Temple|Meenakshi"],
+        "2": ["Jagannath Temple|Jagannath|Puri", "Kashi Vishwanath", "Somnath", "Vaishno Devi"],
+        "3": ["Kedarnath", "Siddhivinayak", "Ram Mandir|Ram Temple|Ayodhya", "Konark Sun Temple|Konark"],
+        "4": ["Badrinath", "Akshardham", "Brihadeeswarar|Brihadeeswara|Big Temple", "Mahakaleshwar", "Shirdi Sai Baba|Shirdi", "Padmanabhaswamy", "Sabarimala"],
+        "5": ["Kamakhya", "Ramanathaswamy|Rameshwaram", "Dwarkadhish|Dwarka", "Lingaraj", "Guruvayur", "Virupaksha", "ISKCON", "Banke Bihari", "Amarnath", "Kanchi Kamakshi", "Dilwara", "Jwalamukhi", "Trimbakeshwar", "Omkareshwar", "Nageshwar", "Bhimashankar", "Grishneshwar", "Mallikarjuna", "Baidyanath", "Kalighat", "Dakshineswar", "Mookambika", "Chidambaram", "Arunachaleswarar", "Ramappa", "Kailasa Temple|Kailasanatha"],
+        "6": ["Modhera Sun Temple"]
+      }
+    },
+    {
+      "id": "ind-great-indian-hockey-player",
+      "difficulty": "hard",
+      "prompt": "Name a great Indian hockey player",
+      "explanation": "India has won eight Olympic gold medals in men's hockey.",
+      "tiers": {
+        "1": ["Dhyan Chand"],
+        "2": ["Harmanpreet Singh", "PR Sreejesh|Sreejesh"],
+        "3": ["Balbir Singh Sr|Balbir Singh", "Dhanraj Pillay"],
+        "4": ["Manpreet Singh", "Rani Rampal"],
+        "5": ["Ashok Kumar", "Sandeep Singh", "Savita Punia", "Roop Singh", "Udham Singh", "Dilip Tirkey", "Zafar Iqbal", "Mohammed Shahid", "Ajit Pal Singh", "Baljit Singh", "Vandana Katariya", "Viren Rasquinha", "Jude Felix", "Pargat Singh", "Sardar Singh", "KD Singh Babu"],
+        "6": ["Leslie Claudius"]
+      }
+    },
+    {
+      "id": "ind-international-cricket-ground-in-india",
+      "difficulty": "hard",
+      "prompt": "Name an international cricket ground in India",
+      "explanation": "India has dozens of international venues.",
+      "tiers": {
+        "1": ["Eden Gardens", "Wankhede"],
+        "2": ["Narendra Modi Stadium|Motera", "Chinnaswamy|M Chinnaswamy"],
+        "3": ["Chepauk|MA Chidambaram", "Arun Jaitley|Feroz Shah Kotla|Kotla"],
+        "4": ["Dharamshala|HPCA", "Rajiv Gandhi Hyderabad|Uppal", "Mohali|PCA", "Brabourne"],
+        "5": ["Green Park|Kanpur", "Holkar|Indore", "Ekana|Lucknow", "Sawai Mansingh|Jaipur", "JSCA|Ranchi", "Barsapara|Guwahati", "Greenfield|Thiruvananthapuram", "VCA|Nagpur", "MCA|Pune", "Saurashtra|Rajkot", "ACA-VDCA|Visakhapatnam|Vizag", "Mullanpur", "Nehru Stadium", "DY Patil", "Shaheed Veer Narayan Singh|Raipur"],
+        "6": ["Barabati|Cuttack"]
+      }
+    },
+    {
+      "id": "ind-traditional-indian-drink",
+      "difficulty": "easy",
+      "prompt": "Name a traditional Indian drink",
+      "explanation": "From masala chai to lassi, India has a drink for every season.",
+      "tiers": {
+        "1": ["Lassi", "Masala Chai|Chai|Tea"],
+        "2": ["Nimbu Pani|Lemonade|Shikanji", "Chaas|Buttermilk"],
+        "3": ["Thandai", "Sugarcane juice|Ganne ka ras", "Filter coffee"],
+        "4": ["Jaljeera", "Aam Panna"],
+        "5": ["Sattu", "Kahwa", "Badam milk", "Rooh Afza", "Neera", "Kokum sherbet", "Panakam", "Kanji", "Bel sherbet", "Toddy", "Feni", "Kadha", "Haldi doodh|Turmeric milk", "Gulab sherbet", "Coconut water"],
+        "6": ["Solkadhi"]
+      }
+    },
+    {
+      "id": "ind-classic-hindi-film",
+      "difficulty": "medium",
+      "prompt": "Name a classic Hindi film",
+      "explanation": "Hindi cinema has produced thousands of films since the 1930s.",
+      "tiers": {
+        "1": ["Sholay", "Dilwale Dulhania Le Jayenge|DDLJ", "3 Idiots"],
+        "2": ["Mughal-e-Azam", "Mother India", "Lagaan", "Dangal"],
+        "3": ["Deewaar", "Anand", "Hum Aapke Hain Koun", "Kuch Kuch Hota Hai", "Andaz Apna Apna"],
+        "4": ["Pakeezah", "Guide", "Zanjeer", "Don", "Amar Akbar Anthony", "Taare Zameen Par", "Rang De Basanti", "Zindagi Na Milegi Dobara", "Dil Chahta Hai", "Hera Pheri"],
+        "5": ["Pyaasa", "Awaara", "Shree 420", "Gangs of Wasseypur", "Queen", "Swades", "Chak De India", "Jab We Met", "PK", "Bajrangi Bhaijaan", "Gol Maal", "Do Bigha Zamin", "Madhumati", "Naya Daur", "Chupke Chupke", "Padosan", "Barfi", "Black", "Sahib Bibi Aur Ghulam", "Umrao Jaan", "Masoom", "Arth", "Bandini", "Satya", "Jaane Bhi Do Yaaro", "Ardh Satya", "Lage Raho Munna Bhai|Munna Bhai"],
+        "6": ["Kaagaz Ke Phool"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,714 @@
+{
+  "category": "sports",
+  "questions": [
+    {
+      "id": "spo-sport-played-at-the-summer-olympics-now-or-in-the-past",
+      "difficulty": "easy",
+      "prompt": "Name a sport played at the Summer Olympics, now or in the past",
+      "explanation": "The programme changes: tug of war was once an Olympic sport.",
+      "tiers": {
+        "1": ["Athletics|Track and field|Running", "Swimming", "Football|Soccer", "Gymnastics"],
+        "2": ["Basketball", "Tennis", "Volleyball", "Boxing"],
+        "3": ["Cycling", "Wrestling", "Fencing", "Archery", "Rowing", "Weightlifting", "Hockey|Field hockey", "Badminton", "Table tennis", "Judo", "Diving"],
+        "4": ["Golf", "Taekwondo", "Shooting", "Sailing", "Handball", "Water polo", "Triathlon", "Equestrian", "Canoeing|Kayaking", "Rugby|Rugby sevens"],
+        "5": ["Skateboarding", "Surfing", "Sport climbing|Climbing", "Breaking|Breakdancing", "Baseball", "Softball", "Modern pentathlon", "Karate", "Cricket", "Polo", "Croquet", "Lacrosse", "Jeu de paume", "Rackets", "Motorboating", "Basque pelota", "Roque"],
+        "6": ["Tug of war"]
+      }
+    },
+    {
+      "id": "spo-sport-on-the-winter-olympics-programme",
+      "difficulty": "medium",
+      "prompt": "Name a sport on the Winter Olympics programme",
+      "explanation": "The first Winter Games were held at Chamonix in 1924.",
+      "tiers": {
+        "1": ["Skiing|Alpine skiing", "Ice hockey", "Figure skating"],
+        "2": ["Snowboarding"],
+        "3": ["Curling", "Speed skating", "Ski jumping"],
+        "4": ["Bobsleigh|Bobsled", "Biathlon", "Luge"],
+        "5": ["Skeleton", "Cross-country skiing", "Freestyle skiing", "Short track|Short track speed skating", "Ski mountaineering|Skimo"],
+        "6": ["Nordic combined"]
+      }
+    },
+    {
+      "id": "spo-country-that-won-the-mens-fifa-world-cup-before-2026",
+      "difficulty": "medium",
+      "prompt": "Name a country that won the men's FIFA World Cup before 2026",
+      "explanation": "Brazil leads with five titles.",
+      "tiers": {
+        "1": ["Brazil"],
+        "2": ["Germany|West Germany", "Argentina"],
+        "3": ["France", "Italy"],
+        "4": ["England", "Spain"],
+        "6": ["Uruguay"]
+      }
+    },
+    {
+      "id": "spo-country-that-has-hosted-or-co-hosted-the-mens-fifa-world-cup",
+      "difficulty": "medium",
+      "prompt": "Name a country that has hosted or co-hosted the men's FIFA World Cup",
+      "explanation": "The tournament has been held since 1930.",
+      "tiers": {
+        "1": ["Brazil", "Qatar"],
+        "2": ["Germany|West Germany", "Russia", "South Africa"],
+        "3": ["United States|USA|US|America", "Mexico", "France"],
+        "4": ["England|United Kingdom|UK|Britain", "Italy", "Japan", "South Korea|Korea", "Canada"],
+        "5": ["Argentina", "Spain", "Switzerland", "Sweden", "Chile"],
+        "6": ["Uruguay"]
+      }
+    },
+    {
+      "id": "spo-city-that-has-hosted-the-summer-olympics",
+      "difficulty": "medium",
+      "prompt": "Name a city that has hosted the Summer Olympics",
+      "explanation": "London and Paris have each hosted three times.",
+      "tiers": {
+        "1": ["London", "Paris", "Tokyo"],
+        "2": ["Beijing", "Rio de Janeiro|Rio", "Athens"],
+        "3": ["Los Angeles|LA", "Sydney", "Barcelona"],
+        "4": ["Atlanta", "Seoul", "Moscow", "Berlin"],
+        "5": ["Montreal", "Munich", "Rome", "Mexico City", "Saint Louis", "Stockholm", "Amsterdam", "Helsinki", "Melbourne"],
+        "6": ["Antwerp"]
+      }
+    },
+    {
+      "id": "spo-team-that-has-played-in-the-indian-premier-league",
+      "difficulty": "easy",
+      "prompt": "Name a team that has played in the Indian Premier League",
+      "explanation": "The IPL began in 2008; several franchises have since folded or been renamed.",
+      "tiers": {
+        "1": ["Chennai Super Kings|CSK", "Mumbai Indians|MI", "Royal Challengers Bengaluru|Royal Challengers Bangalore|RCB"],
+        "2": ["Kolkata Knight Riders|KKR"],
+        "3": ["Rajasthan Royals|RR", "Sunrisers Hyderabad|SRH", "Delhi Capitals|DC|Delhi Daredevils"],
+        "4": ["Punjab Kings|PBKS|Kings XI Punjab|KXIP", "Gujarat Titans|GT", "Lucknow Super Giants|LSG"],
+        "5": ["Deccan Chargers", "Pune Warriors India|Pune Warriors", "Rising Pune Supergiant|Rising Pune Supergiants|RPS", "Gujarat Lions"],
+        "6": ["Kochi Tuskers Kerala|Kochi Tuskers"]
+      }
+    },
+    {
+      "id": "spo-country-that-has-won-the-mens-cricket-world-cup-50-overs",
+      "difficulty": "medium",
+      "prompt": "Name a country that has won the men's Cricket World Cup (50 overs)",
+      "explanation": "Six nations had won it up to 2023.",
+      "tiers": {
+        "1": ["India", "Australia"],
+        "2": ["England"],
+        "3": ["Sri Lanka", "Pakistan"],
+        "6": ["West Indies"]
+      }
+    },
+    {
+      "id": "spo-one-of-tenniss-four-grand-slam-tournaments",
+      "difficulty": "easy",
+      "prompt": "Name one of tennis's four Grand Slam tournaments",
+      "explanation": "The four are spread through the year and played on hard courts, clay and grass.",
+      "tiers": {
+        "1": ["Wimbledon"],
+        "3": ["US Open"],
+        "4": ["Australian Open"],
+        "6": ["French Open|Roland Garros"]
+      }
+    },
+    {
+      "id": "spo-one-of-golfs-four-mens-major-championships",
+      "difficulty": "medium",
+      "prompt": "Name one of golf's four men's major championships",
+      "explanation": "The majors are the Masters, PGA Championship, US Open and The Open.",
+      "tiers": {
+        "1": ["The Masters|Masters"],
+        "3": ["US Open"],
+        "4": ["The Open|British Open|Open Championship"],
+        "6": ["PGA Championship|PGA"]
+      }
+    },
+    {
+      "id": "spo-swimming-stroke",
+      "difficulty": "easy",
+      "prompt": "Name a swimming stroke",
+      "explanation": "Competitions use four strokes; others are swum for leisure or safety.",
+      "tiers": {
+        "1": ["Freestyle|Front crawl|Crawl", "Butterfly"],
+        "2": ["Backstroke"],
+        "3": ["Breaststroke"],
+        "5": ["Doggy paddle|Dog paddle", "Sidestroke", "Elementary backstroke", "Combat side stroke"],
+        "6": ["Trudgen"]
+      }
+    },
+    {
+      "id": "spo-way-a-batter-can-be-given-out-in-cricket",
+      "difficulty": "medium",
+      "prompt": "Name a way a batter can be given out in cricket",
+      "explanation": "The Laws of Cricket list several modes of dismissal.",
+      "tiers": {
+        "1": ["Bowled", "Caught"],
+        "2": ["LBW|Leg before wicket"],
+        "3": ["Run out", "Stumped"],
+        "4": ["Hit wicket"],
+        "5": ["Obstructing the field|Handled the ball", "Timed out", "Retired out"],
+        "6": ["Hit the ball twice"]
+      }
+    },
+    {
+      "id": "spo-fielding-position-in-cricket",
+      "difficulty": "medium",
+      "prompt": "Name a fielding position in cricket",
+      "explanation": "Fielding positions carry some of sport's strangest names.",
+      "tiers": {
+        "1": ["Wicketkeeper|Keeper", "Slip"],
+        "2": ["Silly point", "Gully", "Point"],
+        "3": ["Cover", "Mid on", "Mid off", "Third man", "Long on", "Long off"],
+        "4": ["Square leg", "Fine leg", "Mid wicket"],
+        "5": ["Short leg", "Leg slip", "Extra cover", "Deep square leg", "Cow corner", "Backward point", "Long leg", "Fly slip", "Silly mid on", "Silly mid off", "Sweeper", "Deep cover", "Short fine leg", "Forward short leg", "Deep mid wicket"],
+        "6": ["Long stop"]
+      }
+    },
+    {
+      "id": "spo-position-in-association-football",
+      "difficulty": "easy",
+      "prompt": "Name a position in association football",
+      "explanation": "Modern football has many specialised roles.",
+      "tiers": {
+        "1": ["Goalkeeper|Keeper", "Striker|Forward", "Defender"],
+        "2": ["Midfielder"],
+        "3": ["Winger", "Full back|Right back|Left back"],
+        "4": ["Centre back|Center back|Centre half"],
+        "5": ["Wing back", "Sweeper", "Defensive midfielder|Holding midfielder", "Attacking midfielder", "False nine", "Libero", "Box to box midfielder", "Deep lying playmaker|Regista", "Inside forward", "Second striker", "Target man", "Mezzala"],
+        "6": ["Trequartista"]
+      }
+    },
+    {
+      "id": "spo-club-that-has-won-the-european-cup-or-champions-league-up-to-2025",
+      "difficulty": "medium",
+      "prompt": "Name a club that has won the European Cup or Champions League, up to 2025",
+      "explanation": "Real Madrid has the most titles by a wide margin.",
+      "tiers": {
+        "1": ["Real Madrid", "Barcelona"],
+        "2": ["Liverpool", "Manchester City|Man City"],
+        "3": ["AC Milan|Milan", "Bayern Munich|Bayern", "Manchester United|Man United"],
+        "4": ["Chelsea", "Inter Milan|Inter|Internazionale", "Ajax", "Juventus", "Paris Saint-Germain|PSG"],
+        "5": ["Porto", "Borussia Dortmund|Dortmund", "Benfica", "Celtic", "Aston Villa", "Hamburg", "Marseille", "PSV|PSV Eindhoven", "Feyenoord", "Red Star Belgrade", "Steaua Bucharest"],
+        "6": ["Nottingham Forest"]
+      }
+    },
+    {
+      "id": "spo-club-that-played-in-the-premier-league-before-2026",
+      "difficulty": "easy",
+      "prompt": "Name a club that played in the Premier League before 2026",
+      "explanation": "The Premier League began in 1992.",
+      "tiers": {
+        "1": ["Manchester United|Man United", "Liverpool", "Arsenal", "Chelsea", "Manchester City|Man City"],
+        "2": ["Tottenham Hotspur|Tottenham|Spurs"],
+        "3": ["Everton", "Newcastle United|Newcastle", "Aston Villa", "Leicester City|Leicester", "West Ham United|West Ham"],
+        "4": ["Leeds United|Leeds", "Southampton", "Brighton|Brighton and Hove Albion", "Crystal Palace", "Wolves|Wolverhampton Wanderers", "Fulham", "Brentford"],
+        "5": ["Burnley", "Watford", "Norwich City|Norwich", "West Bromwich Albion|West Brom", "Stoke City|Stoke", "Sunderland", "Bournemouth", "Nottingham Forest", "Sheffield United", "Blackburn Rovers|Blackburn", "Swansea City|Swansea", "Hull City|Hull", "Cardiff City|Cardiff", "Middlesbrough", "Derby County|Derby", "Coventry City|Coventry", "Queens Park Rangers|QPR", "Bolton Wanderers|Bolton", "Wigan Athletic|Wigan", "Portsmouth", "Charlton Athletic|Charlton", "Birmingham City|Birmingham", "Reading", "Sheffield Wednesday", "Ipswich Town|Ipswich", "Barnsley", "Blackpool", "Bradford City|Bradford", "Oldham Athletic|Oldham", "Wimbledon", "Huddersfield Town|Huddersfield", "Luton Town|Luton"],
+        "6": ["Swindon Town|Swindon"]
+      }
+    },
+    {
+      "id": "spo-current-nba-team",
+      "difficulty": "easy",
+      "prompt": "Name a current NBA team",
+      "explanation": "The NBA has 30 teams in the United States and Canada.",
+      "tiers": {
+        "1": ["Los Angeles Lakers|Lakers", "Chicago Bulls|Bulls", "Golden State Warriors|Warriors"],
+        "2": ["Boston Celtics|Celtics", "Miami Heat|Heat"],
+        "3": ["New York Knicks|Knicks", "Toronto Raptors|Raptors", "Brooklyn Nets|Nets", "San Antonio Spurs|Spurs", "Cleveland Cavaliers|Cavaliers|Cavs"],
+        "4": ["Dallas Mavericks|Mavericks|Mavs", "Houston Rockets|Rockets", "Philadelphia 76ers|76ers|Sixers", "Milwaukee Bucks|Bucks", "Denver Nuggets|Nuggets", "Phoenix Suns|Suns", "Oklahoma City Thunder|Thunder"],
+        "5": ["Los Angeles Clippers|LA Clippers|Clippers", "Atlanta Hawks|Hawks", "Detroit Pistons|Pistons", "Minnesota Timberwolves|Timberwolves|Wolves", "New Orleans Pelicans|Pelicans", "Orlando Magic|Magic", "Utah Jazz|Jazz", "Portland Trail Blazers|Trail Blazers|Blazers", "Indiana Pacers|Pacers", "Memphis Grizzlies|Grizzlies", "Sacramento Kings|Kings", "Washington Wizards|Wizards"],
+        "6": ["Charlotte Hornets|Hornets"]
+      }
+    },
+    {
+      "id": "spo-current-nfl-team",
+      "difficulty": "medium",
+      "prompt": "Name a current NFL team",
+      "explanation": "The NFL has 32 teams split into two conferences.",
+      "tiers": {
+        "1": ["Dallas Cowboys|Cowboys", "New England Patriots|Patriots", "Kansas City Chiefs|Chiefs"],
+        "2": ["Green Bay Packers|Packers", "San Francisco 49ers|49ers|Niners"],
+        "3": ["Philadelphia Eagles|Eagles", "Seattle Seahawks|Seahawks", "Pittsburgh Steelers|Steelers", "Miami Dolphins|Dolphins", "New York Giants|Giants"],
+        "4": ["Buffalo Bills|Bills", "Chicago Bears|Bears", "Denver Broncos|Broncos", "New York Jets|Jets", "Los Angeles Rams|Rams", "Las Vegas Raiders|Raiders"],
+        "5": ["Baltimore Ravens|Ravens", "Detroit Lions|Lions", "Minnesota Vikings|Vikings", "Cleveland Browns|Browns", "Cincinnati Bengals|Bengals", "Tampa Bay Buccaneers|Buccaneers|Bucs", "New Orleans Saints|Saints", "Atlanta Falcons|Falcons", "Carolina Panthers|Panthers", "Houston Texans|Texans", "Indianapolis Colts|Colts", "Jacksonville Jaguars|Jaguars", "Los Angeles Chargers|Chargers", "Tennessee Titans|Titans", "Washington Commanders|Commanders"],
+        "6": ["Arizona Cardinals|Cardinals"]
+      }
+    },
+    {
+      "id": "spo-driver-who-won-the-formula-1-world-championship-before-2025",
+      "difficulty": "medium",
+      "prompt": "Name a driver who won the Formula 1 World Championship before 2025",
+      "explanation": "The world championship began in 1950.",
+      "tiers": {
+        "1": ["Lewis Hamilton|Hamilton", "Michael Schumacher|Schumacher", "Max Verstappen|Verstappen"],
+        "2": ["Ayrton Senna|Senna", "Sebastian Vettel|Vettel"],
+        "3": ["Fernando Alonso|Alonso", "Niki Lauda|Lauda", "Alain Prost|Prost"],
+        "4": ["Kimi Raikkonen|Raikkonen", "Jenson Button|Button", "Nico Rosberg", "James Hunt|Hunt"],
+        "5": ["Juan Manuel Fangio|Fangio", "Nigel Mansell|Mansell", "Damon Hill", "Mika Hakkinen|Hakkinen", "Jackie Stewart|Stewart", "Nelson Piquet|Piquet", "Emerson Fittipaldi|Fittipaldi", "Jim Clark|Clark", "Jacques Villeneuve|Villeneuve", "Nino Farina|Farina", "Alberto Ascari|Ascari", "Mike Hawthorn|Hawthorn", "Jack Brabham|Brabham", "Phil Hill", "Graham Hill", "John Surtees|Surtees", "Denny Hulme|Hulme", "Mario Andretti|Andretti", "Jody Scheckter|Scheckter", "Alan Jones", "Keke Rosberg"],
+        "6": ["Jochen Rindt|Rindt"]
+      }
+    },
+    {
+      "id": "spo-circuit-that-has-hosted-a-formula-1-grand-prix",
+      "difficulty": "medium",
+      "prompt": "Name a circuit that has hosted a Formula 1 Grand Prix",
+      "explanation": "Monza and Silverstone have been part of the championship since 1950.",
+      "tiers": {
+        "1": ["Monaco|Monte Carlo", "Silverstone", "Monza"],
+        "2": ["Spa|Spa-Francorchamps", "Suzuka"],
+        "3": ["Interlagos", "Bahrain|Sakhir", "Abu Dhabi|Yas Marina", "Las Vegas"],
+        "4": ["Nurburgring", "Circuit of the Americas|COTA|Austin", "Singapore|Marina Bay", "Melbourne|Albert Park", "Zandvoort", "Imola"],
+        "5": ["Hockenheim|Hockenheimring", "Red Bull Ring|Spielberg|Osterreichring|A1 Ring", "Hungaroring", "Baku", "Jeddah", "Miami", "Montreal|Circuit Gilles Villeneuve", "Barcelona|Catalunya", "Sepang", "Madring|Madrid", "Estoril", "Jerez", "Kyalami", "Watkins Glen", "Magny-Cours", "Paul Ricard|Le Castellet", "Buddh|Buddh International Circuit", "Istanbul Park|Istanbul", "Sochi", "Shanghai", "Lusail|Losail|Qatar", "Mugello", "Portimao|Algarve", "Fuji", "Indianapolis", "Long Beach", "Adelaide", "Valencia", "Korea|Yeongam", "Zeltweg", "Zolder", "Anderstorp", "Jarama", "Aintree", "Reims", "Mexico City|Hermanos Rodriguez", "Donington Park|Donington", "Mosport", "Dijon|Dijon Prenois", "Montjuic"],
+        "6": ["Brands Hatch"]
+      }
+    },
+    {
+      "id": "spo-sport-played-with-a-racket-or-paddle",
+      "difficulty": "easy",
+      "prompt": "Name a sport played with a racket or paddle",
+      "explanation": "Racket sports range from Wimbledon tennis to fast-growing pickleball.",
+      "tiers": {
+        "1": ["Tennis", "Badminton"],
+        "2": ["Table tennis|Ping pong"],
+        "3": ["Squash", "Pickleball", "Padel"],
+        "4": ["Racquetball"],
+        "5": ["Beach tennis", "Paddle tennis", "Rackets", "Soft tennis", "Speedminton|Crossminton", "Racketlon", "Frontenis", "Matkot", "Platform tennis", "Stickball", "Speed-ball"],
+        "6": ["Real tennis|Court tennis"]
+      }
+    },
+    {
+      "id": "spo-martial-art-or-combat-sport",
+      "difficulty": "easy",
+      "prompt": "Name a martial art or combat sport",
+      "explanation": "Some are Olympic sports; others are living traditions.",
+      "tiers": {
+        "1": ["Karate", "Judo", "Boxing"],
+        "2": ["Taekwondo", "Kung fu", "Wrestling"],
+        "3": ["Muay Thai|Thai boxing", "Jiu jitsu|Jujitsu|Brazilian jiu jitsu|BJJ", "Kickboxing", "MMA|Mixed martial arts"],
+        "4": ["Aikido", "Krav Maga", "Capoeira", "Kendo", "Tai chi", "Sumo", "Wing Chun"],
+        "5": ["Sambo", "Kalaripayattu", "Jeet Kune Do", "Hapkido", "Silat", "Eskrima|Arnis|Kali", "Ninjutsu", "Wushu", "Fencing", "Savate", "Systema", "Kyudo", "Iaido", "Bokator", "Lethwei", "Gatka", "Thang-ta", "Shaolin", "Glima", "Pankration", "Silambam", "Vovinam", "Naginata"],
+        "6": ["Bartitsu"]
+      }
+    },
+    {
+      "id": "spo-apparatus-in-artistic-gymnastics",
+      "difficulty": "medium",
+      "prompt": "Name an apparatus in artistic gymnastics",
+      "explanation": "Men compete on six apparatus and women on four.",
+      "tiers": {
+        "1": ["Balance beam|Beam", "Parallel bars"],
+        "2": ["Uneven bars|Asymmetric bars", "Vault"],
+        "3": ["Rings|Still rings", "Pommel horse"],
+        "4": ["High bar|Horizontal bar"],
+        "6": ["Floor|Floor exercise"]
+      }
+    },
+    {
+      "id": "spo-athletics-field-event",
+      "difficulty": "medium",
+      "prompt": "Name an athletics field event",
+      "explanation": "Field events involve jumping or throwing.",
+      "tiers": {
+        "1": ["Long jump", "High jump"],
+        "2": ["Javelin", "Shot put"],
+        "3": ["Pole vault", "Discus"],
+        "4": ["Triple jump"],
+        "6": ["Hammer throw|Hammer"]
+      }
+    },
+    {
+      "id": "spo-one-of-the-ten-events-of-the-decathlon",
+      "difficulty": "hard",
+      "prompt": "Name one of the ten events of the decathlon",
+      "explanation": "The decathlon crowns the best all-round athlete over two days.",
+      "tiers": {
+        "1": ["Long jump", "High jump", "100 metres|100m"],
+        "2": ["Shot put", "Javelin"],
+        "3": ["Pole vault", "Discus"],
+        "4": ["400 metres|400m", "1500 metres|1500m"],
+        "6": ["110 metres hurdles|110m hurdles|Hurdles"]
+      }
+    },
+    {
+      "id": "spo-one-of-the-seven-events-of-the-womens-heptathlon",
+      "difficulty": "hard",
+      "prompt": "Name one of the seven events of the women's heptathlon",
+      "explanation": "The heptathlon spreads seven events over two days.",
+      "tiers": {
+        "1": ["Long jump", "High jump"],
+        "2": ["Javelin", "Shot put"],
+        "3": ["100 metres hurdles|100m hurdles|Hurdles"],
+        "4": ["800 metres|800m"],
+        "6": ["200 metres|200m"]
+      }
+    },
+    {
+      "id": "spo-golf-term-for-a-score-on-a-hole",
+      "difficulty": "medium",
+      "prompt": "Name a golf term for a score on a hole",
+      "explanation": "Golf names scores by how they compare with par.",
+      "tiers": {
+        "1": ["Birdie", "Par"],
+        "2": ["Eagle", "Bogey"],
+        "3": ["Albatross|Double eagle", "Hole in one|Ace"],
+        "4": ["Double bogey"],
+        "5": ["Triple bogey", "Quadruple bogey", "Snowman"],
+        "6": ["Condor"]
+      }
+    },
+    {
+      "id": "spo-term-used-when-scoring-or-calling-a-tennis-match",
+      "difficulty": "medium",
+      "prompt": "Name a term used when scoring or calling a tennis match",
+      "explanation": "Tennis scoring is famously odd: 15, 30, 40, game.",
+      "tiers": {
+        "1": ["Love", "Deuce"],
+        "2": ["Advantage|Ad", "Ace"],
+        "3": ["Game", "Set", "Match"],
+        "4": ["Fault", "Double fault", "Let", "Break point|Break"],
+        "5": ["Tie break|Tiebreak", "Out", "Match point", "Set point", "Ad in", "Ad out", "All", "Break back", "Foot fault"],
+        "6": ["Bagel"]
+      }
+    },
+    {
+      "id": "spo-mens-test-playing-cricket-nation",
+      "difficulty": "medium",
+      "prompt": "Name a men's Test-playing cricket nation",
+      "explanation": "Twelve teams hold full ICC membership and Test status.",
+      "tiers": {
+        "1": ["India", "Australia", "England"],
+        "2": ["Pakistan", "South Africa"],
+        "3": ["New Zealand", "Sri Lanka", "West Indies"],
+        "4": ["Bangladesh"],
+        "5": ["Afghanistan", "Zimbabwe"],
+        "6": ["Ireland"]
+      }
+    },
+    {
+      "id": "spo-one-of-cyclings-five-monument-classics",
+      "difficulty": "hard",
+      "prompt": "Name one of cycling's five Monument classics",
+      "explanation": "The Monuments are the oldest and most prestigious one-day races.",
+      "tiers": {
+        "1": ["Paris-Roubaix"],
+        "2": ["Tour of Flanders|Ronde van Vlaanderen"],
+        "3": ["Milan-San Remo"],
+        "4": ["Liege-Bastogne-Liege"],
+        "6": ["Il Lombardia|Giro di Lombardia|Tour of Lombardy"]
+      }
+    },
+    {
+      "id": "spo-one-of-the-seven-world-marathon-majors",
+      "difficulty": "hard",
+      "prompt": "Name one of the seven World Marathon Majors",
+      "explanation": "Sydney became the seventh major in 2025.",
+      "tiers": {
+        "1": ["Boston|Boston Marathon"],
+        "2": ["London|London Marathon", "New York|New York City|New York City Marathon"],
+        "3": ["Berlin|Berlin Marathon", "Chicago|Chicago Marathon"],
+        "4": ["Tokyo|Tokyo Marathon"],
+        "6": ["Sydney|Sydney Marathon"]
+      }
+    },
+    {
+      "id": "spo-player-who-won-the-mens-ballon-dor-before-2026",
+      "difficulty": "medium",
+      "prompt": "Name a player who won the men's Ballon d'Or before 2026",
+      "explanation": "The award has been presented since 1956.",
+      "tiers": {
+        "1": ["Lionel Messi|Messi", "Cristiano Ronaldo|Ronaldo"],
+        "3": ["Zinedine Zidane|Zidane", "Ronaldinho", "Luka Modric|Modric", "Karim Benzema|Benzema"],
+        "4": ["Johan Cruyff|Cruyff", "Kaka", "Rodri", "Ousmane Dembele|Dembele", "Michel Platini|Platini"],
+        "5": ["Franz Beckenbauer|Beckenbauer", "Marco van Basten|van Basten", "George Best|Best", "Fabio Cannavaro|Cannavaro", "Michael Owen|Owen", "Eusebio", "Pavel Nedved|Nedved", "Andriy Shevchenko|Shevchenko", "Ronaldo Nazario|Ronaldo Nazario de Lima", "Roberto Baggio|Baggio", "Luis Figo|Figo", "Ruud Gullit|Gullit", "Stanley Matthews|Matthews", "Alfredo Di Stefano|Di Stefano", "Raymond Kopa|Kopa", "Luis Suarez", "Omar Sivori|Sivori", "Josef Masopust|Masopust", "Denis Law|Law", "Bobby Charlton|Charlton", "Florian Albert", "Gianni Rivera|Rivera", "Gerd Muller|Muller", "Oleg Blokhin|Blokhin", "Allan Simonsen|Simonsen", "Kevin Keegan|Keegan", "Karl-Heinz Rummenigge|Rummenigge", "Paolo Rossi|Rossi", "Igor Belanov|Belanov", "Jean-Pierre Papin|Papin", "Lothar Matthaus|Matthaus", "Hristo Stoichkov|Stoichkov", "George Weah|Weah", "Matthias Sammer|Sammer", "Rivaldo"],
+        "6": ["Lev Yashin|Yashin"]
+      }
+    },
+    {
+      "id": "spo-position-in-baseball",
+      "difficulty": "medium",
+      "prompt": "Name a position in baseball",
+      "explanation": "Nine fielders take the field, and some leagues add a designated hitter.",
+      "tiers": {
+        "1": ["Pitcher", "Catcher"],
+        "2": ["Shortstop", "First base|First baseman"],
+        "3": ["Third base|Third baseman", "Second base|Second baseman"],
+        "4": ["Center field|Centre field|Center fielder", "Left field|Left fielder", "Right field|Right fielder"],
+        "5": ["Outfield|Outfielder", "Infield|Infielder", "Relief pitcher|Reliever", "Closer", "Utility player"],
+        "6": ["Designated hitter|DH"]
+      }
+    },
+    {
+      "id": "spo-position-in-basketball",
+      "difficulty": "medium",
+      "prompt": "Name a position in basketball",
+      "explanation": "Teams field five players: two guards, two forwards and a center.",
+      "tiers": {
+        "1": ["Point guard"],
+        "2": ["Center|Centre"],
+        "3": ["Shooting guard", "Guard", "Forward"],
+        "4": ["Small forward"],
+        "5": ["Power forward", "Combo guard", "Swingman|Wing", "Stretch four"],
+        "6": ["Point forward"]
+      }
+    },
+    {
+      "id": "spo-position-in-rugby-union",
+      "difficulty": "hard",
+      "prompt": "Name a position in rugby union",
+      "explanation": "A rugby union side has fifteen players in ten named positions.",
+      "tiers": {
+        "1": ["Fly half|Stand off", "Scrum half"],
+        "2": ["Hooker", "Prop"],
+        "3": ["Full back|Fullback", "Wing|Winger"],
+        "4": ["Lock|Second row", "Flanker"],
+        "5": ["Number eight|Number 8|No 8", "Centre|Center", "Tighthead prop", "Openside flanker", "Blindside flanker", "Inside centre", "Outside centre"],
+        "6": ["Loosehead prop"]
+      }
+    },
+    {
+      "id": "spo-country-that-won-the-mens-rugby-world-cup-up-to-2023",
+      "difficulty": "medium",
+      "prompt": "Name a country that won the men's Rugby World Cup up to 2023",
+      "explanation": "Only four nations had lifted the Webb Ellis Cup by 2023.",
+      "tiers": {
+        "1": ["New Zealand"],
+        "2": ["South Africa"],
+        "4": ["England"],
+        "6": ["Australia"]
+      }
+    },
+    {
+      "id": "spo-team-that-has-won-the-formula-1-constructors-championship",
+      "difficulty": "hard",
+      "prompt": "Name a team that has won the Formula 1 Constructors' Championship",
+      "explanation": "The constructors' title has been awarded since 1958.",
+      "tiers": {
+        "1": ["Ferrari", "Mercedes", "Red Bull|Red Bull Racing"],
+        "2": ["McLaren"],
+        "4": ["Williams", "Renault"],
+        "5": ["Lotus", "Brawn|Brawn GP", "Benetton", "Brabham", "Cooper", "Tyrrell", "Matra", "BRM"],
+        "6": ["Vanwall"]
+      }
+    },
+    {
+      "id": "spo-sport-with-the-word-ball-in-its-name",
+      "difficulty": "easy",
+      "prompt": "Name a sport with the word \"ball\" in its name",
+      "explanation": "Football alone comes in several codes.",
+      "tiers": {
+        "1": ["Football", "Basketball", "Baseball"],
+        "2": ["Volleyball"],
+        "3": ["Handball", "Netball", "Softball", "Dodgeball"],
+        "4": ["Pickleball", "Racquetball", "Paintball"],
+        "5": ["Korfball", "Stickball", "Kickball", "Floorball", "Bossaball", "Goalball", "Fistball", "Teqball", "Rollerball", "Wallyball", "Speedball", "Broomball", "Pushball"],
+        "6": ["Tchoukball"]
+      }
+    },
+    {
+      "id": "spo-famous-sports-stadium-or-ground",
+      "difficulty": "medium",
+      "prompt": "Name a famous sports stadium or ground",
+      "explanation": "Great venues become characters in their own right.",
+      "tiers": {
+        "1": ["Wembley|Wembley Stadium", "Camp Nou", "Old Trafford"],
+        "2": ["Lord's", "Maracana", "Santiago Bernabeu|Bernabeu"],
+        "3": ["Eden Gardens", "Melbourne Cricket Ground|MCG", "Anfield", "San Siro", "Narendra Modi Stadium|Motera", "Wankhede"],
+        "4": ["Madison Square Garden", "Allianz Arena", "Emirates Stadium|Emirates", "Stamford Bridge", "Yankee Stadium"],
+        "5": ["Azteca", "Twickenham", "The Oval", "Eden Park", "Fenway Park", "Signal Iduna Park|Westfalenstadion", "Etihad", "Wimbledon Centre Court|Centre Court", "Principality Stadium|Millennium Stadium", "Sydney Cricket Ground|SCG", "Rose Bowl", "Lambeau Field", "Arrowhead", "Soccer City", "Bird's Nest", "Olympiastadion", "Crypto.com Arena|Staples Center", "Celtic Park", "Parc des Princes", "Stade de France", "Lusail", "Chinnaswamy", "Chepauk", "Kotla|Arun Jaitley Stadium", "Salt Lake Stadium", "Hampden Park", "Allianz Riviera", "Wrigley Field"],
+        "6": ["Croke Park"]
+      }
+    },
+    {
+      "id": "spo-man-who-won-the-wimbledon-singles-title-from-2000-to-2025",
+      "difficulty": "hard",
+      "prompt": "Name a man who won the Wimbledon singles title from 2000 to 2025",
+      "explanation": "Roger Federer won eight times, a record for men.",
+      "tiers": {
+        "1": ["Roger Federer|Federer", "Novak Djokovic|Djokovic"],
+        "2": ["Rafael Nadal|Nadal", "Carlos Alcaraz|Alcaraz"],
+        "3": ["Andy Murray|Murray"],
+        "4": ["Jannik Sinner|Sinner"],
+        "5": ["Pete Sampras|Sampras", "Lleyton Hewitt|Hewitt"],
+        "6": ["Goran Ivanisevic|Ivanisevic"]
+      }
+    },
+    {
+      "id": "spo-chess-world-champion-who-held-the-title-before-2026",
+      "difficulty": "hard",
+      "prompt": "Name a chess world champion who held the title before 2026",
+      "explanation": "The official line of champions began with Steinitz in 1886.",
+      "tiers": {
+        "1": ["Magnus Carlsen|Carlsen", "Garry Kasparov|Kasparov"],
+        "2": ["Bobby Fischer|Fischer"],
+        "3": ["Viswanathan Anand|Anand", "D Gukesh|Gukesh|Dommaraju Gukesh"],
+        "4": ["Anatoly Karpov|Karpov", "Ding Liren|Ding"],
+        "5": ["Vladimir Kramnik|Kramnik", "Mikhail Tal|Tal", "Jose Raul Capablanca|Capablanca", "Boris Spassky|Spassky", "Wilhelm Steinitz|Steinitz", "Emanuel Lasker|Lasker", "Alexander Alekhine|Alekhine", "Mikhail Botvinnik|Botvinnik", "Vasily Smyslov|Smyslov", "Tigran Petrosian|Petrosian", "Alexander Khalifman|Khalifman", "Ruslan Ponomariov|Ponomariov", "Rustam Kasimdzhanov|Kasimdzhanov", "Veselin Topalov|Topalov"],
+        "6": ["Max Euwe|Euwe"]
+      }
+    },
+    {
+      "id": "spo-country-that-has-hosted-the-summer-olympics",
+      "difficulty": "medium",
+      "prompt": "Name a country that has hosted the Summer Olympics",
+      "explanation": "The modern Summer Games began in Athens in 1896.",
+      "tiers": {
+        "1": ["United States|USA|US|America", "China", "Japan"],
+        "2": ["France", "United Kingdom|UK|Britain|England", "Greece", "Brazil"],
+        "3": ["Australia", "Germany", "Spain", "Italy"],
+        "4": ["Canada", "South Korea|Korea", "Russia|Soviet Union|USSR"],
+        "5": ["Mexico", "Sweden", "Belgium", "Netherlands|Holland"],
+        "6": ["Finland"]
+      }
+    },
+    {
+      "id": "spo-country-that-has-hosted-the-winter-olympics",
+      "difficulty": "medium",
+      "prompt": "Name a country that has hosted the Winter Olympics",
+      "explanation": "The Winter Games have been held in Europe, North America and East Asia.",
+      "tiers": {
+        "1": ["Canada", "United States|USA|US|America"],
+        "2": ["Italy", "Switzerland", "Russia"],
+        "3": ["Japan", "France", "China", "Norway"],
+        "4": ["South Korea|Korea", "Austria"],
+        "5": ["Germany"],
+        "6": ["Yugoslavia|Bosnia and Herzegovina|Bosnia"]
+      }
+    },
+    {
+      "id": "spo-water-sport",
+      "difficulty": "easy",
+      "prompt": "Name a water sport",
+      "explanation": "Water sports range from calm paddling to big-wave surfing.",
+      "tiers": {
+        "1": ["Swimming", "Surfing"],
+        "2": ["Water polo", "Diving", "Rowing"],
+        "3": ["Sailing", "Kayaking", "Water skiing", "Scuba diving"],
+        "4": ["Canoeing", "Windsurfing", "Snorkelling|Snorkeling", "Rafting", "Jet skiing"],
+        "5": ["Wakeboarding", "Kitesurfing", "Paddleboarding|Stand up paddleboarding", "Synchronised swimming|Artistic swimming", "Bodyboarding", "Dragon boat racing|Dragon boat", "Yachting", "Cliff diving|High diving", "Open water swimming", "Wild swimming", "Foiling", "Aqua aerobics|Water aerobics"],
+        "6": ["Freediving"]
+      }
+    },
+    {
+      "id": "spo-equestrian-or-horse-based-sport",
+      "difficulty": "medium",
+      "prompt": "Name an equestrian or horse-based sport",
+      "explanation": "Three equestrian disciplines appear at the Olympics.",
+      "tiers": {
+        "1": ["Show jumping|Jumping", "Horse racing"],
+        "2": ["Dressage", "Polo"],
+        "3": ["Eventing|Three day eventing"],
+        "4": ["Rodeo", "Barrel racing"],
+        "5": ["Endurance riding|Endurance", "Vaulting|Equestrian vaulting", "Harness racing", "Reining", "Carriage driving|Driving", "Cutting", "Tent pegging", "Steeplechase", "Horseball", "Polocrosse"],
+        "6": ["Buzkashi"]
+      }
+    },
+    {
+      "id": "spo-colour-of-a-ball-used-in-snooker",
+      "difficulty": "medium",
+      "prompt": "Name the colour of a ball used in snooker",
+      "explanation": "A snooker table starts with fifteen reds, six colours and the white cue ball.",
+      "tiers": {
+        "1": ["Red", "Black"],
+        "2": ["Pink"],
+        "3": ["Blue", "White"],
+        "4": ["Green", "Yellow"],
+        "6": ["Brown"]
+      }
+    },
+    {
+      "id": "spo-term-used-in-darts",
+      "difficulty": "hard",
+      "prompt": "Name a term used in darts",
+      "explanation": "Darts has its own vocabulary, from the oche to the double top.",
+      "tiers": {
+        "1": ["Bullseye|Bull", "One hundred and eighty|180"],
+        "2": ["Double", "Treble|Triple"],
+        "3": ["Checkout", "Bust"],
+        "4": ["Single", "Leg", "Set", "Outer bull"],
+        "5": ["Oche", "Double top", "Nine darter|Nine dart finish", "Shanghai", "Ton", "Flight", "Shaft", "Barrel", "Bed and breakfast", "Robin Hood"],
+        "6": ["Madhouse"]
+      }
+    },
+    {
+      "id": "spo-type-of-punch-in-boxing",
+      "difficulty": "easy",
+      "prompt": "Name a type of punch in boxing",
+      "explanation": "The basic punches are the jab, cross, hook and uppercut.",
+      "tiers": {
+        "1": ["Jab", "Uppercut"],
+        "2": ["Hook"],
+        "3": ["Cross"],
+        "4": ["Haymaker", "Overhand", "Straight"],
+        "5": ["Body shot", "Liver shot", "Rabbit punch", "Check hook", "Counter punch|Counter", "One two", "Shovel hook", "Corkscrew punch"],
+        "6": ["Bolo punch"]
+      }
+    },
+    {
+      "id": "spo-basketball-shot-or-move",
+      "difficulty": "easy",
+      "prompt": "Name a basketball shot or move",
+      "explanation": "Scoring ranges from the simple layup to the long three.",
+      "tiers": {
+        "1": ["Slam dunk|Dunk", "Layup|Lay up"],
+        "2": ["Three pointer|3 pointer|Three", "Free throw"],
+        "3": ["Jump shot|Jumper", "Alley oop", "Hook shot|Sky hook"],
+        "4": ["Crossover", "Fadeaway"],
+        "5": ["Floater", "Finger roll", "Bank shot", "Step back", "Euro step", "Buzzer beater", "Pick and roll", "Spin move", "Pump fake", "No look pass", "Behind the back", "Tip in", "Put back", "Turnaround", "Up and under"],
+        "6": ["Teardrop"]
+      }
+    },
+    {
+      "id": "spo-cricket-batting-shot",
+      "difficulty": "medium",
+      "prompt": "Name a cricket batting shot",
+      "explanation": "Batting strokes are named for where and how the ball is hit.",
+      "tiers": {
+        "1": ["Cover drive", "Pull shot|Pull", "Sweep"],
+        "2": ["Helicopter shot|Helicopter", "Reverse sweep"],
+        "3": ["Straight drive", "Cut shot|Cut|Square cut", "Hook shot|Hook"],
+        "4": ["Flick", "On drive", "Scoop"],
+        "5": ["Upper cut", "Late cut", "Leg glance|Glance", "Square drive", "Defensive shot|Block|Defence", "Switch hit", "Slog sweep", "Paddle sweep", "Ramp shot|Ramp", "Lofted drive|Lofted shot", "Backfoot punch", "Slog", "Off drive", "Leave"],
+        "6": ["Dilscoop"]
+      }
+    },
+    {
+      "id": "spo-type-of-delivery-bowled-in-cricket",
+      "difficulty": "hard",
+      "prompt": "Name a type of delivery bowled in cricket",
+      "explanation": "Bowlers vary pace, spin, swing and length to deceive batters.",
+      "tiers": {
+        "1": ["Bouncer", "Yorker"],
+        "2": ["Googly"],
+        "3": ["Full toss", "Doosra", "Inswinger", "Outswinger"],
+        "4": ["Leg break|Leg spin", "Off break|Off spin", "Slower ball", "Carrom ball"],
+        "5": ["Beamer", "Flipper", "Top spinner", "Reverse swing", "Leg cutter", "Off cutter", "Arm ball", "Knuckle ball", "Chinaman", "Slider", "Good length", "Zooter", "Cross seam"],
+        "6": ["Teesra"]
+      }
+    },
+    {
+      "id": "spo-famous-annual-sporting-event",
+      "difficulty": "medium",
+      "prompt": "Name a famous annual sporting event",
+      "explanation": "Some events stop whole cities once a year.",
+      "tiers": {
+        "1": ["Super Bowl", "Wimbledon"],
+        "2": ["Tour de France", "Indian Premier League|IPL"],
+        "3": ["The Masters|Masters", "Monaco Grand Prix", "Champions League final"],
+        "4": ["Kentucky Derby", "Grand National", "Boston Marathon", "World Series"],
+        "5": ["Indianapolis 500|Indy 500", "Six Nations", "Le Mans|24 Hours of Le Mans", "NBA Finals", "Melbourne Cup", "Boat Race", "Royal Ascot", "Cheltenham Festival|Cheltenham", "Dakar Rally", "Stanley Cup", "Tour Down Under", "Henley Regatta"],
+        "6": ["Iditarod"]
+      }
+    },
+    {
+      "id": "spo-piece-of-equipment-used-in-cricket",
+      "difficulty": "easy",
+      "prompt": "Name a piece of equipment used in cricket",
+      "explanation": "A batter wears pads, gloves and a helmet and carries a bat.",
+      "tiers": {
+        "1": ["Bat", "Ball"],
+        "2": ["Stumps", "Pads"],
+        "3": ["Helmet", "Gloves"],
+        "4": ["Bails", "Wicket"],
+        "5": ["Abdominal guard|Box", "Thigh pad|Thigh guard", "Spikes|Shoes", "Arm guard", "Chest guard", "Boundary rope", "Bowling machine", "Grip", "Kit bag", "Sweatband"],
+        "6": ["Sight screen"]
+      }
+    }
+  ]
+}

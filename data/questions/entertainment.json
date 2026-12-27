@@ -1,0 +1,730 @@
+{
+  "category": "entertainment",
+  "questions": [
+    {
+      "id": "ent-pixar-feature-film-released-before-2025",
+      "difficulty": "easy",
+      "prompt": "Name a Pixar feature film released before 2025",
+      "explanation": "Pixar's first feature was Toy Story in 1995.",
+      "tiers": {
+        "1": ["Toy Story", "Finding Nemo"],
+        "2": ["Up", "The Incredibles|Incredibles", "Cars", "Monsters Inc", "Inside Out", "Coco"],
+        "3": ["Ratatouille", "WALL-E", "Toy Story 2", "Toy Story 3", "Brave", "Soul"],
+        "4": ["Monsters University", "Finding Dory", "A Bug's Life", "Incredibles 2", "Toy Story 4", "Turning Red"],
+        "5": ["Luca", "Elemental", "Onward", "Inside Out 2", "Cars 2", "Cars 3", "Lightyear"],
+        "6": ["The Good Dinosaur"]
+      }
+    },
+    {
+      "id": "ent-official-disney-princess",
+      "difficulty": "easy",
+      "prompt": "Name an official Disney Princess",
+      "explanation": "Anna and Elsa are hugely popular but are not part of the official Disney Princess line-up.",
+      "tiers": {
+        "1": ["Cinderella", "Ariel", "Snow White"],
+        "2": ["Belle", "Jasmine", "Rapunzel"],
+        "3": ["Mulan", "Aurora|Sleeping Beauty", "Moana"],
+        "4": ["Pocahontas", "Tiana"],
+        "5": ["Merida"],
+        "6": ["Raya"]
+      }
+    },
+    {
+      "id": "ent-one-of-snow-whites-seven-dwarfs",
+      "difficulty": "easy",
+      "prompt": "Name one of Snow White's seven dwarfs",
+      "explanation": "Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy and Dopey.",
+      "tiers": {
+        "1": ["Grumpy", "Dopey"],
+        "2": ["Happy", "Sleepy"],
+        "3": ["Sneezy"],
+        "4": ["Doc"],
+        "6": ["Bashful"]
+      }
+    },
+    {
+      "id": "ent-book-in-the-harry-potter-series",
+      "difficulty": "easy",
+      "prompt": "Name a book in the Harry Potter series",
+      "explanation": "The seven novels were published between 1997 and 2007.",
+      "tiers": {
+        "1": ["Harry Potter and the Philosopher's Stone|Philosopher's Stone|Sorcerer's Stone"],
+        "2": ["Harry Potter and the Chamber of Secrets|Chamber of Secrets", "Harry Potter and the Prisoner of Azkaban|Prisoner of Azkaban"],
+        "3": ["Harry Potter and the Goblet of Fire|Goblet of Fire", "Harry Potter and the Deathly Hallows|Deathly Hallows"],
+        "4": ["Harry Potter and the Half-Blood Prince|Half Blood Prince"],
+        "6": ["Harry Potter and the Order of the Phoenix|Order of the Phoenix"]
+      }
+    },
+    {
+      "id": "ent-one-of-the-four-hogwarts-houses",
+      "difficulty": "easy",
+      "prompt": "Name one of the four Hogwarts houses",
+      "explanation": "New students are sorted into one of four houses.",
+      "tiers": {
+        "1": ["Gryffindor"],
+        "3": ["Slytherin"],
+        "4": ["Hufflepuff"],
+        "6": ["Ravenclaw"]
+      }
+    },
+    {
+      "id": "ent-someone-who-was-a-member-of-the-beatles",
+      "difficulty": "easy",
+      "prompt": "Name someone who was a member of the Beatles",
+      "explanation": "Before the famous four settled, Pete Best and Stuart Sutcliffe were in the band.",
+      "tiers": {
+        "1": ["John Lennon|Lennon|John", "Paul McCartney|McCartney|Paul"],
+        "3": ["Ringo Starr|Ringo", "George Harrison|Harrison|George"],
+        "5": ["Pete Best"],
+        "6": ["Stuart Sutcliffe|Sutcliffe"]
+      }
+    },
+    {
+      "id": "ent-actor-who-played-james-bond-in-an-official-eon-film-before-2025",
+      "difficulty": "easy",
+      "prompt": "Name an actor who played James Bond in an official Eon film before 2025",
+      "explanation": "Six actors held the role between 1962 and 2021.",
+      "tiers": {
+        "1": ["Daniel Craig|Craig", "Sean Connery|Connery"],
+        "2": ["Pierce Brosnan|Brosnan"],
+        "3": ["Roger Moore|Moore"],
+        "4": ["Timothy Dalton|Dalton"],
+        "6": ["George Lazenby|Lazenby"]
+      }
+    },
+    {
+      "id": "ent-one-of-the-six-infinity-stones",
+      "difficulty": "easy",
+      "prompt": "Name one of the six Infinity Stones",
+      "explanation": "Space, Mind, Reality, Power, Time and Soul.",
+      "tiers": {
+        "1": ["Time Stone|Time", "Mind Stone|Mind"],
+        "2": ["Soul Stone|Soul"],
+        "3": ["Power Stone|Power"],
+        "4": ["Space Stone|Space|Tesseract"],
+        "6": ["Reality Stone|Reality|Aether"]
+      }
+    },
+    {
+      "id": "ent-one-of-the-six-main-characters-of-friends",
+      "difficulty": "easy",
+      "prompt": "Name one of the six main characters of Friends",
+      "explanation": "The sitcom ran for ten seasons from 1994 to 2004.",
+      "tiers": {
+        "1": ["Joey Tribbiani|Joey", "Rachel Green|Rachel"],
+        "2": ["Ross Geller|Ross", "Chandler Bing|Chandler"],
+        "3": ["Monica Geller|Monica"],
+        "6": ["Phoebe Buffay|Phoebe"]
+      }
+    },
+    {
+      "id": "ent-one-of-the-teenage-mutant-ninja-turtles",
+      "difficulty": "easy",
+      "prompt": "Name one of the Teenage Mutant Ninja Turtles",
+      "explanation": "All four are named after Italian Renaissance artists.",
+      "tiers": {
+        "1": ["Leonardo|Leo", "Michelangelo|Mikey"],
+        "2": ["Donatello|Donnie"],
+        "3": ["Raphael|Raph"],
+        "6": ["Venus de Milo|Venus"]
+      }
+    },
+    {
+      "id": "ent-play-by-william-shakespeare",
+      "difficulty": "easy",
+      "prompt": "Name a play by William Shakespeare",
+      "explanation": "Around 38 plays are attributed to Shakespeare, some written with others.",
+      "tiers": {
+        "1": ["Romeo and Juliet", "Hamlet", "Macbeth"],
+        "2": ["Othello", "A Midsummer Night's Dream|Midsummer Nights Dream"],
+        "3": ["King Lear", "Julius Caesar", "The Merchant of Venice|Merchant of Venice", "The Tempest|Tempest"],
+        "4": ["Twelfth Night", "Much Ado About Nothing", "The Taming of the Shrew|Taming of the Shrew", "Richard III|Richard 3", "Henry V|Henry 5", "Antony and Cleopatra", "As You Like It"],
+        "5": ["Titus Andronicus", "The Winter's Tale|Winters Tale", "Measure for Measure", "All's Well That Ends Well", "The Comedy of Errors|Comedy of Errors", "Love's Labour's Lost", "The Merry Wives of Windsor|Merry Wives of Windsor", "Henry IV|Henry 4", "Richard II|Richard 2", "Timon of Athens", "Cymbeline", "Pericles", "The Two Gentlemen of Verona|Two Gentlemen of Verona", "Troilus and Cressida", "Henry VI|Henry 6", "Henry VIII|Henry 8", "King John", "The Two Noble Kinsmen|Two Noble Kinsmen"],
+        "6": ["Coriolanus"]
+      }
+    },
+    {
+      "id": "ent-feature-film-directed-by-christopher-nolan",
+      "difficulty": "hard",
+      "prompt": "Name a feature film directed by Christopher Nolan",
+      "explanation": "Nolan's work runs from the tiny-budget Following to large-format epics.",
+      "tiers": {
+        "1": ["Inception", "Oppenheimer", "Interstellar"],
+        "2": ["The Dark Knight|Dark Knight"],
+        "3": ["Dunkirk", "Tenet", "Batman Begins"],
+        "4": ["The Prestige|Prestige", "Memento", "The Dark Knight Rises|Dark Knight Rises"],
+        "5": ["The Odyssey|Odyssey", "Insomnia"],
+        "6": ["Following"]
+      }
+    },
+    {
+      "id": "ent-feature-film-directed-by-steven-spielberg",
+      "difficulty": "medium",
+      "prompt": "Name a feature film directed by Steven Spielberg",
+      "explanation": "Jaws in 1975 is often called the first summer blockbuster.",
+      "tiers": {
+        "1": ["Jaws", "Jurassic Park", "E.T.|ET|E T the Extra Terrestrial"],
+        "2": ["Schindler's List|Schindlers List", "Saving Private Ryan", "Raiders of the Lost Ark|Indiana Jones"],
+        "3": ["Catch Me If You Can", "Close Encounters of the Third Kind|Close Encounters", "Ready Player One"],
+        "4": ["War of the Worlds", "Lincoln", "Minority Report", "The Terminal|Terminal", "Indiana Jones and the Last Crusade|Last Crusade", "Indiana Jones and the Temple of Doom|Temple of Doom"],
+        "5": ["The Color Purple|Color Purple", "Hook", "The Lost World|Jurassic Park 2", "Munich", "War Horse", "Bridge of Spies", "The BFG|BFG", "West Side Story", "The Fabelmans|Fabelmans", "A.I. Artificial Intelligence|AI", "The Sugarland Express|Sugarland Express", "1941", "Empire of the Sun", "Always", "Amistad", "The Adventures of Tintin|Tintin", "The Post", "Indiana Jones and the Kingdom of the Crystal Skull|Crystal Skull", "Disclosure Day"],
+        "6": ["Duel"]
+      }
+    },
+    {
+      "id": "ent-film-directed-by-quentin-tarantino",
+      "difficulty": "hard",
+      "prompt": "Name a film directed by Quentin Tarantino",
+      "explanation": "Tarantino has said he intends to stop after ten films.",
+      "tiers": {
+        "1": ["Pulp Fiction"],
+        "2": ["Kill Bill|Kill Bill Vol 1|Kill Bill Volume 1|Kill Bill Vol 2|Kill Bill Volume 2", "Django Unchained|Django"],
+        "3": ["Inglourious Basterds|Inglorious Bastards", "Reservoir Dogs"],
+        "4": ["Once Upon a Time in Hollywood", "The Hateful Eight|Hateful Eight"],
+        "5": ["Jackie Brown", "Death Proof"],
+        "6": ["My Best Friend's Birthday"]
+      }
+    },
+    {
+      "id": "ent-feature-film-directed-by-hayao-miyazaki",
+      "difficulty": "hard",
+      "prompt": "Name a feature film directed by Hayao Miyazaki",
+      "explanation": "Miyazaki co-founded Studio Ghibli in 1985.",
+      "tiers": {
+        "1": ["Spirited Away"],
+        "2": ["My Neighbor Totoro|Totoro"],
+        "3": ["Howl's Moving Castle", "Princess Mononoke|Mononoke"],
+        "4": ["Kiki's Delivery Service|Kikis Delivery Service", "Ponyo", "The Boy and the Heron|Boy and the Heron"],
+        "5": ["Castle in the Sky|Laputa", "The Wind Rises|Wind Rises", "Nausicaa of the Valley of the Wind|Nausicaa", "The Castle of Cagliostro|Castle of Cagliostro|Lupin the Third"],
+        "6": ["Porco Rosso"]
+      }
+    },
+    {
+      "id": "ent-best-picture-oscar-winner-released-before-2025",
+      "difficulty": "medium",
+      "prompt": "Name a Best Picture Oscar winner released before 2025",
+      "explanation": "The first Academy Awards honoured films from 1927 and 1928.",
+      "tiers": {
+        "1": ["Titanic", "The Godfather|Godfather", "Forrest Gump"],
+        "2": ["Oppenheimer", "Parasite", "Gladiator", "Schindler's List|Schindlers List"],
+        "3": ["The Lord of the Rings: The Return of the King|Return of the King|Lord of the Rings", "Everything Everywhere All at Once", "Braveheart", "The Silence of the Lambs|Silence of the Lambs", "Casablanca", "Gone with the Wind"],
+        "4": ["Slumdog Millionaire", "Moonlight", "CODA", "12 Years a Slave", "The Departed|Departed", "The King's Speech|Kings Speech", "Ben Hur", "The Sound of Music|Sound of Music", "Rocky", "Green Book", "A Beautiful Mind|Beautiful Mind", "The Godfather Part II|Godfather 2", "No Country for Old Men", "Anora"],
+        "5": ["Spotlight", "Birdman", "Argo", "The Shape of Water|Shape of Water", "The Hurt Locker|Hurt Locker", "Million Dollar Baby", "Chicago", "American Beauty", "Shakespeare in Love", "The English Patient|English Patient", "Dances with Wolves", "Rain Man", "The Last Emperor|Last Emperor", "Gandhi", "Nomadland", "The Artist", "Crash", "Unforgiven", "Platoon", "Amadeus", "Out of Africa", "Lawrence of Arabia", "West Side Story", "My Fair Lady", "The Sting", "One Flew Over the Cuckoo's Nest", "The Broadway Melody", "All Quiet on the Western Front", "Cimarron", "Grand Hotel", "Cavalcade", "It Happened One Night", "Mutiny on the Bounty", "The Great Ziegfeld", "The Life of Emile Zola", "You Can't Take It with You", "Rebecca", "How Green Was My Valley", "Mrs Miniver", "Going My Way", "The Lost Weekend", "The Best Years of Our Lives", "Gentleman's Agreement", "Hamlet", "All the King's Men", "All About Eve", "An American in Paris", "The Greatest Show on Earth", "From Here to Eternity", "On the Waterfront", "Marty", "Around the World in 80 Days", "The Bridge on the River Kwai|Bridge on the River Kwai", "Gigi", "The Apartment", "Tom Jones", "A Man for All Seasons", "In the Heat of the Night", "Oliver", "Midnight Cowboy", "Patton", "The French Connection", "Annie Hall", "The Deer Hunter", "Kramer vs Kramer", "Ordinary People", "Chariots of Fire", "Terms of Endearment", "Driving Miss Daisy"],
+        "6": ["Wings"]
+      }
+    },
+    {
+      "id": "ent-disney-animated-feature-released-before-2000",
+      "difficulty": "medium",
+      "prompt": "Name a Disney animated feature released before 2000",
+      "explanation": "Snow White in 1937 was Disney's first feature-length cartoon.",
+      "tiers": {
+        "1": ["The Lion King|Lion King", "Aladdin", "Beauty and the Beast"],
+        "2": ["The Little Mermaid|Little Mermaid", "Cinderella", "Snow White and the Seven Dwarfs|Snow White"],
+        "3": ["Mulan", "Sleeping Beauty", "Bambi", "Peter Pan", "The Jungle Book|Jungle Book", "Pinocchio", "Dumbo"],
+        "4": ["Hercules", "Tarzan", "Pocahontas", "Alice in Wonderland", "101 Dalmatians|One Hundred and One Dalmatians", "Fantasia", "Lady and the Tramp"],
+        "5": ["The Hunchback of Notre Dame|Hunchback of Notre Dame", "Robin Hood", "The Aristocats|Aristocats", "The Sword in the Stone|Sword in the Stone", "The Fox and the Hound|Fox and the Hound", "The Rescuers", "The Rescuers Down Under", "The Great Mouse Detective|Great Mouse Detective", "Oliver and Company", "Saludos Amigos", "The Three Caballeros", "Make Mine Music", "Fun and Fancy Free", "Melody Time", "The Adventures of Ichabod and Mr Toad", "The Many Adventures of Winnie the Pooh|Winnie the Pooh", "Fantasia 2000"],
+        "6": ["The Black Cauldron|Black Cauldron"]
+      }
+    },
+    {
+      "id": "ent-noble-house-from-game-of-thrones",
+      "difficulty": "hard",
+      "prompt": "Name a noble house from Game of Thrones",
+      "explanation": "Each great house has a sigil and words of its own.",
+      "tiers": {
+        "1": ["Stark", "Lannister"],
+        "2": ["Targaryen"],
+        "3": ["Baratheon"],
+        "4": ["Greyjoy", "Tyrell", "Martell", "Bolton", "Frey"],
+        "5": ["Tully", "Arryn", "Mormont", "Clegane", "Tarly", "Umber", "Reed", "Glover", "Hightower", "Velaryon", "Dayne", "Manderly", "Florent", "Royce", "Redwyne", "Baelish", "Payne", "Swann", "Tarth", "Seaworth"],
+        "6": ["Karstark"]
+      }
+    },
+    {
+      "id": "ent-member-of-the-simpson-family-household",
+      "difficulty": "easy",
+      "prompt": "Name a member of the Simpson family, relatives and pets included",
+      "explanation": "The yellow family has lived at 742 Evergreen Terrace since 1989.",
+      "tiers": {
+        "1": ["Homer Simpson|Homer", "Bart Simpson|Bart"],
+        "2": ["Lisa Simpson|Lisa", "Marge Simpson|Marge"],
+        "3": ["Maggie Simpson|Maggie"],
+        "4": ["Abe Simpson|Grampa|Abraham Simpson"],
+        "5": ["Santa's Little Helper", "Patty Bouvier|Patty", "Selma Bouvier|Selma", "Mona Simpson"],
+        "6": ["Snowball II|Snowball"]
+      }
+    },
+    {
+      "id": "ent-starter-pokemon-from-any-main-series-generation",
+      "difficulty": "easy",
+      "prompt": "Name a starter Pokemon from any main-series generation",
+      "explanation": "Each generation offers a grass, fire or water partner.",
+      "tiers": {
+        "1": ["Charmander", "Bulbasaur", "Squirtle"],
+        "2": ["Pikachu"],
+        "3": ["Mudkip", "Totodile", "Cyndaquil", "Chikorita"],
+        "4": ["Torchic", "Treecko", "Piplup", "Chimchar", "Turtwig"],
+        "5": ["Eevee", "Snivy", "Tepig", "Oshawott", "Froakie", "Fennekin", "Chespin", "Rowlet", "Litten", "Popplio", "Grookey", "Scorbunny", "Sobble", "Fuecoco", "Quaxly"],
+        "6": ["Sprigatito"]
+      }
+    },
+    {
+      "id": "ent-video-game-console",
+      "difficulty": "easy",
+      "prompt": "Name a video game console",
+      "explanation": "Home consoles date back to 1972; handheld ones followed later that decade.",
+      "tiers": {
+        "1": ["PlayStation|PS5|PS4|PS3|PS2|PS1", "Xbox|Xbox 360|Xbox One|Xbox Series X", "Nintendo Switch|Switch|Switch 2"],
+        "2": ["Wii", "Game Boy|Gameboy", "Nintendo 64|N64"],
+        "3": ["SNES|Super Nintendo", "NES|Nintendo Entertainment System", "GameCube", "Nintendo DS|DS|3DS"],
+        "4": ["Sega Genesis|Mega Drive|Genesis", "PSP|PlayStation Portable", "Atari|Atari 2600", "Wii U", "Steam Deck"],
+        "5": ["Dreamcast", "Sega Saturn|Saturn", "PS Vita|Vita", "Game Boy Advance|GBA", "Master System", "Famicom", "Neo Geo", "ColecoVision", "Intellivision", "Atari Jaguar|Jaguar", "3DO", "TurboGrafx-16|PC Engine", "Virtual Boy", "Game Gear", "Ouya", "Atari Lynx|Lynx", "N-Gage", "Playdate", "ROG Ally"],
+        "6": ["Magnavox Odyssey"]
+      }
+    },
+    {
+      "id": "ent-song-by-queen",
+      "difficulty": "easy",
+      "prompt": "Name a song by Queen",
+      "explanation": "Queen's Greatest Hits is among the best-selling albums ever in the UK.",
+      "tiers": {
+        "1": ["Bohemian Rhapsody", "We Will Rock You", "We Are the Champions"],
+        "2": ["Don't Stop Me Now|Dont Stop Me Now"],
+        "3": ["Another One Bites the Dust", "Somebody to Love", "Under Pressure", "Radio Ga Ga", "I Want to Break Free"],
+        "4": ["Killer Queen", "Crazy Little Thing Called Love", "The Show Must Go On|Show Must Go On", "Who Wants to Live Forever", "Fat Bottomed Girls", "Bicycle Race"],
+        "5": ["You're My Best Friend", "I Want It All", "A Kind of Magic", "Innuendo", "Love of My Life", "Hammer to Fall", "One Vision", "These Are the Days of Our Lives", "Now I'm Here", "Stone Cold Crazy", "Tie Your Mother Down", "Keep Yourself Alive", "'39", "Flash|Flash Gordon", "Heaven for Everyone", "Friends Will Be Friends", "Play the Game", "Body Language", "Spread Your Wings", "Save Me", "Breakthru", "Headlong", "The Invisible Man", "Dragon Attack", "It's Late", "The March of the Black Queen", "Brighton Rock", "White Man", "The Prophet's Song"],
+        "6": ["Seven Seas of Rhye"]
+      }
+    },
+    {
+      "id": "ent-taylor-swift-studio-album-released-before-2026",
+      "difficulty": "medium",
+      "prompt": "Name a Taylor Swift studio album released before 2026",
+      "explanation": "Re-recorded \"Taylor's Version\" editions count as the same albums.",
+      "tiers": {
+        "1": ["1989"],
+        "2": ["Fearless", "Red", "Folklore"],
+        "3": ["Lover", "Midnights", "Speak Now"],
+        "4": ["Reputation", "Evermore"],
+        "5": ["The Tortured Poets Department|Tortured Poets Department", "The Life of a Showgirl|Life of a Showgirl"],
+        "6": ["Taylor Swift|Debut"]
+      }
+    },
+    {
+      "id": "ent-michael-jackson-solo-studio-album",
+      "difficulty": "hard",
+      "prompt": "Name a Michael Jackson solo studio album",
+      "explanation": "Thriller is often cited as the best-selling album of all time.",
+      "tiers": {
+        "1": ["Thriller"],
+        "2": ["Bad"],
+        "3": ["Off the Wall"],
+        "4": ["Dangerous", "HIStory"],
+        "5": ["Invincible", "Ben", "Music and Me", "Forever Michael"],
+        "6": ["Got to Be There"]
+      }
+    },
+    {
+      "id": "ent-stage-musical",
+      "difficulty": "medium",
+      "prompt": "Name a stage musical",
+      "explanation": "Broadway and the West End have produced shows that run for decades.",
+      "tiers": {
+        "1": ["Hamilton", "The Phantom of the Opera|Phantom of the Opera|Phantom", "The Lion King|Lion King"],
+        "2": ["Les Miserables|Les Mis", "Wicked", "Mamma Mia"],
+        "3": ["Cats", "Chicago", "Grease", "Matilda"],
+        "4": ["Rent", "The Sound of Music|Sound of Music", "West Side Story", "Six", "Hairspray", "The Book of Mormon|Book of Mormon"],
+        "5": ["Evita", "Annie", "Jersey Boys", "Cabaret", "Miss Saigon", "Dear Evan Hansen", "Hadestown", "Sweeney Todd", "Oklahoma", "My Fair Lady", "Aladdin", "Frozen", "Moulin Rouge", "Fiddler on the Roof", "Little Shop of Horrors", "Billy Elliot", "The Producers|Producers", "Avenue Q", "A Chorus Line|Chorus Line", "Company", "Follies", "Guys and Dolls", "South Pacific", "Carousel", "Kiss Me Kate", "The King and I|King and I", "Sunset Boulevard", "Joseph and the Amazing Technicolor Dreamcoat|Joseph", "Jesus Christ Superstar", "Starlight Express", "Come from Away", "Kinky Boots", "Waitress", "Beetlejuice", "MJ", "Mean Girls", "Legally Blonde", "Newsies", "Spring Awakening", "Sister Act"],
+        "6": ["Into the Woods"]
+      }
+    },
+    {
+      "id": "ent-classical-ballet",
+      "difficulty": "hard",
+      "prompt": "Name a classical ballet",
+      "explanation": "Tchaikovsky wrote the music for three of the best-loved ballets.",
+      "tiers": {
+        "1": ["Swan Lake", "The Nutcracker|Nutcracker"],
+        "3": ["The Sleeping Beauty|Sleeping Beauty", "Giselle"],
+        "4": ["Romeo and Juliet", "Cinderella", "Don Quixote"],
+        "5": ["The Firebird|Firebird", "The Rite of Spring|Rite of Spring", "Coppelia", "La Bayadere", "Petrushka", "Raymonda", "Paquita", "Le Corsaire", "Spartacus", "Manon", "La Fille Mal Gardee", "Les Sylphides", "Apollo", "Bolero", "Esmeralda", "Sylvia", "Onegin", "Mayerling", "The Prodigal Son", "Carmen"],
+        "6": ["La Sylphide"]
+      }
+    },
+    {
+      "id": "ent-member-of-the-fellowship-of-the-ring",
+      "difficulty": "easy",
+      "prompt": "Name a member of the Fellowship of the Ring",
+      "explanation": "Nine companions set out from Rivendell.",
+      "tiers": {
+        "1": ["Frodo Baggins|Frodo", "Gandalf"],
+        "2": ["Samwise Gamgee|Sam", "Aragorn|Strider", "Legolas"],
+        "3": ["Gimli"],
+        "4": ["Boromir"],
+        "5": ["Merry Brandybuck|Merry|Meriadoc"],
+        "6": ["Pippin Took|Pippin|Peregrin"]
+      }
+    },
+    {
+      "id": "ent-live-action-or-animated-star-wars-film-released-in-cinemas",
+      "difficulty": "medium",
+      "prompt": "Name a live-action or animated Star Wars film released in cinemas",
+      "explanation": "The saga began in 1977 with the film now subtitled A New Hope.",
+      "tiers": {
+        "1": ["A New Hope|Star Wars|Episode 4", "The Empire Strikes Back|Empire Strikes Back|Episode 5"],
+        "2": ["Return of the Jedi|Episode 6", "Revenge of the Sith|Episode 3", "The Force Awakens|Force Awakens|Episode 7"],
+        "3": ["The Phantom Menace|Phantom Menace|Episode 1", "Rogue One"],
+        "4": ["The Last Jedi|Last Jedi|Episode 8", "Attack of the Clones|Episode 2"],
+        "5": ["The Rise of Skywalker|Rise of Skywalker|Episode 9", "Solo|Solo A Star Wars Story", "The Mandalorian and Grogu|Mandalorian and Grogu"],
+        "6": ["The Clone Wars|Clone Wars"]
+      }
+    },
+    {
+      "id": "ent-marvel-cinematic-universe-film",
+      "difficulty": "medium",
+      "prompt": "Name a Marvel Cinematic Universe film",
+      "explanation": "The MCU began with Iron Man in 2008.",
+      "tiers": {
+        "1": ["Iron Man", "Avengers Endgame|Endgame", "The Avengers|Avengers"],
+        "2": ["Black Panther", "Avengers Infinity War|Infinity War", "Thor"],
+        "3": ["Captain America: The First Avenger|Captain America", "Guardians of the Galaxy", "Spider-Man: No Way Home|No Way Home", "Captain Marvel", "Deadpool and Wolverine"],
+        "4": ["Doctor Strange", "Ant-Man", "Thor: Ragnarok|Ragnarok", "Captain America: Civil War|Civil War", "Spider-Man: Homecoming|Homecoming", "Avengers: Age of Ultron|Age of Ultron", "Captain America: The Winter Soldier|Winter Soldier", "Black Widow"],
+        "5": ["Iron Man 2", "Iron Man 3", "Thor: The Dark World|The Dark World", "Thor: Love and Thunder|Love and Thunder", "Guardians of the Galaxy Vol 2|Guardians 2", "Guardians of the Galaxy Vol 3|Guardians 3", "Spider-Man: Far From Home|Far From Home", "Shang-Chi|Shang Chi and the Legend of the Ten Rings", "Black Panther: Wakanda Forever|Wakanda Forever", "Doctor Strange in the Multiverse of Madness|Multiverse of Madness", "Eternals", "Ant-Man and the Wasp", "Ant-Man and the Wasp: Quantumania|Quantumania", "The Marvels", "Captain America: Brave New World|Brave New World", "Thunderbolts", "The Fantastic Four: First Steps|Fantastic Four", "Spider-Man: Brand New Day|Brand New Day", "Avengers: Doomsday|Doomsday"],
+        "6": ["The Incredible Hulk|Incredible Hulk"]
+      }
+    },
+    {
+      "id": "ent-television-sitcom",
+      "difficulty": "easy",
+      "prompt": "Name a television sitcom",
+      "explanation": "Situation comedies return to the same characters and places week after week.",
+      "tiers": {
+        "1": ["Friends", "The Office|Office"],
+        "2": ["The Big Bang Theory|Big Bang Theory", "How I Met Your Mother|HIMYM", "Brooklyn Nine-Nine|Brooklyn 99"],
+        "3": ["Seinfeld", "Modern Family", "Parks and Recreation|Parks and Rec"],
+        "4": ["Community", "Fawlty Towers", "Schitt's Creek", "New Girl", "The Fresh Prince of Bel-Air|Fresh Prince"],
+        "5": ["Frasier", "Cheers", "Scrubs", "That 70s Show", "Two and a Half Men", "The Good Place|Good Place", "Full House", "Only Fools and Horses", "The IT Crowd|IT Crowd", "Peep Show", "Kim's Convenience", "30 Rock", "Curb Your Enthusiasm", "Veep", "Abbott Elementary", "What We Do in the Shadows", "Malcolm in the Middle", "Everybody Loves Raymond", "The King of Queens", "MASH", "I Love Lucy", "Arrested Development", "Will and Grace", "Young Sheldon"],
+        "6": ["Blackadder"]
+      }
+    },
+    {
+      "id": "ent-japanese-anime-series",
+      "difficulty": "medium",
+      "prompt": "Name a Japanese anime series",
+      "explanation": "Anime covers every genre, from sports to philosophical science fiction.",
+      "tiers": {
+        "1": ["Naruto", "Dragon Ball|Dragon Ball Z|DBZ", "One Piece"],
+        "2": ["Attack on Titan", "Death Note", "Pokemon", "Demon Slayer"],
+        "3": ["My Hero Academia", "Jujutsu Kaisen", "Fullmetal Alchemist", "Bleach", "Sailor Moon"],
+        "4": ["One Punch Man", "Hunter x Hunter", "Tokyo Ghoul", "Sword Art Online", "Spy x Family", "Doraemon", "Shin Chan|Crayon Shin-chan", "Chainsaw Man"],
+        "5": ["Cowboy Bebop", "Neon Genesis Evangelion|Evangelion", "Code Geass", "Haikyu", "JoJo's Bizarre Adventure|JoJo", "Black Clover", "Fairy Tail", "Steins Gate", "Detective Conan|Case Closed", "Solo Leveling", "Frieren", "Re Zero", "Yu Yu Hakusho", "Inuyasha", "Toradora", "Clannad", "Your Lie in April", "Vinland Saga", "Monster", "Berserk", "Gintama", "Astro Boy", "Dr Stone", "The Promised Neverland", "Kaguya-sama Love Is War", "Oshi no Ko", "Blue Lock", "Dandadan", "Slam Dunk", "Mob Psycho 100", "Ranma", "Beyblade", "Gundam"],
+        "6": ["Trigun"]
+      }
+    },
+    {
+      "id": "ent-disney-animated-villain",
+      "difficulty": "medium",
+      "prompt": "Name a Disney animated villain",
+      "explanation": "A great Disney film often has an even better villain.",
+      "tiers": {
+        "1": ["Scar", "Ursula"],
+        "2": ["Maleficent", "Jafar"],
+        "3": ["Cruella de Vil|Cruella", "Captain Hook|Hook", "The Evil Queen|Evil Queen|Queen Grimhilde"],
+        "4": ["Gaston", "Hades", "Queen of Hearts"],
+        "5": ["Mother Gothel|Gothel", "Lady Tremaine|Stepmother", "Yzma", "Dr Facilier|Facilier", "Frollo|Claude Frollo", "Shere Khan", "Prince John", "Hans", "Shan Yu", "Clayton", "Madam Mim", "Kaa", "Madame Medusa|Medusa", "Edgar", "Sykes", "McLeach", "Te Ka", "King Candy", "The Horned King|Horned King", "Bellwether", "Magnifico", "Ernesto de la Cruz"],
+        "6": ["Ratigan"]
+      }
+    },
+    {
+      "id": "ent-one-of-the-original-six-avengers-from-the-2012-film",
+      "difficulty": "easy",
+      "prompt": "Name one of the original six Avengers from the 2012 film",
+      "explanation": "The first team assembled in 2012.",
+      "tiers": {
+        "1": ["Iron Man|Tony Stark", "Captain America|Steve Rogers"],
+        "2": ["Thor", "Hulk|The Hulk|Bruce Banner"],
+        "3": ["Black Widow|Natasha Romanoff"],
+        "6": ["Hawkeye|Clint Barton"]
+      }
+    },
+    {
+      "id": "ent-dc-comics-superhero",
+      "difficulty": "medium",
+      "prompt": "Name a DC Comics superhero",
+      "explanation": "DC introduced Superman in 1938.",
+      "tiers": {
+        "1": ["Superman", "Batman"],
+        "2": ["Wonder Woman", "The Flash|Flash"],
+        "3": ["Aquaman", "Green Lantern"],
+        "4": ["Robin", "Cyborg", "Supergirl", "Green Arrow", "Shazam|Captain Marvel"],
+        "5": ["Batgirl", "Nightwing", "Black Canary", "Martian Manhunter", "Raven", "Starfire", "Beast Boy", "Blue Beetle", "Hawkgirl", "Hawkman", "Zatanna", "The Atom|Atom", "Firestorm", "Constantine", "Swamp Thing", "Vixen", "Static", "Huntress", "Black Adam", "Doctor Fate", "Plastic Man", "Red Hood", "Batwoman"],
+        "6": ["Booster Gold"]
+      }
+    },
+    {
+      "id": "ent-batman-villain",
+      "difficulty": "medium",
+      "prompt": "Name a Batman villain",
+      "explanation": "Gotham City has one of the most famous rogues' galleries in fiction.",
+      "tiers": {
+        "1": ["The Joker|Joker"],
+        "2": ["The Penguin|Penguin", "The Riddler|Riddler", "Bane"],
+        "3": ["Two-Face", "Harley Quinn", "Catwoman"],
+        "4": ["Poison Ivy", "Scarecrow", "Mr Freeze"],
+        "5": ["Ra's al Ghul", "Killer Croc", "Clayface", "Mad Hatter", "Deadshot", "Black Mask", "Hugo Strange", "Ventriloquist", "Firefly", "Man-Bat", "Hush", "Court of Owls", "Talia al Ghul", "Victor Zsasz", "Calendar Man", "Killer Moth", "Professor Pyg", "Kite Man", "Solomon Grundy"],
+        "6": ["Condiment King"]
+      }
+    },
+    {
+      "id": "ent-k-pop-group",
+      "difficulty": "medium",
+      "prompt": "Name a K-pop group",
+      "explanation": "K-pop became a global phenomenon in the 2010s.",
+      "tiers": {
+        "1": ["BTS", "Blackpink"],
+        "2": ["Twice", "Stray Kids"],
+        "3": ["EXO", "NewJeans", "Seventeen"],
+        "4": ["Red Velvet", "BigBang", "Girls' Generation|SNSD", "Aespa", "Enhypen", "TXT|Tomorrow X Together"],
+        "5": ["NCT", "Itzy", "Le Sserafim", "IVE", "Ateez", "SHINee", "Super Junior", "2NE1", "Got7", "Babymonster", "Wonder Girls", "Monsta X", "G I-DLE|GIDLE", "iKON", "Winner", "Kep1er", "NMIXX", "Illit", "Riize", "Zerobaseone", "Treasure", "The Boyz", "f(x)", "Kara", "Sistar", "Highlight|Beast", "Apink", "AOA", "TVXQ", "HOT"],
+        "6": ["Mamamoo"]
+      }
+    },
+    {
+      "id": "ent-horror-film-franchise",
+      "difficulty": "medium",
+      "prompt": "Name a horror film franchise",
+      "explanation": "Horror sequels have kept some monsters busy for decades.",
+      "tiers": {
+        "1": ["Halloween", "The Conjuring|Conjuring", "Saw"],
+        "2": ["Scream", "A Nightmare on Elm Street|Nightmare on Elm Street", "Friday the 13th"],
+        "3": ["Insidious", "Final Destination", "It"],
+        "4": ["Paranormal Activity", "Child's Play|Chucky", "The Texas Chain Saw Massacre|Texas Chainsaw Massacre", "Alien", "Annabelle", "The Exorcist|Exorcist"],
+        "5": ["Evil Dead", "The Purge|Purge", "The Ring|Ring", "The Grudge|Grudge", "A Quiet Place|Quiet Place", "Terrifier", "Smile", "The Omen|Omen", "Psycho", "Candyman", "Jeepers Creepers", "Resident Evil", "Leprechaun", "Poltergeist", "Phantasm", "V/H/S|VHS", "Sinister", "The Nun|Nun", "Wrong Turn", "The Amityville Horror|Amityville", "Predator"],
+        "6": ["Hellraiser"]
+      }
+    },
+    {
+      "id": "ent-coldplay-studio-album",
+      "difficulty": "hard",
+      "prompt": "Name a Coldplay studio album",
+      "explanation": "Coldplay formed in London in the late 1990s.",
+      "tiers": {
+        "1": ["Parachutes", "A Rush of Blood to the Head|Rush of Blood to the Head"],
+        "2": ["Viva la Vida|Viva la Vida or Death and All His Friends"],
+        "3": ["X&Y|X and Y", "A Head Full of Dreams"],
+        "4": ["Music of the Spheres", "Mylo Xyloto"],
+        "5": ["Ghost Stories", "Moon Music"],
+        "6": ["Everyday Life"]
+      }
+    },
+    {
+      "id": "ent-abba-song",
+      "difficulty": "medium",
+      "prompt": "Name an ABBA song",
+      "explanation": "The Swedish group won Eurovision in 1974 with Waterloo.",
+      "tiers": {
+        "1": ["Dancing Queen", "Mamma Mia", "Waterloo"],
+        "3": ["The Winner Takes It All", "Gimme Gimme Gimme", "Money Money Money", "Take a Chance on Me"],
+        "4": ["Super Trouper", "SOS", "Voulez-Vous", "Fernando", "Chiquitita"],
+        "5": ["Knowing Me Knowing You", "Thank You for the Music", "Lay All Your Love on Me", "The Name of the Game", "I Have a Dream", "Does Your Mother Know", "Slipping Through My Fingers", "Honey Honey", "Ring Ring", "Angel Eyes", "Head over Heels", "Eagle", "I Still Have Faith in You", "Don't Shut Me Down", "When All Is Said and Done", "The Day Before You Came", "Summer Night City"],
+        "6": ["One of Us"]
+      }
+    },
+    {
+      "id": "ent-christmas-film",
+      "difficulty": "easy",
+      "prompt": "Name a Christmas film",
+      "explanation": "Festive films come back every December.",
+      "tiers": {
+        "1": ["Home Alone", "Elf"],
+        "2": ["Die Hard", "The Grinch|How the Grinch Stole Christmas"],
+        "3": ["Love Actually", "The Polar Express|Polar Express", "It's a Wonderful Life|Its a Wonderful Life"],
+        "4": ["The Santa Clause|Santa Clause", "A Christmas Carol", "The Nightmare Before Christmas|Nightmare Before Christmas", "The Holiday", "Klaus"],
+        "5": ["Miracle on 34th Street", "A Christmas Story", "White Christmas", "National Lampoon's Christmas Vacation|Christmas Vacation", "Arthur Christmas", "Jingle All the Way", "The Muppet Christmas Carol|Muppet Christmas Carol", "Gremlins", "Bad Santa", "Four Christmases", "The Family Stone", "Last Christmas", "Christmas with the Kranks", "Rise of the Guardians", "Noelle", "Violent Night", "Spirited", "Krampus", "Tokyo Godfathers", "Fred Claus", "The Christmas Chronicles"],
+        "6": ["Scrooged"]
+      }
+    },
+    {
+      "id": "ent-netflix-original-series",
+      "difficulty": "medium",
+      "prompt": "Name a Netflix original series",
+      "explanation": "Netflix began releasing its own series in the early 2010s.",
+      "tiers": {
+        "1": ["Stranger Things", "Squid Game"],
+        "2": ["Wednesday", "The Crown|Crown"],
+        "3": ["Bridgerton", "The Witcher|Witcher", "Narcos", "Sacred Games"],
+        "4": ["House of Cards", "Ozark", "Dark", "Orange Is the New Black", "The Queen's Gambit|Queens Gambit", "Sex Education"],
+        "5": ["Mindhunter", "BoJack Horseman", "Lupin", "Emily in Paris", "The Umbrella Academy|Umbrella Academy", "Never Have I Ever", "Beef", "Baby Reindeer", "Adolescence", "Delhi Crime", "Unbelievable", "Altered Carbon", "Daredevil", "The OA", "Maniac", "Shadow and Bone", "All of Us Are Dead"],
+        "6": ["Russian Doll"]
+      }
+    },
+    {
+      "id": "ent-character-from-the-super-mario-games",
+      "difficulty": "easy",
+      "prompt": "Name a character from the Super Mario games",
+      "explanation": "Mario first appeared in Donkey Kong in 1981.",
+      "tiers": {
+        "1": ["Mario", "Luigi", "Princess Peach|Peach"],
+        "2": ["Bowser", "Yoshi", "Toad"],
+        "3": ["Donkey Kong", "Wario", "Princess Daisy|Daisy"],
+        "4": ["Waluigi", "Goomba", "Koopa Troopa|Koopa", "Rosalina"],
+        "5": ["Boo", "Shy Guy", "Bowser Jr", "Toadette", "Pauline", "Kamek", "Lakitu", "Chain Chomp", "King Boo", "Cappy", "Piranha Plant", "Thwomp", "Hammer Bro", "Dry Bones", "Monty Mole", "Cheep Cheep", "Blooper", "Koopaling|Koopalings", "Bullet Bill", "Nabbit"],
+        "6": ["Birdo"]
+      }
+    },
+    {
+      "id": "ent-character-from-the-toy-story-films",
+      "difficulty": "easy",
+      "prompt": "Name a character from the Toy Story films",
+      "explanation": "The toys first came to life on screen in 1995.",
+      "tiers": {
+        "1": ["Woody", "Buzz Lightyear|Buzz"],
+        "2": ["Jessie", "Rex"],
+        "3": ["Hamm", "Slinky Dog|Slinky", "Mr Potato Head|Potato Head"],
+        "4": ["Bo Peep", "Bullseye", "Forky"],
+        "5": ["Lotso", "Sid", "Andy", "Mrs Potato Head", "Aliens|Little Green Men", "Zurg", "Ken", "Barbie", "Duke Caboom", "Ducky", "Bunny", "Gabby Gabby", "Trixie", "Mr Pricklepants", "Buttercup", "Bonnie", "Big Baby", "Wheezy", "Sarge", "Lenny", "Chuckles", "Dolly"],
+        "6": ["Stinky Pete|Prospector"]
+      }
+    },
+    {
+      "id": "ent-british-rock-band",
+      "difficulty": "medium",
+      "prompt": "Name a British rock band",
+      "explanation": "The British Invasion of the 1960s changed popular music worldwide.",
+      "tiers": {
+        "1": ["The Beatles|Beatles", "Queen", "The Rolling Stones|Rolling Stones"],
+        "2": ["Pink Floyd", "Led Zeppelin", "Coldplay", "Oasis"],
+        "3": ["Arctic Monkeys", "The Who|Who", "Radiohead"],
+        "4": ["Black Sabbath", "Iron Maiden", "The Clash|Clash", "Muse", "Deep Purple"],
+        "5": ["Blur", "Sex Pistols|The Sex Pistols", "The Kinks|Kinks", "The Smiths|Smiths", "The Police|Police", "Dire Straits", "Def Leppard", "The Cure|Cure", "Genesis", "New Order", "Status Quo", "Yes", "King Crimson", "Motorhead", "Judas Priest", "Cream", "The Yardbirds|Yardbirds", "Supertramp", "Roxy Music", "The Jam|Jam", "Stereophonics", "Keane", "The Libertines|Libertines", "The Stone Roses|Stone Roses", "Pulp", "Travis", "Kasabian", "Biffy Clyro", "The 1975"],
+        "6": ["Joy Division"]
+      }
+    },
+    {
+      "id": "ent-famous-fictional-detective",
+      "difficulty": "medium",
+      "prompt": "Name a famous fictional detective",
+      "explanation": "Sherlock Holmes first appeared in 1887.",
+      "tiers": {
+        "1": ["Sherlock Holmes|Sherlock"],
+        "2": ["Hercule Poirot|Poirot", "Miss Marple|Marple"],
+        "3": ["Batman", "Nancy Drew", "Columbo"],
+        "4": ["Detective Conan|Conan", "Byomkesh Bakshi|Byomkesh", "Benoit Blanc", "Scooby-Doo|Scooby"],
+        "5": ["Philip Marlowe|Marlowe", "Jessica Fletcher", "Inspector Morse|Morse|Endeavour Morse|Endeavour", "Feluda", "Monk|Adrian Monk", "L", "Sam Spade", "Jules Maigret|Maigret", "Father Brown", "Dick Tracy", "Hardy Boys", "Kurt Wallander|Wallander", "Inspector Clouseau|Clouseau", "Veronica Mars", "Cormoran Strike", "Harry Bosch|Bosch", "Lord Peter Wimsey", "Jack Reacher", "Lisbeth Salander"],
+        "6": ["Auguste Dupin|Dupin"]
+      }
+    },
+    {
+      "id": "ent-musical-instrument-played-by-a-beatle-on-record-or-stage",
+      "difficulty": "medium",
+      "prompt": "Name a musical instrument played by a Beatle on record or stage",
+      "explanation": "The Beatles swapped instruments often in the studio.",
+      "tiers": {
+        "1": ["Guitar", "Drums", "Bass|Bass guitar"],
+        "3": ["Piano", "Sitar"],
+        "4": ["Harmonica", "Tambourine"],
+        "5": ["Organ", "Mellotron", "Ukulele", "Harmonium", "Maracas", "Clavichord", "Moog|Synthesiser|Synthesizer", "Violin", "Recorder", "Banjo", "Harpsichord", "Trumpet", "Saxophone", "Cowbell", "Vibraphone", "Glockenspiel", "Tambura"],
+        "6": ["Swarmandal"]
+      }
+    },
+    {
+      "id": "ent-film-genre",
+      "difficulty": "easy",
+      "prompt": "Name a film genre",
+      "explanation": "Genres help audiences guess what they are in for.",
+      "tiers": {
+        "1": ["Action", "Comedy", "Horror"],
+        "2": ["Drama", "Romance", "Thriller"],
+        "3": ["Science fiction|Sci fi|SF", "Fantasy", "Animation|Animated", "Documentary"],
+        "4": ["Western", "Mystery", "Crime", "Adventure", "Musical"],
+        "5": ["War", "Biopic|Biography", "Noir|Film noir", "Superhero", "Historical|History", "Sports", "Heist", "Disaster", "Slasher", "Romantic comedy|Rom com", "Coming of age", "Road movie", "Spy", "Martial arts", "Silent", "Experimental", "Family", "Psychological", "Dystopian", "Neo-noir"],
+        "6": ["Mockumentary"]
+      }
+    },
+    {
+      "id": "ent-childrens-television-show",
+      "difficulty": "medium",
+      "prompt": "Name a children's television show",
+      "explanation": "Some children's shows have run for decades.",
+      "tiers": {
+        "1": ["Sesame Street", "Peppa Pig"],
+        "2": ["SpongeBob SquarePants|SpongeBob", "Tom and Jerry"],
+        "3": ["Dora the Explorer|Dora", "Paw Patrol", "Bluey", "Teletubbies"],
+        "4": ["Barney and Friends|Barney", "Blue's Clues", "Power Rangers", "Pokemon", "Doraemon", "Scooby-Doo"],
+        "5": ["Mickey Mouse Clubhouse", "Thomas and Friends|Thomas the Tank Engine", "Phineas and Ferb", "Adventure Time", "Ben 10", "Cocomelon", "Chhota Bheem", "Rugrats", "Arthur", "Bob the Builder", "Gravity Falls", "The Magic School Bus|Magic School Bus", "Mister Rogers' Neighborhood", "Fireman Sam", "Noddy", "Octonauts", "Hey Duggee", "Shaun the Sheep", "Wallace and Gromit", "Tweenies", "Balamory", "Play School", "Pingu", "Kipper", "Sooty", "Blue Peter", "Motu Patlu"],
+        "6": ["Postman Pat"]
+      }
+    },
+    {
+      "id": "ent-disney-or-pixar-film-with-an-animal-as-the-main-character",
+      "difficulty": "medium",
+      "prompt": "Name a Disney or Pixar film with an animal as the main character",
+      "explanation": "Animals have starred in animated films since the beginning.",
+      "tiers": {
+        "1": ["The Lion King|Lion King", "Finding Nemo"],
+        "2": ["Ratatouille", "Zootopia|Zootropolis", "Bambi", "Dumbo"],
+        "3": ["Lady and the Tramp", "The Jungle Book|Jungle Book", "101 Dalmatians", "Finding Dory"],
+        "4": ["Bolt", "The Aristocats|Aristocats", "Robin Hood", "A Bug's Life|Bugs Life"],
+        "5": ["The Fox and the Hound|Fox and the Hound", "Oliver and Company", "The Rescuers|Rescuers", "Chicken Little", "Turning Red", "The Rescuers Down Under", "Dinosaur", "Home on the Range", "The Good Dinosaur|Good Dinosaur", "Zootopia 2", "Hoppers"],
+        "6": ["The Great Mouse Detective|Great Mouse Detective"]
+      }
+    },
+    {
+      "id": "ent-film-with-a-number-in-its-title",
+      "difficulty": "medium",
+      "prompt": "Name a film with a number in its title",
+      "explanation": "Numbers in titles range from 2001 to Se7en.",
+      "tiers": {
+        "1": ["Seven|Se7en", "101 Dalmatians", "Ocean's Eleven|Oceans Eleven"],
+        "2": ["2001: A Space Odyssey|2001", "Fantastic Four", "Seven Years in Tibet"],
+        "3": ["300", "12 Angry Men|Twelve Angry Men", "1917"],
+        "4": ["12 Years a Slave", "3 Idiots", "District 9", "Apollo 13"],
+        "5": ["127 Hours", "21 Jump Street", "The Sixth Sense|Sixth Sense", "8 Mile", "Fahrenheit 451", "The Magnificent Seven|Magnificent Seven", "Seven Samurai", "(500) Days of Summer|500 Days of Summer", "28 Days Later", "50 First Dates", "13 Going on 30", "Four Weddings and a Funeral", "2012", "Eight Below", "Zero Dark Thirty", "9|Nine", "Twelve Monkeys|12 Monkeys", "The Hateful Eight", "21 Grams", "25th Hour"],
+        "6": ["1408"]
+      }
+    },
+    {
+      "id": "ent-famous-movie-monster-or-creature",
+      "difficulty": "medium",
+      "prompt": "Name a famous movie monster or creature",
+      "explanation": "Monsters have terrified audiences since silent cinema.",
+      "tiers": {
+        "1": ["Godzilla", "King Kong"],
+        "2": ["Dracula", "Frankenstein's monster|Frankenstein"],
+        "3": ["Xenomorph|Alien", "Predator", "The Mummy|Mummy"],
+        "4": ["Werewolf|Wolf Man", "Zombie", "Jaws|Shark"],
+        "5": ["The Thing", "The Blob", "Gremlins", "Cloverfield", "Kraken", "Nosferatu", "Creature from the Black Lagoon|Gill Man", "Rodan", "King Ghidorah", "Gamera", "Pennywise", "The Invisible Man", "Graboids|Tremors", "Demogorgon", "Basilisk", "Toothless"],
+        "6": ["Mothra"]
+      }
+    },
+    {
+      "id": "ent-famous-movie-director",
+      "difficulty": "medium",
+      "prompt": "Name a famous movie director",
+      "explanation": "Directors shape everything you see on screen.",
+      "tiers": {
+        "1": ["Steven Spielberg|Spielberg", "Christopher Nolan|Nolan", "Quentin Tarantino|Tarantino"],
+        "2": ["Martin Scorsese|Scorsese", "James Cameron|Cameron"],
+        "3": ["Alfred Hitchcock|Hitchcock", "Stanley Kubrick|Kubrick", "Tim Burton|Burton"],
+        "4": ["Ridley Scott", "Peter Jackson|Jackson", "George Lucas|Lucas", "Hayao Miyazaki|Miyazaki", "Wes Anderson", "Greta Gerwig|Gerwig", "Denis Villeneuve|Villeneuve"],
+        "5": ["Francis Ford Coppola|Coppola", "Akira Kurosawa|Kurosawa", "Satyajit Ray|Ray", "Bong Joon-ho|Bong Joon Ho", "David Fincher|Fincher", "Sofia Coppola", "Spike Lee", "Clint Eastwood|Eastwood", "Guillermo del Toro|del Toro", "Jordan Peele|Peele", "Kathryn Bigelow|Bigelow", "S S Rajamouli|Rajamouli", "Federico Fellini|Fellini", "Jean-Luc Godard|Godard", "Andrei Tarkovsky|Tarkovsky", "Billy Wilder|Wilder", "Orson Welles|Welles", "Charlie Chaplin|Chaplin", "John Ford", "Wong Kar-wai", "Chloe Zhao|Zhao", "Ang Lee", "Alfonso Cuaron|Cuaron", "Danny Boyle|Boyle", "Coen Brothers|Joel Coen|Ethan Coen", "Agnes Varda|Varda", "Jane Campion|Campion", "Yasujiro Ozu|Ozu"],
+        "6": ["Ingmar Bergman|Bergman"]
+      }
+    },
+    {
+      "id": "ent-famous-fictional-wizard-or-witch",
+      "difficulty": "medium",
+      "prompt": "Name a famous fictional wizard or witch",
+      "explanation": "Magic users are a staple of fantasy.",
+      "tiers": {
+        "1": ["Harry Potter", "Gandalf"],
+        "2": ["Dumbledore|Albus Dumbledore", "Merlin", "Hermione|Hermione Granger"],
+        "3": ["Voldemort|Lord Voldemort", "Wicked Witch of the West", "Elphaba"],
+        "4": ["Saruman", "Sabrina|Sabrina Spellman", "Doctor Strange", "Snape|Severus Snape"],
+        "5": ["Glinda", "Ron Weasley|Ron", "Maleficent", "Morgan le Fay", "The White Witch|Jadis", "Wanda Maximoff|Scarlet Witch", "Ged|Sparrowhawk", "Radagast", "Howl", "Kiki", "Bellatrix Lestrange|Bellatrix", "Gargamel", "Zatanna", "Willow Rosenberg|Willow", "Minerva McGonagall|McGonagall", "Ursula", "Circe", "Baba Yaga", "Granny Weatherwax", "Winifred Sanderson"],
+        "6": ["Rincewind"]
+      }
+    }
+  ]
+}
